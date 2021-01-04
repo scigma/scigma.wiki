@@ -6,8 +6,8 @@ This is a complete list of all
 
 | Keyword or Symbol|Type|Description|Example 
 | - |:-------------:| -|-|
-| !| special operator | deletes an already defined dynamical variable or parameter | !x
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| [[!]]| special operator | deletes an already defined dynamical variable or parameter | `!x`
+| [[#]]| special operator | indicates a comment (everything after `#` is ignored) | `plot 100 # plots 100 points`
+| [[$]]| special operator | evaluates an expression depending on a dynamical variable or parameter | `$x # prints the current value of x`
 
 ## Commands
