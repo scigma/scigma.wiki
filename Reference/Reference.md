@@ -1,4 +1,5 @@
 ## Complete List of Commands, Functions, Options and Operators
+
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
