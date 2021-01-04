@@ -4,8 +4,6 @@ This is a complete list of all
 * ***functions*** available for the definition of dynamical equations and/or viewing transformations (e.g. `sin` or `step`)
 * ***operators*** available for the definition of dynamical equations (e.g. [[!]] or [[$]])
 
-## Complete List of Commands, Functions, Options and Operators
-
 | Keyword or Symbol|Type|Description|Example 
 | - |:-------------:| -|-|
 | !| special operator | deletes an already defined dynamical variable or parameter | !x
