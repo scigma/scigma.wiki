@@ -1,1 +1,1 @@
-[[Demos.md]] [[Reference]]
+[[Demos|Demos-Demos.md]] [[Reference]]
