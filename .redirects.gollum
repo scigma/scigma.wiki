@@ -3,3 +3,4 @@ Commands/Navigation/Navigation.md: Navigation.md
 Navigation.md: Navigation/Navigation.md
 Commands/Navigation/Equations/Equations.md: Equations/Equations.md
 GettingStarted/Getting Started.md: GettingStarted/Getting+Started.md
+UserManual/UserManual.md: UserManual/User-Manual.md
