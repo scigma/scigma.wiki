@@ -1,3 +1,5 @@
+## Commands, Options, Functions and Special Operators Sorted by Type
+
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
