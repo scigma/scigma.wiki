@@ -1,1 +1,1 @@
-[[Getting Started|Getting Started/Getting Started.md]] | [[User manual|User Manual/User Manual.md]] | [[Demos|Demos/Demos.md]] | [[Reference|Reference/Reference.md]]
+[[Getting Started|GettingStarted/GettingStarted.md]] | [[User manual|UserManual/UserManual.md]] | [[Demos|Demos/Demos.md]] | [[Reference|Reference/Reference.md]]
