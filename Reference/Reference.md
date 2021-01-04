@@ -1,5 +1,4 @@
-## Commands, Options, Functions and Special Operators Sorted by Type
-
+## Complete List of Commands, Functions, Options and Operators
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
