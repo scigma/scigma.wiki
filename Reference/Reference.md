@@ -1,4 +1,4 @@
-This is a complete lists of all
+This is a complete list of all
 * ***[[commands|Manual/Basic Concepts#Commands]]*** available at the [[console|Manual/The Console]] (e.g. [[plot]] and [[3d]])
 * ***[[options|Manual/Basic Concepts#Options]]*** governing the execution of commands (e.g. [[dt]] and [[point.style]])
 * ***functions*** available for the definition of dynamical equations and/or viewing transformations (e.g. `sin` or `step`)
@@ -6,9 +6,9 @@ This is a complete lists of all
 
 ## Complete List of Commands, Functions, Options and Operators
 
-| Tables        | Are           | Cool  |
+| Keyword or Symbol|Type|Description|Example 
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| !| special operator | deletes an already defined dynamical variable or parameter | !x
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
