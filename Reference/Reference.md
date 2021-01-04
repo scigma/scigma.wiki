@@ -7,7 +7,7 @@ This is a complete list of all
 ## Complete List of Commands, Functions, Options and Operators
 
 | Keyword or Symbol|Type|Description|Example 
-| ------------- |:-------------:| -----:|
+| - |:-------------:| -|-|
 | !| special operator | deletes an already defined dynamical variable or parameter | !x
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
