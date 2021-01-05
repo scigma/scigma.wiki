@@ -8,7 +8,7 @@ This is a complete list of
 | Symbol | Description | Example | 
 | - | - | - |
 | [[!]] | deletes an already defined dynamical variable or parameter | `!x`
-| [[#|Hash Sign Comment]]| indicates a comment (everything after `#` is ignored) | `plot 100 # plots 100 points`
+| [[#|Hash Sign Comment]]| indicates a comment (everything after `#` is ignored) | `x = 10 # resets initial condition for x`
 | [[$]]| evaluates an expression | `$(x*y) # prints the current value of x*y`
 | [['|Single Quote Operator]]| defines an equation for the time derivative (ODEs) / next map iteration | `x' = -y`
 | [[,|Comma Operator]]| defines an equation for the inverse map iteration | `x, = -y`
