@@ -37,11 +37,11 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | pow | exponentiation, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `pow(2,0.5) # 1.41421...` |
 | pulse |||
 | sigmoid | sigmoid(x,y) = 1/(1+exp(-x/y)) (smooth step function) | `sigmoid (-1,1) # 0.268941... (1/e)`|
-| sign |||
+| sign | sign(x) = -1 if x < 0, +1 if x > 0, 0 if x = 0 | `sign(-10.2) # -1` |
 | sin | sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sin]] |`sin(0) # 0` |
 | sinh | hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sinh]] |`sinh(0) # 0` |
 | sqrt | square root, see [[https://en.cppreference.com/w/cpp/numeric/math/sqrt]] | `sqrt(2) # 1.41421...` |
-| step |||
+| step |step(x,y) = 0 if x < y, 0.5 if x=y, 1 if x > y | `step(3,2.9) # 1`|
 | tan | tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tan]] |`tan(0) # 0` |
 | tanh | hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tanh]] |`tanh(0) # 0` |
 
