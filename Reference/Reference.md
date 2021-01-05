@@ -33,7 +33,7 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | exp | exponential function, see [[https://en.cppreference.com/w/cpp/numeric/math/exp]] |`exp(1) # 2.7182818... (e)` |
 | ln | natural logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log]] |`log(0) # 1` |
 | log10 | base 10 logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log10]] |`log10(100) # 2` |
-| mod | floating-point remainder, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] || `mod(1.3,1.1) # 0.2` |
+| mod | floating-point remainder, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `mod(1.3,1.1) # 0.2` |
 | pow | exponentiation, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `pow(2,0.5) # 1.41421... (sqrt(2))` |
 | pulse |||
 | sigmoid |||
