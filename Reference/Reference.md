@@ -20,12 +20,12 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 
 | Function | Description | Example |
 | - | - | - |
-| abs | absolute value, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/fabs]]| `x = abs(-3) # x = 3`|
-| acos | arc cosine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | `x = acos(0) # x = 1.5708... (pi/2)`|
-| acosh | inverse hyperbolic cosine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/acosh]]| `x = acosh(0) # x = 1`|
-| asin | arc sine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/asin]] | `x = asin(0) # x = 0`|
-| asinh | inverse hyperbolic sine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/asinh]]| `x = asinh(0) # x = 0`|
-| atan | arc tangent, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/atan]] |`x = atan(1) # x = 0.785398 (pi/4)`|
+| abs | absolute value, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/fabs]]| `x = abs(-3) # 3`|
+| acos | arc cosine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | `x = acos(0) # 1.5708... (pi/2)`|
+| acosh | inverse hyperbolic cosine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/acosh]]| `x = acosh(0) # 1`|
+| asin | arc sine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/asin]] | `x = asin(0) # 0`|
+| asinh | inverse hyperbolic sine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/asinh]]| `x = asinh(0) # 0`|
+| atan | arc tangent, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/atan]] |`x = atan(1) # 0.785398... (pi/4)`|
 | atan2 |||
 | atanh |||
 | cos |||
