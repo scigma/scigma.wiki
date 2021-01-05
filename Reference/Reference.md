@@ -37,7 +37,7 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | pow | exponentiation, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `pow(2,0.5) # 1.41421...` |
 | pulse | pulse(x,y) = exp(x/y)/(y*(1+exp(-x/y))^2), may be used as [[approximate delta function|https://en.wikipedia.org/wiki/Dirac_delta_function]] | `pulse (0,0.0001) # 2500`|
 | sigmoid | sigmoid(x,y) = 1/(1+exp(-x/y)), may be used as [[smooth step function |https://en.wikipedia.org/wiki/Sigmoid_function]] | `sigmoid (-1,1) # 0.268941... (1/e)`|
-| sign | sign(x) = -1 if x < 0, +1 if x > 0, 0 if x = 0 | `sign(-10.2) # -1` |
+| sign | sign(x) = -1 if x < 0, +1 if x > 0, 0 if x = 0, the [[sign function|https://en.wikipedia.org/wiki/Sign_function]] | `sign(-10.2) # -1` |
 | sin | sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sin]] |`sin(0) # 0` |
 | sinh | hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sinh]] |`sinh(0) # 0` |
 | sqrt | square root, see [[https://en.cppreference.com/w/cpp/numeric/math/sqrt]] | `sqrt(2) # 1.41421...` |
