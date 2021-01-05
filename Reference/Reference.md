@@ -35,7 +35,7 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | log10 | base 10 logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log10]] |`log10(100) # 2` |
 | mod | floating-point remainder, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `mod(1.3,1.1) # 0.2` |
 | pow | exponentiation, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `pow(2,0.5) # 1.41421...` |
-| pulse | pulse(x,y) = exp(x/y)/(y*(1+exp(-x/y))), may be used as [[approximate delta function|https://en.wikipedia.org/wiki/Dirac_delta_function]] | `sigmoid (-1,1) # 0.268941... (1/e)`|
+| pulse | pulse(x,y) = exp(x/y)/(y*(1+exp(-x/y))^2), may be used as [[approximate delta function|https://en.wikipedia.org/wiki/Dirac_delta_function]] | `pulse (0,0.001) # 2500`|
 | sigmoid | sigmoid(x,y) = 1/(1+exp(-x/y)), may be used as [[smooth step function |https://en.wikipedia.org/wiki/Sigmoid_function]] | `sigmoid (-1,1) # 0.268941... (1/e)`|
 | sign | sign(x) = -1 if x < 0, +1 if x > 0, 0 if x = 0 | `sign(-10.2) # -1` |
 | sin | sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sin]] |`sin(0) # 0` |
