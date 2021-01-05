@@ -26,7 +26,7 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | asin | arc sine, see [[https://en.cppreference.com/w/cpp/numeric/math/asin]] | `x = asin(0) # 0`|
 | asinh | inverse hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/asinh]]| `x = asinh(0) # 0`|
 | atan | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan]] |`x = atan(1) # 0.785398... (pi/4)`|
-| atan2 | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan2]] |`x = atan(1, -1) # 2.35619... (pi*3/4)`|
+| atan2 | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan2]] |`x = atan2(1, -1) # 2.35619... (pi*3/4)`|
 | atanh | inverse hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atanh]]| `x = atanh(0) # 0`|
 | cos | cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cos]] |`x = cos(0) # 1` |
 | cosh | hyperbolic cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cosh]] |`x = cosh(0) # 1` |
