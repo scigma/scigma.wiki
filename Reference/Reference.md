@@ -21,8 +21,8 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | Function | Description | Example |
 | - | - | - |
 | abs | absolute value, implemented by [[https://en.cppreference.com/w/cpp/numeric/math/fabs]]| `x = abs(-3) # x = 3`|
-| acos | arccosine, implemented by [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | |
-| acosh || |
+| acos | arc cosine, implemented by [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | `x = acos(0) # x = 1.5708...`|
+| acosh | inverse hyperbolic cosine, implemented by [[https://en.cppreference.com/w/cpp/numeric/math/acosh]]| `x = acosh(0) # x = 1`|
 | asin || |
 | asinh || |
 | atan |||
