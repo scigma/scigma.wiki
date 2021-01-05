@@ -14,7 +14,7 @@ This is a complete list of all
 | [[,|Comma Operator]]| defines an equation for the inverse map iteration | `x, = -y`
 | [[^ or **|Power Operator]]| indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` 
 
-Basic arithmetic operators, floating-point notation and parentheses work as expected: `a=(.4+1e-2)*(3.012-3.5E2)/2.2` 
+Basic arithmetic operators, floating-point notation and parentheses work as expected: `a = (.4+1e-2)*(3.012-3.5E2)/2.2` 
 
 ## Options
 aga
