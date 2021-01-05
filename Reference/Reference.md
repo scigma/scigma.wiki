@@ -11,5 +11,5 @@ This is a complete list of all
 | [[$]]| operator | evaluates an expression | `$(x*y) # prints the current value of x*y`
 | [['|Single Quote Operator]]| operator | defines an equation for the time derivative (ODEs) / next map iteration | `x' = -y`
 | [[,|Comma Operator]]| operator | defines an equation for the inverse map iteration | `x, = -y`
-| [[^ or **|Power Operator]]| operator | defines exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` 
+| [[^ or **|Power Operator]]| operator | indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` 
 
