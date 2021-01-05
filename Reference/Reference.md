@@ -16,6 +16,10 @@ This is a complete list of
 
 Basic arithmetic operators, floating-point notation and parentheses work as expected: `a = (.4+1e-2)*(3.012-3.5E2)/2.2` 
 
+# Built-in Functions
+| Function | Remarks |
+| - | - |
+
 ## Options
 aga
 dgdas
