@@ -38,7 +38,7 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | pulse |||
 | sigmoid |||
 | sign |||
-| sqrt |||
+| sqrt | square root, see [[https://en.cppreference.com/w/cpp/numeric/math/sqrt]] | `sqrt(2) # 1.41421...` |
 | step |||
 | tan |||
 | tanh |||
