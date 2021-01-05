@@ -6,7 +6,7 @@ This is a complete list of all
 
 Please note that the available operators and functions for [[viewing transformations]] are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
 
-##Operators
+## Operators
 
 | Keyword or Symbol|Type|Description|Example 
 | - |:-------------:| -|-|
@@ -17,7 +17,7 @@ Please note that the available operators and functions for [[viewing transformat
 | [[,|Comma Operator]]| operator | defines an equation for the inverse map iteration | `x, = -y`
 | [[^ or **|Power Operator]]| operator | indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` 
 
-##Options
+## Options
 aga
 dgdas
 gdsa
@@ -39,4 +39,4 @@ agds
 ag
 asdg
 
-##Commands
+## Commands
