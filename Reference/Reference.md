@@ -30,8 +30,8 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | atanh | inverse hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atanh]]| `x = atanh(0) # 0`|
 | cos | cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cos]] |`x = cos(0) # 1` |
 | cosh | hyperbolic cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cosh]] |`x = cosh(0) # 1` |
-| exp | exponential function, see [[https://en.cppreference.com/w/cpp/numeric/math/exp]] |`x = exp(0) # 2.7182818... (e)` |
-| ln |||
+| exp | exponential function, see [[https://en.cppreference.com/w/cpp/numeric/math/exp]] |`x = exp(1) # 2.7182818... (e)` |
+| ln | natural logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log]] |`x = log(0) # 1` |
 | log10 |||
 | mod |||
 | pow |||
