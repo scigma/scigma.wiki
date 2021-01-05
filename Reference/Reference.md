@@ -9,5 +9,7 @@ This is a complete list of all
 | [[!]]| operator | deletes an already defined dynamical variable or parameter | `!x`
 | [[#|Hash Sign Comment]]| operator | indicates a comment (everything after `#` is ignored) | `plot 100 # plots 100 points`
 | [[$]]| operator | evaluates an expression | `$(x*y) # prints the current value of x*y`
+| [['|Single Quote Operator]]| operator | defines an equation for the time derivative (ODEs) / next map iteration | `x' = -y`
+| [[,|Comma Operator]]| operator | defines an equation for the inverse map iteration | `x, = -y`
+| [[^ or **|Power Operator]]| operator | defines exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` 
 
-## Commands
