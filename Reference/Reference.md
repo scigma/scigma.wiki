@@ -20,8 +20,8 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 
 | Function | Description | Example |
 | - | - | - |
-| abs | analog to [[https://en.cppreference.com/w/cpp/numeric/math/abs]]| `x = abs(-3) # x = 3`|
-| acos || |
+| abs | absolute value, implemented by [[https://en.cppreference.com/w/cpp/numeric/math/fabs]]| `x = abs(-3) # x = 3`|
+| acos | arccosine, implemented by [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | |
 | acosh || |
 | asin || |
 | asinh || |
