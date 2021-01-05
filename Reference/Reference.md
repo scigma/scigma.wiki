@@ -20,21 +20,21 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 
 | Function | Description | Example |
 | - | - | - |
-| abs | absolute value, see [[https://en.cppreference.com/w/cpp/numeric/math/fabs]]| `x = abs(-3) # 3`|
-| acos | arc cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | `x = acos(0) # 1.5708... (pi/2)`|
-| acosh | inverse hyperbolic cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/acosh]]| `x = acosh(0) # 1`|
-| asin | arc sine, see [[https://en.cppreference.com/w/cpp/numeric/math/asin]] | `x = asin(0) # 0`|
-| asinh | inverse hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/asinh]]| `x = asinh(0) # 0`|
-| atan | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan]] |`x = atan(1) # 0.785398... (pi/4)`|
-| atan2 | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan2]] |`x = atan2(1, -1) # 2.35619... (pi*3/4)`|
-| atanh | inverse hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atanh]]| `x = atanh(0) # 0`|
-| cos | cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cos]] |`x = cos(0) # 1` |
-| cosh | hyperbolic cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cosh]] |`x = cosh(0) # 1` |
-| exp | exponential function, see [[https://en.cppreference.com/w/cpp/numeric/math/exp]] |`x = exp(1) # 2.7182818... (e)` |
-| ln | natural logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log]] |`x = log(0) # 1` |
-| log10 |||
-| mod |||
-| pow |||
+| abs | absolute value, see [[https://en.cppreference.com/w/cpp/numeric/math/fabs]]| `abs(-3) # 3`|
+| acos | arc cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | `acos(0) # 1.5708... (pi/2)`|
+| acosh | inverse hyperbolic cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/acosh]]| `acosh(0) # 1`|
+| asin | arc sine, see [[https://en.cppreference.com/w/cpp/numeric/math/asin]] | `asin(0) # 0`|
+| asinh | inverse hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/asinh]]| `asinh(0) # 0`|
+| atan | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan]] |`atan(1) # 0.785398... (pi/4)`|
+| atan2 | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan2]] |`atan2(1, -1) # 2.35619... (pi*3/4)`|
+| atanh | inverse hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atanh]]| `atanh(0) # 0`|
+| cos | cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cos]] |`cos(0) # 1` |
+| cosh | hyperbolic cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cosh]] |`cosh(0) # 1` |
+| exp | exponential function, see [[https://en.cppreference.com/w/cpp/numeric/math/exp]] |`exp(1) # 2.7182818... (e)` |
+| ln | natural logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log]] |`log(0) # 1` |
+| log10 | base 10 logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log10]] |`log10(100) # 2` |
+| mod | floating-point remainder, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] || `mod(1.3,1.1) # 0.2` |
+| pow | exponentiation, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] || `pow(2,0.5) # 1.41421... (sqrt(2))` |
 | pulse |||
 | sigmoid |||
 | sign |||
