@@ -20,17 +20,17 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 
 | Function | Description | Example |
 | - | - | - |
-| abs | absolute value, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/fabs]]| `x = abs(-3) # 3`|
-| acos | arc cosine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | `x = acos(0) # 1.5708... (pi/2)`|
-| acosh | inverse hyperbolic cosine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/acosh]]| `x = acosh(0) # 1`|
-| asin | arc sine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/asin]] | `x = asin(0) # 0`|
-| asinh | inverse hyperbolic sine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/asinh]]| `x = asinh(0) # 0`|
-| atan | arc tangent, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/atan]] |`x = atan(1) # 0.785398... (pi/4)`|
-| atan2 | arc tangent, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/atan2]] |`x = atan(1, -1) # 2.35619... (pi*3/4)`|
-| atanh | inverse hyperbolic tangent, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/atanh]]| `x = atanh(0) # 0`|
-| cos | cosine, implemented with [[https://en.cppreference.com/w/cpp/numeric/math/cos]] |`x = cos(0) # 1` |
-| cosh |||
-| exp |||
+| abs | absolute value, see [[https://en.cppreference.com/w/cpp/numeric/math/fabs]]| `x = abs(-3) # 3`|
+| acos | arc cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/acos]] | `x = acos(0) # 1.5708... (pi/2)`|
+| acosh | inverse hyperbolic cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/acosh]]| `x = acosh(0) # 1`|
+| asin | arc sine, see [[https://en.cppreference.com/w/cpp/numeric/math/asin]] | `x = asin(0) # 0`|
+| asinh | inverse hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/asinh]]| `x = asinh(0) # 0`|
+| atan | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan]] |`x = atan(1) # 0.785398... (pi/4)`|
+| atan2 | arc tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atan2]] |`x = atan(1, -1) # 2.35619... (pi*3/4)`|
+| atanh | inverse hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/atanh]]| `x = atanh(0) # 0`|
+| cos | cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cos]] |`x = cos(0) # 1` |
+| cosh | hyperbolic cosine, see [[https://en.cppreference.com/w/cpp/numeric/math/cosh]] |`x = cosh(0) # 1` |
+| exp | exponential function, see [[https://en.cppreference.com/w/cpp/numeric/math/exp]] |`x = exp(0) # 2.7182818... (e)` |
 | ln |||
 | log10 |||
 | mod |||
