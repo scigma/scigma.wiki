@@ -5,14 +5,14 @@ This is a complete list of all
 
 ## Special Symbols
 
-| Keyword or Symbol|Type|Description|Example 
-| - |:-------------:| -|-|
-| [[!]]| operator | deletes an already defined dynamical variable or parameter | `!x`
-| [[#|Hash Sign Comment]]| operator | indicates a comment (everything after `#` is ignored) | `plot 100 # plots 100 points`
-| [[$]]| operator | evaluates an expression | `$(x*y) # prints the current value of x*y`
-| [['|Single Quote Operator]]| operator | defines an equation for the time derivative (ODEs) / next map iteration | `x' = -y`
-| [[,|Comma Operator]]| operator | defines an equation for the inverse map iteration | `x, = -y`
-| [[^ or **|Power Operator]]| operator | indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` 
+| Symbol | Description | Example | 
+| - | - | - |
+| [[!]] | deletes an already defined dynamical variable or parameter | `!x`
+| [[#|Hash Sign Comment]]| indicates a comment (everything after `#` is ignored) | `plot 100 # plots 100 points`
+| [[$]]| evaluates an expression | `$(x*y) # prints the current value of x*y`
+| [['|Single Quote Operator]]| defines an equation for the time derivative (ODEs) / next map iteration | `x' = -y`
+| [[,|Comma Operator]]| defines an equation for the inverse map iteration | `x, = -y`
+| [[^ or **|Power Operator]]| indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` 
 
 ## Options
 aga
