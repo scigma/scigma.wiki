@@ -38,12 +38,12 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | pulse |||
 | sigmoid |||
 | sign |||
-| sin | sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sin]] |`cos(0) # 1` |
-| sinh | hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sinh]] |`cosh(0) # 1` |
+| sin | sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sin]] |`sin(0) # 0` |
+| sinh | hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sinh]] |`sinh(0) # 0` |
 | sqrt | square root, see [[https://en.cppreference.com/w/cpp/numeric/math/sqrt]] | `sqrt(2) # 1.41421...` |
 | step |||
-| tan | tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tan]] |`cos(0) # 1` |
-| tanh | hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tanh]] |`cosh(0) # 1` |
+| tan | tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tan]] |`tan(0) # 0` |
+| tanh | hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tanh]] |`tanh(0) # 0` |
 
 ## Options
 aga
