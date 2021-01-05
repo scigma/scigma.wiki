@@ -1,8 +1,8 @@
 This is a complete list of all
-* ***[commands](#commands)*** available at the [[console|Manual/The Console]] (e.g. `plot` or `3d`)
-* ***[options](#options)*** representing the internal state of SCIGMA (e.g. `dt` or `point.style`)
-* ***[operators](#operators)*** available for the definition of dynamical equations (e.g. [[!]] or [[$]])
+* ***[special symbols](#special-symbols)*** available for the definition of dynamical equations (e.g. [[!]] or [[$]])
 * ***[built-in functions](#built-in-functions)*** available for the definition of dynamical equations (e.g. `sin` or `step`)
+* ***[commands](#commands)*** available at the [[console|Manual/The Console]] (e.g. `plot` or `3d`)
+* ***[options](#options)*** available at the [[console|Manual/The Console]] (e.g. `dt` or `point.style`)
 
 Please note that the available operators and functions for [[viewing transformations]] are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
 
