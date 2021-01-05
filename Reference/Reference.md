@@ -8,6 +8,6 @@ This is a complete list of all
 | - |:-------------:| -|-|
 | [[!]]| operator | deletes an already defined dynamical variable or parameter | `!x`
 | [[#|Hash Sign Comment]]| operator | indicates a comment (everything after `#` is ignored) | `plot 100 # plots 100 points`
-| [[$]]| operator | evaluates an expression depending on a dynamical variable or parameter | `$x # prints the current value of x`
+| [[$]]| operator | evaluates an expression | `$(x*y) # prints the current value of x*y`
 
 ## Commands
