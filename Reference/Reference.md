@@ -7,12 +7,12 @@ This is a complete list of
 
 | Symbol | Description | Example | 
 | - | - | - |
-| [[!]] | deletes an already defined parameter or dynamical equation | `!p` or `!x'`
-| [[#|Hash Sign Comment]]| indicates a comment (everything after `#` is ignored) | `x = 10 # assigns a value of 10 to x`
-| [[$]]| evaluates an expression | `$(x*y) # prints the current value of x*y`
-| [['|Single Quote Operator]]| defines an equation for the time derivative (ODEs) / next map iteration | `x' = -y`
-| [[,|Comma Operator]]| defines an equation for the inverse map iteration | `x, = -y`
-| [[^ or **|Power Operator]]| indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` 
+| [[!]] | deletes an already defined parameter or dynamical equation | `!p` or `!x'` |
+| [[#|Hash Sign Comment]]| indicates a comment (everything after `#` is ignored) | `x = 10 # assigns a value of 10 to x` |
+| [[$]]| evaluates an expression | `$(x*y)` prints the current value of x*y |
+| [['|Single Quote Operator]]| defines an equation for the time derivative (ODEs) / next map iteration | `x' = -y` |
+| [[,|Comma Operator]]| defines an equation for the inverse map iteration | `x, = -y` |
+| [[^ or **|Power Operator]]| indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` | 
 
 Basic arithmetic operators, floating-point notation and parentheses work as expected: `a = (.4+1e-2)*(3.012-3.5E2)/2.2` 
 
