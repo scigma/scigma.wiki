@@ -45,6 +45,8 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | tan | tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tan]] |`tan(0) # 0` |
 | tanh | hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tanh]] |`tanh(0) # 0` |
 
+All built-in functions support symbolic differentiation (used for internal assembly of the Jacobian).
+
 ## Options
 aga
 dgdas
