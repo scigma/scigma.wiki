@@ -48,25 +48,5 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 All built-in functions support symbolic differentiation (used for internal assembly of the Jacobian).
 
 ## Options
-aga
-dgdas
-gdsa
-gasd
-gasd
-gsa
-gas
-gd
-gd
-asgd
-gda
-sgdas
-gdsa
-gdsa
-gds
-agads
-gds
-agds
-ag
-asdg
 
 ## Commands
