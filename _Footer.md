@@ -1,1 +1,1 @@
-[[Getting Started]] | [Manual](Manual/Manual) | [Demos](Demos) | [Reference]
+[[Getting Started]] | [[Manual]] | [[Demos]] | [[Reference]]
