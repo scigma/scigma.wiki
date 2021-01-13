@@ -1,11 +1,8 @@
 Iterates the current set of [[initial conditions]] (based on the currently selected [[graph]] or based on the [[cursor]] if no object is selected) and plots the resulting orbit or trajectory.
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-| <ul><li>item1</li><li>item2</li></ul>| See the list | from the first column|
+Version | Name | Features
+-------:|------|----------
+1.0     |Alpha |<ul><li>Supports</li><li>lists</li><li>with HTML</li></ul>
 
 
 signature | `p[lot] [n] [name]`
