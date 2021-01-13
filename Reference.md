@@ -1,18 +1,18 @@
 This is a complete list of
 * ***[special symbols](#special-symbols)*** used for the definition of dynamical equations (e.g. [[!]] or [[$]])
 * ***[built-in functions](#built-in-functions)*** available for the definition of dynamical equations (e.g. `sin` or `step`). Please note that the available operators and functions for [[viewing transformations]] are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
-* ***[commands](#commands)*** and ***[options](#options)*** available at the [console](The Console) (e.g. the `plot` or `3d` commands and the `dt` or `point.style` options). The distinction between _commands_ and _options_ is somewhat arbitrary: Usually, a command triggers some kind of computation or visible change in the user interface, while setting an option only adjusts an internal state variable (which affects future commands). Setting some options (like `mode`) will have some immediate visible side effects (like making new options available), though.    
+* ***[commands](#commands)*** and ***[options](#options)*** available at the [console](wiki/The Console) (e.g. the `plot` or `3d` commands and the `dt` or `point.style` options). The distinction between _commands_ and _options_ is somewhat arbitrary: Usually, a command triggers some kind of computation or visible change in the user interface, while setting an option only adjusts an internal state variable (which affects future commands). Setting some options (like `mode`) will have some immediate visible side effects (like making new options available), though.    
 
 ## Special Symbols
 
 | Symbol | Description | Example |
 | - | - | - |
 | [[!]] | deletes an already defined dynamical variable or parameter | `!x` |
-| [[#]] |Hash Sign Comment]]| indicates a comment (everything after `#` is ignored) | `x = 10 # assigns a value of 10 to x` |
+| [#](Hash Sign Comment) | indicates a comment (everything after `#` is ignored) | `x = 10 # assigns a value of 10 to x` |
 | [[$]] | evaluates an expression | `$(x*y) # prints the current value of x*y` |
-| ['](Single Quote Operator)| defines an equation for the time derivative (ODE) / next map iteration | `x' = -y` |
-| [,](Comma Operator)| defines an equation for the inverse map iteration | `x, = -y` |
-| [^ or **](Power Operator)]| indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` |
+| ['](Single Quote Operator) | defines an equation for the time derivative (ODE) / next map iteration | `x' = -y` |
+| [,](Comma Operator) | defines an equation for the inverse map iteration | `x, = -y` |
+| [^ or **](Power Operator] | indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` |
 
 Basic arithmetic operators, floating-point notation and parentheses work as expected: `a = (.4+1e-2)*(3.012-3.5E2)/2.2` 
 
