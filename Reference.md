@@ -10,8 +10,8 @@ This is a complete list of
 | [[!]] | deletes an already defined dynamical variable or parameter | `!x` |
 | [[#]] |Hash Sign Comment]]| indicates a comment (everything after `#` is ignored) | `x = 10 # assigns a value of 10 to x` |
 | [[$]] | evaluates an expression | `$(x*y) # prints the current value of x*y` |
-| [']|(Single Quote Operator)| defines an equation for the time derivative (ODE) / next map iteration | `x' = -y` |
-| [,]|(Comma Operator)| defines an equation for the inverse map iteration | `x, = -y` |
+| ['](Single Quote Operator)| defines an equation for the time derivative (ODE) / next map iteration | `x' = -y` |
+| [,](Comma Operator)| defines an equation for the inverse map iteration | `x, = -y` |
 | [^ or **](Power Operator)]| indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` |
 
 Basic arithmetic operators, floating-point notation and parentheses work as expected: `a = (.4+1e-2)*(3.012-3.5E2)/2.2` 
@@ -35,7 +35,7 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | log10 | base 10 logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log10]] |`log10(100) # 2` |
 | mod | floating-point remainder, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `mod(1.3,1.1) # 0.2` |
 | pow | exponentiation, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `pow(2,0.5) # 1.41421...` |
-| pulse | pulse(x,y) = exp(x/y)/(y*(1+exp(x/y))^2), may be used as [approximate delta function](https://en.wikipedia.org/wiki/Dirac_delta_function) | `pulse (0,0.0001) # 2500` |
+| pulse | pulse(x,y) = exp(x/y)/(y*(1+exp(x/y))^2), may be used as [approximate delta function](https://en.wikipedia.org/wiki/Dirac_delta_function) (the area under the pulse is equal to 1) | `pulse (0,0.0001) # 2500` |
 | sigmoid | sigmoid(x,y) = 1/(1+exp(-x/y)), may be used as [smooth step function](https://en.wikipedia.org/wiki/Sigmoid_function) | `sigmoid (-1,1) # 0.268941... (1/e)` |
 | sign | sign(x) = -1 if x < 0, +1 if x > 0, 0 if x = 0, the [sign function](https://en.wikipedia.org/wiki/Sign_function) | `sign(-10.2) # -1` |
 | sin | sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sin]] |`sin(0) # 0` |
