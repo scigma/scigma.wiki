@@ -5,7 +5,7 @@ This is a complete list of
 
 ## Commands
 | Module | List of Associated Commands |
-| _general_ (defined in [scigma/__init.py](../scigma/master/scigma/__init.py)| ddsg |
+| _general_ (defined in [scigma/__init__.py](../__init__.py)| ddsg |
 
 ## Options
 
