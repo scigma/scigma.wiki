@@ -4,8 +4,10 @@ This is a complete list of
 * ***[built-in functions](#built-in-functions)*** available for the definition of dynamical equations (e.g. `sin` or `step`). Please note that the available operators and functions for [[viewing transformations]] are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
 
 ## Commands
+
 | Module | List of Associated Commands |
-| _general_ (defined in [scigma/__init__.py](../blob/master/scigma/__init__.py)| ddsg |
+|-|-|
+| _general_ (defined in [scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py)| ddsg |
 
 ## Options
 
