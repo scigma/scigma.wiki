@@ -1,7 +1,7 @@
 This is a complete list of
 * ***[special symbols](#special-symbols)*** used for the definition of dynamical equations (e.g. [[!]] or [[$]])
 * ***[built-in functions](#built-in-functions)*** available for the definition of dynamical equations (e.g. `sin` or `step`). Please note that the available operators and functions for [[viewing transformations]] are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
-* ***[commands](#commands)*** and ***[options](#options)*** available at the [[console|Manual/The Console]] (e.g. the `plot` or `3d` commands and the `dt` or `point.style` options). The distinction between _commands_ and _options_ is somewhat arbitrary: Usually, a command triggers some kind of computation or visible change in the user interface, while setting an option only adjusts an internal state variable (which affects future commands). Setting some options (like `mode`) will have some immediate visible side effects (like making new options available), though.    
+* ***[commands](#commands)*** and ***[options](#options)*** available at the [console](The Console) (e.g. the `plot` or `3d` commands and the `dt` or `point.style` options). The distinction between _commands_ and _options_ is somewhat arbitrary: Usually, a command triggers some kind of computation or visible change in the user interface, while setting an option only adjusts an internal state variable (which affects future commands). Setting some options (like `mode`) will have some immediate visible side effects (like making new options available), though.    
 
 ## Special Symbols
 
@@ -10,9 +10,9 @@ This is a complete list of
 | [[!]] | deletes an already defined dynamical variable or parameter | `!x` |
 | [[#]] |Hash Sign Comment]]| indicates a comment (everything after `#` is ignored) | `x = 10 # assigns a value of 10 to x` |
 | [[$]] | evaluates an expression | `$(x*y) # prints the current value of x*y` |
-| [['|Single Quote Operator]]| defines an equation for the time derivative (ODEs) / next map iteration | `x' = -y` |
-| [[,|Comma Operator]]| defines an equation for the inverse map iteration | `x, = -y` |
-| [[^ or **|Power Operator]]| indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` |
+| [']|(Single Quote Operator)| defines an equation for the time derivative (ODE) / next map iteration | `x' = -y` |
+| [,]|(Comma Operator)| defines an equation for the inverse map iteration | `x, = -y` |
+| [^ or **](Power Operator)]| indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` |
 
 Basic arithmetic operators, floating-point notation and parentheses work as expected: `a = (.4+1e-2)*(3.012-3.5E2)/2.2` 
 
@@ -35,13 +35,13 @@ Basic arithmetic operators, floating-point notation and parentheses work as expe
 | log10 | base 10 logarithm, see [[https://en.cppreference.com/w/cpp/numeric/math/log10]] |`log10(100) # 2` |
 | mod | floating-point remainder, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `mod(1.3,1.1) # 0.2` |
 | pow | exponentiation, see [[https://en.cppreference.com/w/cpp/numeric/math/fmod]] | `pow(2,0.5) # 1.41421...` |
-| pulse | pulse(x,y) = exp(x/y)/(y*(1+exp(x/y))^2), may be used as [[approximate delta function|https://en.wikipedia.org/wiki/Dirac_delta_function]] | `pulse (0,0.0001) # 2500` |
-| sigmoid | sigmoid(x,y) = 1/(1+exp(-x/y)), may be used as [[smooth step function |https://en.wikipedia.org/wiki/Sigmoid_function]] | `sigmoid (-1,1) # 0.268941... (1/e)` |
-| sign | sign(x) = -1 if x < 0, +1 if x > 0, 0 if x = 0, the [[sign function|https://en.wikipedia.org/wiki/Sign_function]] | `sign(-10.2) # -1` |
+| pulse | pulse(x,y) = exp(x/y)/(y*(1+exp(x/y))^2), may be used as [approximate delta function](https://en.wikipedia.org/wiki/Dirac_delta_function) | `pulse (0,0.0001) # 2500` |
+| sigmoid | sigmoid(x,y) = 1/(1+exp(-x/y)), may be used as [smooth step function](https://en.wikipedia.org/wiki/Sigmoid_function) | `sigmoid (-1,1) # 0.268941... (1/e)` |
+| sign | sign(x) = -1 if x < 0, +1 if x > 0, 0 if x = 0, the [sign function](https://en.wikipedia.org/wiki/Sign_function) | `sign(-10.2) # -1` |
 | sin | sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sin]] |`sin(0) # 0` |
 | sinh | hyperbolic sine, see [[https://en.cppreference.com/w/cpp/numeric/math/sinh]] |`sinh(0) # 0` |
 | sqrt | square root, see [[https://en.cppreference.com/w/cpp/numeric/math/sqrt]] | `sqrt(2) # 1.41421...` |
-| step |step(x,y) = 0 if x < y, 0.5 if x=y, 1 if x > y, the [[Heaviside step function|https://en.wikipedia.org/wiki/Heaviside_step_function]] | `step(3,2.9) # 1` |
+| step |step(x,y) = 0 if x < y, 0.5 if x=y, 1 if x > y, the [Heaviside step function](https://en.wikipedia.org/wiki/Heaviside_step_function) | `step(3,2.9) # 1` |
 | tan | tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tan]] |`tan(0) # 0` |
 | tanh | hyperbolic tangent, see [[https://en.cppreference.com/w/cpp/numeric/math/tanh]] |`tanh(0) # 0` |
 
