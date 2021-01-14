@@ -9,6 +9,6 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 
 **postconditions:** _None_
 
-affected by:
+**affected by:**
 * [`threads`](threads)
 * [`dt`](dt)
