@@ -7,18 +7,17 @@ This is a complete list of
 
 | Module | List of Associated Commands |
 |-|-|
-| _global_ ([scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py))| dfd |
-| [scigma/continuation.py](../blob/master/scigma/continuation.py)| dfd |
-| [scigma/equations.py](../blob/master/scigma/equations.py)| dfd |
-| [scigma/graphs.py](../blob/master/scigma/graphs.py)| dfd |
-| [scigma/guessing.py](../blob/master/scigma/guessing.py)| dfd |
-| [scigma/iteration.py](../blob/master/scigma/iteration.py)| dfd |
-| [scigma/manifolds.py](../blob/master/scigma/manifolds.py)| dfd |
-| [scigma/picking.py](../blob/master/scigma/picking.py)| dfd |
-| [scigma/style.py](../blob/master/scigma/style.py)| dfd |
-| [scigma/sweeping.py](../blob/master/scigma/sweeping.py)| dfd |
-| [scigma/view.py](../blob/master/scigma/view.py)| dfd |
-
+| _global_ ([scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py))| [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] |
+| [scigma/continuation.py](../blob/master/scigma/continuation.py)| [[cont]] |
+| [scigma/equations.py](../blob/master/scigma/equations.py)| [[equations]] |
+| [scigma/graphs.py](../blob/master/scigma/graphs.py)| [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] |
+| [scigma/guessing.py](../blob/master/scigma/guessing.py)| [[evals]], [[evecs]], [[guess]], [[guess*]] |
+| [scigma/iteration.py](../blob/master/scigma/iteration.py)| [[plot]], [[plot*]] |
+| [scigma/manifolds.py](../blob/master/scigma/manifolds.py)| [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] |
+| [scigma/picking.py](../blob/master/scigma/picking.py)| [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] |
+| [scigma/style.py](../blob/master/scigma/style.py)| [[dark]], [[light]] |
+| [scigma/sweeping.py](../blob/master/scigma/sweeping.py)| [[sweep]] |
+| [scigma/view.py](../blob/master/scigma/view.py)| [[2d]], [[3d]], [[axes]], [[cexpr]], [[crange]], [[fit]], [[xexpr]], [[xrange]], [[yexpr]], [[yrange]], [[zexpr]], [[zrange]] |
 
 ## Options
 
