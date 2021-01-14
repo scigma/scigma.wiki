@@ -7,11 +7,13 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 **preconditions**: 
 * An [[ODE]] or [[iterative map]] must already have been defined.
 
-**affected by:** [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`secval`](secval), [`secvar`](secvar), [`style`](style), [`threads`](threads)
-* If [`mode`](mode) is `map`, the program iterates the map and plots every [`nperiod`](nperiod)-th point.
-* If [`mode`](mode) is `ode`, the program integrates the differential equations for `n` time steps [`dt`](dt) and plots the trajectory.
-* If [`mode`](mode) is `strobe`, the program will plot every [`nperiod`](nperiod)-th point of the stroboscopic map of
+**affected by:** [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads)
+* If [`mode`](mode) is `map`, the command iterates the map and plots every [`nperiod`](nperiod)-th point.
+* If [`mode`](mode) is `ode`, the command integrates the differential equations for `n` time steps [`dt`](dt) and plots the trajectory.
+* If [`mode`](mode) is `strobe`, the command will plot every [`nperiod`](nperiod)-th point of the stroboscopic map of
 the differential equations with a time interval [`period`](period) (this is effectively the same behavior
 as for `ode`, with [`period`](period) x [`nperiod`](nperiod) as time step instead of [`dt`](dt)).
-
+* If [`mode`](mode) is `Poincare`, the command constructs a Poincare map for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every [`nperiod`](nperiod)-th point. [`maxtime`](maxtime) determines how far
+the program will integrate before giving up on finding an intersection. [`secdir`](secdir) determines
+whether the value of [`secdir`](secdir) should be increasing or decreasing at the intersection.
 * [`threads`](threads)
