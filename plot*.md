@@ -1,5 +1,5 @@
 ##### Summary:
-Iterates the current set of [[initial conditions]] and plots the resulting orbit of any [[map]] (including [[stroboscopic]] maps and [[Poincare]] maps) _including intermediate steps if_ [`nperiod`](nperiod) _is greater than 1_, creating a [[graph]]. This command is equivalent to the [`plot`](plot) command, if [`mode`](mode) is `ode` or [`nperiod`](nperiod) is 1.
+Iterates the current set of [[initial conditions]] and plots the resulting orbit of any type of [[map]], _including intermediate steps if_ [`nperiod`](nperiod) _is greater than 1_, creating a [[graph]]. This command is equivalent to the [`plot`](plot) command, if [`mode`](mode) is `ode` or [`nperiod`](nperiod) is 1.
 
 ##### Usage at the [console](ui-elements#the-console):
 `p[lot]* [n] [name]`
