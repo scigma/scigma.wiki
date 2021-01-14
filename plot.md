@@ -1,6 +1,6 @@
 Iterates the current set of [[initial conditions]] and plots the resulting orbit or trajectory.
 
-### Syntax at the [Console](ui-elements#the-console): 
+#### Syntax at the [Console](ui-elements#the-console): 
 `p[lot] [n] [name]`
 ### Arguments:
 * `n` is the number of iterations to plot (default is 1)
