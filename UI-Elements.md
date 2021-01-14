@@ -1,3 +1,3 @@
-## The Cursor
+# The Cursor
 
 ## The Console
