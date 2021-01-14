@@ -24,3 +24,4 @@ whether the value of [`secdir`](secdir) should be increasing or decreasing at th
 * If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately and the trajectory/orbit is calculated in the background.
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
+`scigma.iteration.plot(n, name)`
