@@ -1,15 +1,13 @@
 Iterates the current set of [[initial conditions]] and plots the resulting orbit or trajectory.
 
-[console](ui-elements#the-console) syntax: 
-* `p[lot] [n] [name]`
-
-arguments:
+### Syntax at the [Console](ui-elements#the-console): 
+`p[lot] [n] [name]`
+### Arguments:
 * `n` is the number of iterations to plot (default is 1)
 * `name` is an identifier that will be assigned to the resulting [[graph]] (default is `trXX`, where XX is a two-digit number that is increased for each new `plot` command)
-
-output: None
-
-affected by:
+### Output:
+None
+### Affected by:
 * [`threads`](threads)
 * [`dt`](dt)
 
