@@ -3,7 +3,7 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 
 ##### Usage at the [console](ui-elements#the-console):
 `p[lot] [n] [name]`
-* `n` is the number of iterations to plot (default is 1). If `n` is negative, the iteration will be backwards (using the [[inverse map]] or backwards [[integration]]).   
+* `n` is the number of iterations / points to plot (default is 1). If `n` is negative, the iteration will be backwards (using the [[inverse map]] or backwards [[integration]]).   
 * `name` is an identifier that will be assigned to the resulting [[graph]] (default is `trXX`, where XX is a two-digit number that is increased for each new `plot` command).
 
 ##### Preconditions: 
@@ -11,7 +11,7 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 
 ##### Affected by:
 [`atol`](atol), [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
-* If [`mode`](mode) is `map`, the command iterates the map and plots every [`nperiod`](nperiod)-th point.
+* If [`mode`](mode) is `map`, the command iterates the map [`nperiod`](nperiod) x `n` times and plots every [`nperiod`](nperiod)-th point.
 * If [`mode`](mode) is `ode`, the command integrates the differential equations for `n` time steps [`dt`](dt) and plots the trajectory.
 * If [`mode`](mode) is `strobe`, the command plots every [`nperiod`](nperiod)-th point of the stroboscopic map of
 the differential equations with a time interval [`period`](period) (this is effectively the same behavior
