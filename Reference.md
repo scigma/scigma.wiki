@@ -9,9 +9,9 @@ This is a complete list of
 |-|-|-|
 | _global_ | [scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py) | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] |
 | [[Continuation]] | [scigma/continuation.py](../blob/master/scigma/continuation.py)| [[cont]] |
-| [[Equation System]] | [scigma/equations.py](../blob/master/scigma/equations.py)| [[equations]] |
+| [[Equation Systems]] | [scigma/equations.py](../blob/master/scigma/equations.py)| [[equations]] |
 | [[Graphs]] |[scigma/graphs.py](../blob/master/scigma/graphs.py)| [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] |
-| [[Guessing]] | [scigma/guessing.py](../blob/master/scigma/guessing.py)| [[evals]], [[evecs]], [[guess]], [[guess*]] |
+| [[Fixed Points]] | [scigma/guessing.py](../blob/master/scigma/guessing.py)| [[evals]], [[evecs]], [[guess]], [[guess*]] |
 | [[Iteration and Integration]] | [scigma/iteration.py](../blob/master/scigma/iteration.py)| [[plot]], [[plot*]] |
 | [[Invariant Manifolds]] | [scigma/manifolds.py](../blob/master/scigma/manifolds.py)| [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] |
 | [[Picking Initial Conditions]] | [scigma/picking.py](../blob/master/scigma/picking.py)| [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] |
