@@ -5,19 +5,19 @@ This is a complete list of
 
 ## Commands
 
-|Submodule | Python Source | List of Associated Commands |
+|Submodule | Python Source | Associated Commands |
 |-|-|-|
-| _global_ | [scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py) | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] |
-| [[Continuation]] | [scigma/continuation.py](../blob/master/scigma/continuation.py)| [[cont]] |
-| [[Equation Systems]] | [scigma/equations.py](../blob/master/scigma/equations.py)| [[equations]] |
-| [[Graphs]] |[scigma/graphs.py](../blob/master/scigma/graphs.py)| [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] |
-| [[Fixed Points]] | [scigma/guessing.py](../blob/master/scigma/guessing.py)| [[evals]], [[evecs]], [[guess]], [[guess*]] |
-| [[Iteration and Integration]] | [scigma/iteration.py](../blob/master/scigma/iteration.py)| [[plot]], [[plot*]] |
-| [[Invariant Manifolds]] | [scigma/manifolds.py](../blob/master/scigma/manifolds.py)| [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] |
-| [[Picking Initial Conditions]] | [scigma/picking.py](../blob/master/scigma/picking.py)| [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] |
-| [[Style]] | [scigma/style.py](../blob/master/scigma/style.py)| [[dark]], [[light]] |
-| [[Sweeping]] | [scigma/sweeping.py](../blob/master/scigma/sweeping.py)| [[sweep]] |
-| [[Viewing Transformations]] | [scigma/view.py](../blob/master/scigma/view.py)| [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] |
+| _global_ | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] | [scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py) |
+| [[Continuation]] | [[cont]] | [scigma/continuation.py](../blob/master/scigma/continuation.py) |
+| [[Equation Systems]] |  [[equations]] | [scigma/equations.py](../blob/master/scigma/equations.py)|
+| [[Graphs]] | [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] | [scigma/graphs.py](../blob/master/scigma/graphs.py) |
+| [[Fixed Points]] | [[evals]], [[evecs]], [[guess]], [[guess*]] | [scigma/guessing.py](../blob/master/scigma/guessing.py) |
+| [[Iteration and Integration]] | [[plot]], [[plot*]] | [scigma/iteration.py](../blob/master/scigma/iteration.py) |
+| [[Invariant Manifolds]] | [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] | [scigma/manifolds.py](../blob/master/scigma/manifolds.py) |
+| [[Picking Initial Conditions]] | [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] | [scigma/picking.py](../blob/master/scigma/picking.py) |
+| [[Style]] | [[dark]], [[light]] | [scigma/style.py](../blob/master/scigma/style.py) |
+| [[Sweeping]] | [[sweep]] | [scigma/sweeping.py](../blob/master/scigma/sweeping.py) |
+| [[Viewing Transformations]] | [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] | [scigma/view.py](../blob/master/scigma/view.py) |
 
 ## Options
 
