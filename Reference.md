@@ -5,19 +5,19 @@ This is a complete list of
 
 ## Commands
 
-|Submodule | Python Source | Associated Commands |
-|-|-|-|
-| _global_ | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] | [scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py) |
-| [[Continuation]] | [[cont]] | [scigma/continuation.py](../blob/master/scigma/continuation.py) |
-| [[Equation Systems]] |  [[equations]] | [scigma/equations.py](../blob/master/scigma/equations.py)|
+|Submodule | Associated Commands | Associated Options | Python Source |
+|-|-|-|-|
+| _global_ | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] | [[echo]], [[threads]] | [scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py) |
+| [[Continuation]] | [[cont]] | [[a0]], [[a1]], [[ds]], [[dsmin]], [[dsmax]], [[epsl]], [[epsu]], [[epss]], [[rl0]], [[rl1]] | [scigma/continuation.py](../blob/master/scigma/continuation.py) |
+| [[Equation Systems]] |  [[equations]] | [[maxtime]], [[mode]], [[nperiod]], [[period]], [[secval]], [[secvar]], [[secdir]] | [scigma/equations.py](../blob/master/scigma/equations.py)|
 | [[Graphs]] | [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] | [scigma/graphs.py](../blob/master/scigma/graphs.py) |
-| [[Fixed Points]] | [[evals]], [[evecs]], [[guess]], [[guess*]] | [scigma/guessing.py](../blob/master/scigma/guessing.py) |
-| [[Iteration and Integration]] | [[plot]], [[plot*]] | [scigma/iteration.py](../blob/master/scigma/iteration.py) |
-| [[Invariant Manifolds]] | [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] | [scigma/manifolds.py](../blob/master/scigma/manifolds.py) |
+| [[Fixed Points]] | [[evals]], [[evecs]], [[guess]], [[guess*]] | [[tol]] | [scigma/guessing.py](../blob/master/scigma/guessing.py) |
+| [[Iteration and Integration]] | [[plot]], [[plot*]] | [[atol]], [[mxiter]], [[rtol]], [[type]] | [scigma/iteration.py](../blob/master/scigma/iteration.py) |
+| [[Invariant Manifolds]] | [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] | [[alpha]], [[arc]], [[fudge]], [[eps]], [[ninit]] | [scigma/manifolds.py](../blob/master/scigma/manifolds.py) |
 | [[Picking Initial Conditions]] | [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] | [scigma/picking.py](../blob/master/scigma/picking.py) |
-| [[Style]] | [[dark]], [[light]] | [scigma/style.py](../blob/master/scigma/style.py) |
-| [[Sweeping]] | [[sweep]] | [scigma/sweeping.py](../blob/master/scigma/sweeping.py) |
-| [[Viewing Transformations]] | [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] | [scigma/view.py](../blob/master/scigma/view.py) |
+| [[Style]] | [[dark]], [[light]] | [[color]], [[delay]], [[marker.size]], [[marker.style]], [[point.size]], [[point.style]], [[style]] | [scigma/style.py](../blob/master/scigma/style.py) |
+| [[Sweeping]] | [[sweep]] | | [scigma/sweeping.py](../blob/master/scigma/sweeping.py) |
+| [[Viewing Transformations]] | [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] |  [[cexpr]], [[xexpr]], [[yexpr]], [[zexpr]] | [scigma/view.py](../blob/master/scigma/view.py) |
 
 ## Options
 
