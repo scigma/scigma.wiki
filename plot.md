@@ -24,7 +24,7 @@ whether the value of [`secdir`](secdir) should be increasing or decreasing at th
 * If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately and the trajectory/orbit is calculated in the background.
 
 ##### At the [Python console](ui-elements#the-python-console):
-The `plot` command is implemented in [iteration.py](../tree/master/scigma/iteration.py) and may be used as follows:
+The `plot` command is implemented in [iteration.py](../tree/master/scigma/iteration.py) and can be called as follows:
 ```python
 g = scigma.iteration.plot(n, name)
 ```
