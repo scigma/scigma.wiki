@@ -7,7 +7,7 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 **preconditions**: 
 * An [[ODE]] or [[iterative map]] must already have been defined.
 
-**affected by:**
+**affected by:** [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`secval`](secval), [`secvar`](secvar), [`threads`](threads)
 * [`mode`](mode): 
 * [`dt`](dt)
 
