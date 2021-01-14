@@ -1,1 +1,1 @@
-[[Getting Started]] | [[Manual]] | [[Demos]] | [[Reference]]
+[[Getting Started]] | [[UI Elements]] | [[Demos]] | [[Reference]]
