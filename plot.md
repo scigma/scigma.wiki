@@ -8,7 +8,7 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 * An [[ODE]] or [[iterative map]] must already have been defined.
 
 **affected by:**
-* [`mode`](mode)
+* [`mode`](mode): 
 * [`dt`](dt)
 
 * [`threads`](threads)
