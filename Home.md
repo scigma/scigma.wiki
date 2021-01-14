@@ -1,1 +1,2 @@
 Welcome to the scigma wiki!
+The distinction between _commands_ and _options_ is somewhat arbitrary: Usually, a command triggers some kind of computation or visible change in the user interface, while setting an option only adjusts an internal state variable (which affects future commands). Setting some options (like `mode`) will have some immediate visible side effects (like making new options available), though.  
