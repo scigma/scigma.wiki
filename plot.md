@@ -23,5 +23,7 @@ whether the value of [`secdir`](secdir) should be increasing or decreasing at th
 * [`color`](color), [`delay`](delay), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style) and [`style`](style) influence the appearance of the resulting orbit/trajectory (see the description of the [[Style]] submodule).
 * If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately and the trajectory/orbit is calculated in the background.
 
-##### Usage at the [Python console](ui-elements#the-python-console):
+##### At the [Python console](ui-elements#the-python-console):
+The `plot` command is implemented in [iteration.py](../tree/master/scigma/iteration.py):
 `g = scigma.iteration.plot(n, name)`
+Its return value is a [[graph pyhton dictionary]]
