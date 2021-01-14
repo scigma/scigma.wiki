@@ -4,7 +4,7 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 ##### Usage at the [console](ui-elements#the-console):
 `p[lot] [n] [name]`
 * `n` is number of points to plot (default is 1). If `n` is negative, the iteration will be backwards (using the [[inverse map]] or backwards [[integration]]).   
-* `name` is an identifier that will be assigned to the resulting [[graph]] (default is `trXX`, where XX is a two-digit number that is increased for each new `plot` command).
+* `name` is an identifier that will be assigned to the resulting graph (default is `trXX`, where XX is a two-digit number that is increased for each new `plot` command).
 
 ##### Preconditions: 
 * An [[ODE]] or [[iterative map]] must already have been defined.
