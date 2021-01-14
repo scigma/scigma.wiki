@@ -7,7 +7,18 @@ This is a complete list of
 
 | Module | List of Associated Commands |
 |-|-|
-| _general_ (defined in [scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py)| ddsg |
+| _global_ ([scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py))| dfd |
+| [scigma/continuation.py](../blob/master/scigma/continuation.py)| dfd |
+| [scigma/equations.py](../blob/master/scigma/equations.py)| dfd |
+| [scigma/graphs.py](../blob/master/scigma/graphs.py)| dfd |
+| [scigma/guessing.py](../blob/master/scigma/guessing.py)| dfd |
+| [scigma/iteration.py](../blob/master/scigma/iteration.py)| dfd |
+| [scigma/manifolds.py](../blob/master/scigma/manifolds.py)| dfd |
+| [scigma/picking.py](../blob/master/scigma/picking.py)| dfd |
+| [scigma/style.py](../blob/master/scigma/style.py)| dfd |
+| [scigma/sweeping.py](../blob/master/scigma/sweeping.py)| dfd |
+| [scigma/view.py](../blob/master/scigma/view.py)| dfd |
+
 
 ## Options
 
