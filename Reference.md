@@ -21,6 +21,20 @@ This is a complete list of
 
 ## Options
 
+| Module | List of Associated Commands |
+|-|-|
+| _global_ ([scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py))| [[echo]], [[threads]] |
+| [scigma/continuation.py](../blob/master/scigma/continuation.py)| [[a0]], [[a1]], [[ds]], [[dsmin]], [[dsmax]], [[epsl]], [[epsu]], [[epss]], [[rl0]], [[rl1]] |
+| [scigma/equations.py](../blob/master/scigma/equations.py)| [[maxtime]], [[mode]], [[nperiod]], [[period]], [[secval]], [[secvar]], [[secdir]] |
+| [scigma/graphs.py](../blob/master/scigma/graphs.py)| [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] |
+| [scigma/guessing.py](../blob/master/scigma/guessing.py)| [[tol]] |
+| [scigma/iteration.py](../blob/master/scigma/iteration.py)| [[atol]], [[mxiter]], [[rtol]], [[type]] |
+| [scigma/manifolds.py](../blob/master/scigma/manifolds.py)| [[alpha]], [[arc]], [[fudge]], [[eps]], [[ninit]] |
+| [scigma/picking.py](../blob/master/scigma/picking.py)| [[anything???]] |
+| [scigma/style.py](../blob/master/scigma/style.py)| [[marker.size]], [[marker.style]], [[point.size]], [[point.style]], [[style]] |
+| [scigma/sweeping.py](../blob/master/scigma/sweeping.py)| [[anything???]] |
+| [scigma/view.py](../blob/master/scigma/view.py)| [[anything???]] |
+
 ## Special Symbols
 
 | Symbol | Description | Example |
