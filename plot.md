@@ -16,4 +16,5 @@ as for `ode`, with [`period`](period) x [`nperiod`](nperiod) as time step instea
 * If [`mode`](mode) is `Poincare`, the command constructs a Poincare map for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every [`nperiod`](nperiod)-th point. [`maxtime`](maxtime) determines how far
 the program will integrate before giving up on finding an intersection. [`secdir`](secdir) determines
 whether the value of [`secdir`](secdir) should be increasing or decreasing at the intersection.
-* [`threads`](threads)
+* [`color`](color), [`delay`](delay), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style) and [`style`](style) influence the appearance of the resulting orbit/trajectory (see the description of the [[Style]] submodule).
+* If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately and the trajectory/orbit is calculated in the background.
