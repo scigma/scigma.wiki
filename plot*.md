@@ -11,12 +11,12 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 
 ##### Affected by:
 [`atol`](atol), [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
-* If [`mode`](mode) is `map`, the command iterates the map [`nperiod`](nperiod) x `n` times and plots every point.
+* If [`mode`](mode) is `map`, the command iterates the map and plots every point.
 * If [`mode`](mode) is `ode`, the command integrates the differential equations for `n` time steps [`dt`](dt) and plots the trajectory.
-* If [`mode`](mode) is `strobe`, the command plots every [`nperiod`](nperiod)-th point of the stroboscopic map of
+* If [`mode`](mode) is `strobe`, the command plots every point of the stroboscopic map of
 the differential equations with a time interval [`period`](period) (this is effectively the same behavior
-as for `ode`, with [`period`](period) x [`nperiod`](nperiod) as time step instead of [`dt`](dt)).
-* If [`mode`](mode) is `Poincare`, the command constructs a Poincare map for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every [`nperiod`](nperiod)-th point. [`maxtime`](maxtime) determines how far
+as for `ode`, with [`period`](period) as time step instead of [`dt`](dt)).
+* If [`mode`](mode) is `Poincare`, the command constructs a Poincare map for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every point. [`maxtime`](maxtime) determines how far
 the program will integrate before giving up on finding an intersection. [`secdir`](secdir) determines
 whether the value of [`secdir`](secdir) should be increasing or decreasing at the intersection.
 * [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [[odessa]] library, which is the numerical integration backend. 
@@ -24,8 +24,8 @@ whether the value of [`secdir`](secdir) should be increasing or decreasing at th
 * If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately and the trajectory/orbit is calculated in the background.
 
 ##### At the [Python console](ui-elements#the-python-console):
-The `plot` command is implemented in [iteration.py](../tree/master/scigma/iteration.py) and can be called as follows:
+The `plot*` command is implemented in [iteration.py](../tree/master/scigma/iteration.py) and can be called as follows:
 ```python
-g = scigma.iteration.plot(n, name)
+g = scigma.iteration.plot(n, name, showall=True)
 ```
 The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
