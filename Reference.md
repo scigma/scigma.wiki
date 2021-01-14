@@ -1,23 +1,23 @@
 This is a complete list of
 * ***[commands](#commands)*** and ***[options](#options)*** available at the [console](The-Console) (e.g. the `plot` or `3d` commands and the `dt` or `point.style` options). The distinction between _commands_ and _options_ is somewhat arbitrary: Usually, a command triggers some kind of computation or visible change in the user interface, while setting an option only adjusts an internal state variable (which affects future commands). Setting some options (like `mode`) will have some immediate visible side effects (like making new options available), though.  
 * ***[special symbols](#special-symbols)*** used for the definition of dynamical equations (e.g. [[!]] or [[$]]).
-* ***[built-in functions](#built-in-functions)*** available for the definition of dynamical equations (e.g. `sin` or `step`). Please note that the available operators and functions for [[viewing transformations]] are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
+* ***[built-in functions](#built-in-functions)*** available for the definition of dynamical equations (e.g. `sin` or `step`). Please note that the available operators and functions for [viewing transformations](Viewing-Transformations) are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
 
 ## Commands
 
-| Module | List of Associated Commands |
-|-|-|
-| _global_ ([scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py))| [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] |
-| [scigma/continuation.py](../blob/master/scigma/continuation.py)| [[cont]] |
-| [scigma/equations.py](../blob/master/scigma/equations.py)| [[equations]] |
-| [scigma/graphs.py](../blob/master/scigma/graphs.py)| [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] |
-| [scigma/guessing.py](../blob/master/scigma/guessing.py)| [[evals]], [[evecs]], [[guess]], [[guess*]] |
-| [scigma/iteration.py](../blob/master/scigma/iteration.py)| [[plot]], [[plot*]] |
-| [scigma/manifolds.py](../blob/master/scigma/manifolds.py)| [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] |
-| [scigma/picking.py](../blob/master/scigma/picking.py)| [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] |
-| [scigma/style.py](../blob/master/scigma/style.py)| [[dark]], [[light]] |
-| [scigma/sweeping.py](../blob/master/scigma/sweeping.py)| [[sweep]] |
-| [scigma/view.py](../blob/master/scigma/view.py)| [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] |
+|Submodule | Python Source | List of Associated Commands |
+|-|-|-|
+| _global_ | [scigma/\_\_init\_\_.py](../blob/master/scigma/__init__.py) | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] |
+| [[Continuation]] | [scigma/continuation.py](../blob/master/scigma/continuation.py)| [[cont]] |
+| [[Equation System]] | [scigma/equations.py](../blob/master/scigma/equations.py)| [[equations]] |
+| [[Graphs]] |[scigma/graphs.py](../blob/master/scigma/graphs.py)| [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] |
+| [[Guessing]] | [scigma/guessing.py](../blob/master/scigma/guessing.py)| [[evals]], [[evecs]], [[guess]], [[guess*]] |
+| [[Iteration and Integration]] | [scigma/iteration.py](../blob/master/scigma/iteration.py)| [[plot]], [[plot*]] |
+| [[Invariant Manifolds]] | [scigma/manifolds.py](../blob/master/scigma/manifolds.py)| [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] |
+| [[Picking Initial Conditions]] | [scigma/picking.py](../blob/master/scigma/picking.py)| [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] |
+| [[Style]] | [scigma/style.py](../blob/master/scigma/style.py)| [[dark]], [[light]] |
+| [[Sweeping]] | [scigma/sweeping.py](../blob/master/scigma/sweeping.py)| [[sweep]] |
+| [[Viewing Transformations]] | [scigma/view.py](../blob/master/scigma/view.py)| [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] |
 
 ## Options
 
