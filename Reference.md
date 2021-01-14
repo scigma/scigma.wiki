@@ -1,9 +1,9 @@
 This is a complete list of
-* ***[commands](#commands)*** and ***[options](#options)*** available at the [console](The-Console) (e.g. the `plot` or `3d` commands and the `dt` or `point.style` options). The distinction between _commands_ and _options_ is somewhat arbitrary: Usually, a command triggers some kind of computation or visible change in the user interface, while setting an option only adjusts an internal state variable (which affects future commands). Setting some options (like `mode`) will have some immediate visible side effects (like making new options available), though.  
+* ***[commands](#commands-and-options)*** and ***[options](#commands-and-options)*** available at the [console](The-Console) (e.g. the `plot` or `3d` commands and the `dt` or `point.style` options). 
 * ***[special symbols](#special-symbols)*** used for the definition of dynamical equations (e.g. [[!]] or [[$]]).
 * ***[built-in functions](#built-in-functions)*** available for the definition of dynamical equations (e.g. `sin` or `step`). Please note that the available operators and functions for [viewing transformations](Viewing-Transformations) are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
 
-## Commands
+## Commands and Options
 
 |Submodule | Associated Commands | Associated Options |
 |-|-|-|
@@ -14,7 +14,7 @@ This is a complete list of
 | [[Fixed Points]] | [[evals]], [[evecs]], [[guess]], [[guess*]] | [[tol]] |
 | [[Iteration and Integration]] | [[plot]], [[plot*]] | [[atol]], [[mxiter]], [[rtol]], [[type]] |
 | [[Invariant Manifolds]] | [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] | [[alpha]], [[arc]], [[fudge]], [[eps]], [[ninit]] |
-| [[Picking Initial Conditions]] | [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] |
+| [[Picking Initial Conditions]] | [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] | |
 | [[Style]] | [[dark]], [[light]] | [[color]], [[delay]], [[marker.size]], [[marker.style]], [[point.size]], [[point.style]], [[style]] |
 | [[Sweeping]] | [[sweep]] | |
 | [[Viewing Transformations]] | [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] |  [[cexpr]], [[xexpr]], [[yexpr]], [[zexpr]] |
