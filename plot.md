@@ -8,7 +8,7 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 * An [[ODE]] or [[iterative map]] must already have been defined.
 
 **affected by:** [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`secval`](secval), [`secvar`](secvar), [`style`](style), [`threads`](threads)
-* [`mode`](mode): 
+* If [`mode`](mode) is `map`, the program iterates the map and plots every [`nperiod`](nperiod)-th point.
 * [`dt`](dt)
 
 * [`threads`](threads)
