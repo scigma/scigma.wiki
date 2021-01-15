@@ -10,7 +10,6 @@ The `data` command is implemented in [\_\_init\_\_.py](../tree/master/scigma/__i
 ```python
 scigma.data("1234.56")
 ```
-The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
 
 ##### Related Commands
 [`dataln`](dataln), [`error`](error), [`errorln`](errorln), [`note`](note), [`warn`](warn), [`warnln`](warnln), [`write`](write), [`writeln`](writeln)
