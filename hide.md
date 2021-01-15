@@ -5,7 +5,7 @@ Makes the specified [graph](graphs) invisible.
 `hide [graph]`
 
 ##### Arguments:
-* `graph` is the name of the graph that will be hidden. If the graph does not exist, an error is reported. If no argument is given, the currently selected graph is used as argument.
+* `graph` is the name of the graph. If the graph does not exist, an error is reported. If no argument is given, the currently selected graph is used.
 
 ##### Preconditions:
 If the `graph` argument is not specified, a graph must be currently [selected](picking-initial-conditions#selecting-a-graph), or an error is reported.
