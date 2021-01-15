@@ -17,4 +17,4 @@ scigma.graphs.show("mf03")
 ```
 
 ##### Related Commands
-[`delete`](delete), [`hide`](hide), [`save`](save)
+[`delete`](delete), [`hide`](hide), [`replay`](replay), [`save`](save)
