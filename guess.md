@@ -1,5 +1,5 @@
 ##### Summary:
-Starts at the current set of [[initial conditions]] as initial guess and looks for a [[fixed point]] of the specified [[ODE]] or [[map]], using [[Newtons method]]. On success, a [[graph]] (or a number of graphs if there were several initial conditions) visualizing the detected fixed point(s) is created, and some information on location and stability is written to the [console](ui-elements#the-console). On failure, no 
+Starts at the current set of [[initial conditions]] as initial guess and looks for a [[fixed point]] of the specified [[ODE]] or [[map]], using [[Newton's method]]. On success, a [[graph]] (or a number of graphs if there were several initial conditions) visualizing the detected fixed point(s) is created, and some information on location and stability is written to the [console](ui-elements#the-console). On failure, no 
 
 ##### Usage at the console:
 `g[uess] [name]`
@@ -14,7 +14,10 @@ Starts at the current set of [[initial conditions]] as initial guess and looks f
 [`atol`](atol), [`color`](color), [`dt`](dt), [`marker.size`](marker.size), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
 * If [`mode`](mode) is not `ode`, the command looks for a fixed point of the [`nperiod`](nperiod)-th iterate of the map. Unstable fixed points are marked with an empty square, stable fixed points are marked with a square with a dot in the center.
 * If [`mode`](mode) is `ode`, the command looks for a steady state solution of the dynamical system. Unstable equilibria are marked with an empty circle, stable equilibria are marked with a circle with a dot in the center.
-* [`tol`](tol) is the tolerance of [[Newtons method]]
+* [`tol`](tol) is the tolerance of [[Newton's method]]
+* [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [[odessa]] library, which is the numerical integration backend (used if [`mode`](mode) is `strobe` or `Poincare`).  
+* [`period`](period) is used if [`mode`](mode) is `strobe`
+* [`maxtime`](maxtime), [`secdir`](secdir), [`secval`](secval) and [`secdir`](secdir) are used if [`mode`](mode) is `Poincare`
 * [`color`](color) and [`marker.size`](marker.size) affect the size and color of the markers mentioned above (see also the description of the [[Style]] submodule).
 * If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately while still searching for fixed points in the background.
 
