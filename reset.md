@@ -1,14 +1,14 @@
 ##### Summary:
-Deletes all [[graphs]] and [equations](equation-systems) resets the  
+Deletes all [[graphs]] and [equations](equation-systems), resets the [view](viewing-transformations) to the default [`2d`](2d) x-y view with range \[1,1\]x\[-1,1\] and resets all options to their default values.
 
 ##### Usage at the [console](ui-elements#the-console):
-`cl[ear]`
+`res[et]`
 
 ##### At the [Python console](ui-elements#the-python-console):
-The `clear` command is implemented in [graphs.py](../tree/master/scigma/graphs.py) and can be called as follows:
+The `reset` command is implemented in [\_\_init.py\_\_](../tree/master/scigma/__init__.py) and can be called as follows:
 ```python
-scigma.graphs.clear()
+scigma.reset()
 ```
 
 ##### Related Commands
-[`delete`](delete), [`reset`](reset)
+[`clear`](clear)
