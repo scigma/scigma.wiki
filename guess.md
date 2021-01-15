@@ -10,10 +10,9 @@ Starts at the current set of [[initial conditions]] as initial guess and looks f
 
 ##### Output (on success only):
 * A list of all variable values at the fixed point(s).
-* The spectrum of eigenvalues of the linearized dynamics at the fixed point(s) (or, the spectrum of [[Floquet multipliers]] of the periodic point(s)):
+* The spectrum of eigenvalues of the linearized dynamics at the fixed point(s) (or, the spectrum of [[Floquet multipliers]] of the periodic point(s)) - here are some examples:
     - `1RS / 2CU`: one real stable eigenvalue / Floquet multiplier, two complex-conjugate unstable eigenvalues / Floquet multipliers.
     - `1RN / 1RU / 2CS`: one real neutral eigenvalue / Floquet multiplier , one real unstable eigenvalue / Floquet multiplier, two complex-conjugate stable eigenvalues / Floquet multipliers.
-    - etc.  
 
 ##### Affected by:
 [`atol`](atol), [`color`](color), [`dt`](dt), [`marker.size`](marker.size), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
