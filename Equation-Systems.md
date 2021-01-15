@@ -1,3 +1,16 @@
+adf
+daf
+daf
+df
+df
+dg
+dsg
+dsag
+sagds
+gdsg
+asg
+
+
 ## Specifying Dynamical Equations
 ### Internal Parser
 
