@@ -13,10 +13,10 @@ Iterates the current set of [[initial conditions]] and plots the resulting orbit
 [`atol`](atol), [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
 * If [`mode`](mode) is `map`, the command iterates the map and plots every [`nperiod`](nperiod)-th point.
 * If [`mode`](mode) is `ode`, the command integrates the differential equations for `n` time steps [`dt`](dt) and plots the trajectory.
-* If [`mode`](mode) is `strobe`, the command plots every [`nperiod`](nperiod)-th point of the [stroboscopic map](equation-systems#stroboscopic-map) of
+* If [`mode`](mode) is `strobe`, the command plots every [`nperiod`](nperiod)-th point of the [stroboscopic maps](equation-systems#stroboscopic-map) of
 the differential equations with a time interval [`period`](period) (this is effectively the same behavior
 as for `ode`, with [`period`](period)*[`nperiod`](nperiod) as time step instead of [`dt`](dt)).
-* If [`mode`](mode) is `Poincare`, the command constructs the [Poincaré map](equation-systems#Poincaré-map) for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every [`nperiod`](nperiod)-th point. [`maxtime`](maxtime) determines how far
+* If [`mode`](mode) is `Poincare`, the command constructs the [Poincaré map](equation-systems#Poincaré-maps) for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every [`nperiod`](nperiod)-th point. [`maxtime`](maxtime) determines how far
 the program will integrate before giving up on finding an intersection. [`secdir`](secdir) determines
 whether the value of [`secdir`](secdir) should be increasing or decreasing at the intersection.
 * [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [[odessa]] library, which is the numerical integration backend. 
