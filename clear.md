@@ -2,7 +2,7 @@
 Deletes all [[graphs]].
 
 ##### Usage at the [console](ui-elements#the-console):
-`clear`
+`cl[ear]`
 
 ##### At the [Python console](ui-elements#the-python-console):
 The `clear` command is implemented in [graphs.py](../tree/master/scigma/graphs.py) and can be called as follows:
