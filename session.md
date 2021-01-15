@@ -5,7 +5,7 @@ Saves everything printed to the [console](ui-elements#the-console) to a text fil
 `session <filepath> [lines]`        _(`filepath` argument is optional with [tkinter](https://wiki.python.org/moin/TkInter)_ installed)
 
 ##### Arguments:
-* `filepath` is the path of the output file. If the argument is not specified and the user has [tkinter](https://wiki.python.org/moin/TkInter) installed, a file save dialog opens, otherwise, an error is reported.
+* `filepath` is the path of the output file. If the argument is not specified and the user has [tkinter](https://wiki.python.org/moin/TkInter) installed, a file save dialog opens, otherwise, an error is reported. Relative paths are interpreted with respect to the current working directory of the Python interpreter.
 * `lines` is the total number of lines to be stored in the file (counting backwards from the last displayed line). If this argument is not provided, the complete session is saved.
 
 ##### At the [Python console](ui-elements#the-python-console):
