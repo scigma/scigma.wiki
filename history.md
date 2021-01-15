@@ -2,7 +2,7 @@
 Saves the command history of the [console](ui-elements#the-console) to a text file.
 
 ##### Usage at the console:
-`history <filepath> [lines]`        _(_`filepath` _argument is optional with [tkinter](https://wiki.python.org/moin/TkInter)_ installed)
+`history <filepath> [lines]`        _(`filepath` argument is optional with [tkinter](https://wiki.python.org/moin/TkInter)_ installed)
 
 ##### Arguments:
 * `filepath` is the path of the output file. If the argument is not specified and the user has [tkinter](https://wiki.python.org/moin/TkInter) installed, a file save dialog opens, otherwise, an error is reported.
