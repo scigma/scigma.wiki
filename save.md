@@ -18,4 +18,4 @@ scigma.graphs.save("tr01", "myfile.txt")
 ```
 
 ##### Related Commands
-[`delete`](delete), [`replay`](replay), [`save`](save), [`show`](show)
+[`delete`](delete), [`hide`](hide), [`replay`](replay), [`show`](show)
