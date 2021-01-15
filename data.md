@@ -13,3 +13,4 @@ scigma.data("Hello world!")
 The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
 
 ##### Related Commands
+[`dataln`](dataln), [`error`](error), [`errorln`](errorln), [`note`](note), [`warn`](warn), [`write`](write)
