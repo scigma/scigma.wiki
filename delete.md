@@ -17,4 +17,4 @@ scigma.graphs.delete("fp05")
 ```
 
 ##### Related Commands
-[`clear`](clear), [`hide`](hide), [`save`](save), [`show`](show)
+[`clear`](clear), [`hide`](hide), [`replay`](replay), [`save`](save), [`show`](show)
