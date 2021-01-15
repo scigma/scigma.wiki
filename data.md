@@ -8,7 +8,7 @@ Outputs some text to the [console](ui-elements#the-console), using the default c
 ##### At the [Python console](ui-elements#the-python-console):
 The `data` command is implemented in [\_\_init\_\_.py](../tree/master/scigma/__init__.py) and can be called as follows:
 ```python
-scigma.data("Hello world!")
+scigma.data("1234.56")
 ```
 The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
 
