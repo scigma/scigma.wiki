@@ -1,0 +1,20 @@
+##### Summary:
+Deletes a single [[graph]].
+
+##### Usage at the [console](ui-elements#the-console):
+`del[ete] [graph]`
+
+##### Arguments:
+* `graph` is the name of the graph that is deleted. If the graph does not exist, an error is reported.
+
+##### Preconditions:
+If the `graph` argument is not specified, a graph must be [[selected]], or an error is reported.
+
+##### At the [Python console](ui-elements#the-python-console):
+The `delete` command is implemented in [graphs.py](../tree/master/scigma/graphs.py) and can be called as follows:
+```python
+scigma.graphs.delete()
+```
+
+##### Related Commands
+[`clear`](clear), [`hide`](hide), [`save`](save), [`show`](show)
