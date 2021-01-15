@@ -13,7 +13,7 @@ If the `graph` argument is not specified, a graph must be currently [selected](p
 ##### At the [Python console](ui-elements#the-python-console):
 The `delete` command is implemented in [graphs.py](../tree/master/scigma/graphs.py) and can be called as follows:
 ```python
-scigma.graphs.delete()
+scigma.graphs.delete("fp05")
 ```
 
 ##### Related Commands
