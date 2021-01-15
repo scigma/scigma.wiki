@@ -8,7 +8,7 @@ Deletes a single [graph](graphs).
 * `graph` is the name of the graph that is deleted. If the graph does not exist, an error is reported. If no argument is given, the currently selected graph is deleted.
 
 ##### Preconditions:
-If the `graph` argument is not specified, a graph must be currently [selected](picking#selection), or an error is reported.
+If the `graph` argument is not specified, a graph must be currently [selected](picking-initial-conditions#selecting-a-graph), or an error is reported.
 
 ##### At the [Python console](ui-elements#the-python-console):
 The `delete` command is implemented in [graphs.py](../tree/master/scigma/graphs.py) and can be called as follows:
