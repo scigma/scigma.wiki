@@ -5,7 +5,7 @@ Deletes a single [graph](graphs).
 `del[ete] [graph]`
 
 ##### Arguments:
-* `graph` is the name of the graph that is deleted. If the graph does not exist, an error is reported. If no argument is given, the currently selected graph is deleted.
+* `graph` is the name of the graph. If the graph does not exist, an error is reported. If no argument is given, the currently selected graph is deleted.
 
 ##### Preconditions:
 If the `graph` argument is not specified, a graph must be currently [selected](picking-initial-conditions#selecting-a-graph), or an error is reported.
