@@ -34,4 +34,4 @@ namedFixedPoint = scigma.guessing.guess("name", showall=True)
 The command returns a [[graph python dictionary]] (or a list of such dictionaries) containing the data/metadata of the found fixed point.
 
 ##### Related Commands
-[`guess*`](guess*)
+[`guess`](guess)
