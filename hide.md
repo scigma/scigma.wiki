@@ -17,4 +17,4 @@ scigma.graphs.hide("tr01")
 ```
 
 ##### Related Commands
-[`delete`](delete), [`save`](save), [`show`](show)
+[`delete`](delete), [`replay`](replay), [`save`](save), [`show`](show)
