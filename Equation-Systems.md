@@ -4,7 +4,7 @@
 ### Python Scripts
 
 ## Supported Types of Dynamical Systems
-### Discrete Dynamical Systems
-### Ordinary Differential Equations (ODEs)
+### Iterated Maps
+### ODEs
 ### Stroboscopic Maps
 ### Poincar‌é Maps 
