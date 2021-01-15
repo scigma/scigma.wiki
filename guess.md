@@ -21,7 +21,7 @@ Starts at the current set of [[initial conditions]] as initial guess and looks f
 * [`tol`](tol) is the tolerance of [[Newton's method]]
 * [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [[odessa]] library, which is the numerical integration backend (used if [`mode`](mode) is `strobe` or `Poincare`).  
 * [`period`](period) is used to construct the [stroboscopic map](equation-systems#stroboscopic-maps) if [`mode`](mode) is `strobe`
-* [`maxtime`](maxtime), [`secdir`](secdir), [`secval`](secval) and [`secdir`](secdir) are used to construct the [Poincaré map](equation-systems#Poincaré-map) if [`mode`](mode) is `Poincare`
+* [`maxtime`](maxtime), [`secdir`](secdir), [`secval`](secval) and [`secdir`](secdir) are used to construct the [Poincaré map](equation-systems#Poincaré-maps) if [`mode`](mode) is `Poincare`
 * [`color`](color) and [`marker.size`](marker.size) affect the size and color of the markers mentioned above (see also the description of the [[Style]] submodule).
 * If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately while still searching for fixed points in the background.
 
