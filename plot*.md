@@ -30,3 +30,6 @@ trajectory = scigma.iteration.plot(100, showall=True)
 namedTrajectory = scigma.iteration.plot(100, "name", showall=True)
 ```
 The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
+
+##### Related Commands
+[`plot`](plot)
