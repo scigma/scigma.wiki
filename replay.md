@@ -10,6 +10,9 @@ Replays the specified [graph](graphs) on the screen, starting with the first poi
 ##### Preconditions:
 If the `graph` argument is not specified, a graph must be currently [selected](picking-initial-conditions#selecting-a-graph), or an error is reported.
 
+##### Affected by:
+[`delay`](delay)
+
 ##### At the [Python console](ui-elements#the-python-console):
 The `replay` command is implemented in [graphs.py](../tree/master/scigma/graphs.py) and can be called as follows:
 ```python
