@@ -22,8 +22,9 @@ Starts at the current set of [[initial conditions]] as initial guess and looks f
 * If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately while still searching for fixed points in the background.
 
 ##### At the [Python console](ui-elements#the-python-console):
-The `plot` command is implemented in [iteration.py](../tree/master/scigma/iteration.py) and can be called as follows:
+The `guess` command is implemented in [guessing.py](../tree/master/scigma/guessing.py) and can be called as follows:
 ```python
-g = scigma.iteration.plot(n, name)
+fixedPoint = scigma.guessing.guess()
+namedFixedPoint = scigma.guessing.guess("name") 
 ```
-The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
+The command returns a [[graph python dictionary]] (or a list of such dictionaries) containing the data/metadata of the found fixed point.
