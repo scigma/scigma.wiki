@@ -10,7 +10,6 @@ The `error` command is implemented in [\_\_init\_\_.py](../tree/master/scigma/__
 ```python
 scigma.error("Error!")
 ```
-The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
 
 ##### Related Commands
 [`data`](data), [`dataln`](dataln), [`errorln`](errorln), [`note`](note), [`warn`](warn), [`warnln`](warnln), [`write`](write), [`writeln`](writeln)
