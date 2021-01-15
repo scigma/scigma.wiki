@@ -1,7 +1,7 @@
 ##### Summary:
 Switches the user interface to a dark theme (with white text on black background).
 
-##### Usage at the console:
+##### Usage at the [console](ui-elements#the-console):
 `dark`
 
 ##### At the [Python console](ui-elements#the-python-console):
