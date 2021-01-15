@@ -1,5 +1,5 @@
 ##### Summary:
-Deletes a single [[graph]].
+Deletes a single [graph](graphs).
 
 ##### Usage at the [console](ui-elements#the-console):
 `del[ete] [graph]`
