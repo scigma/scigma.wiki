@@ -1,7 +1,7 @@
 ##### Summary:
 Outputs some text to the [console](ui-elements#the-console), using the default color for numerical data (dark green).
 
-##### Usage at the [console](ui-elements#the-console):
+##### Usage at the console:
 `data <text>`
 * `text` is a sequence of characters that will be written to the console. If the sequence contains spaces, the whole sequence must be enclosed in double quotes (e.g. `data "Hello world!"`). Double quotes are not printable, as are all non-ASCII characters.    
 
