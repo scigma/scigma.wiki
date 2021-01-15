@@ -26,6 +26,7 @@ whether the value of [`secdir`](secdir) should be increasing or decreasing at th
 ##### At the [Python console](ui-elements#the-python-console):
 The `plot` command is implemented in [iteration.py](../tree/master/scigma/iteration.py) and can be called as follows:
 ```python
-g = scigma.iteration.plot(n, name)
+trajectory = scigma.iteration.plot(100)
+namedTrajectory = scigma.iteration.plot(100, "name")
 ```
 The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
