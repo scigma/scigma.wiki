@@ -1,11 +1,11 @@
 This is a complete list of
-* ***[commands](#commands-and-options)*** and ***[options](#commands-and-options)*** available at the [console](ui-elements#the-console) (e.g. the `plot` or `3d` commands and the `dt` or `point.style` options). 
+* ***[commands](#commands-and-settings)*** and ***[settings](#commands-and-settings)*** available at the [console](ui-elements#the-console) (e.g. the `plot` or `3d` commands and the `dt` or `point.style` settings). 
 * ***[special symbols](#special-symbols)*** used for the definition of dynamical equations (e.g. [[!]] or [[$]]).
 * ***[built-in functions](#built-in-functions)*** available for the definition of dynamical equations (e.g. `sin` or `step`). Please note that the available operators and functions for [viewing transformations](viewing-transformations) are _not_ exactly equivalent to the set of built-in functions: Viewing transformations must use GLSL built-in functions. Please consult [[https://www.khronos.org/registry/OpenGL-Refpages/gl4/index.php]] for a list of permitted GLSL built-in functions (i.e. all functions available for GLSL 1.50).
 
-## Commands and Options
+## Commands and Settings
 
-|Submodule | Associated Commands | Associated Options |
+|Submodule | Associated Commands | Associated Settings |
 |-|-|-|
 | _global_ | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] | [[echo]], [[threads]] |
 | [[Continuation]] | [[cont]] | [[a0]], [[a1]], [[ds]], [[dsmin]], [[dsmax]], [[epsl]], [[epsu]], [[epss]], [[rl0]], [[rl1]] |
