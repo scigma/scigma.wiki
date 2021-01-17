@@ -1,5 +1,4 @@
-##### Summary:
-Outputs a line of text to the [console](ui-elements#the-console), using the default color for warning messages (orange).
+The `warnln` command outputs a line of text to the [console](ui-elements#the-console), using the default color for warning messages (orange).
 
 ##### Usage at the console:
 `warnln <text>`
