@@ -1,5 +1,4 @@
-##### Summary:
-Deletes all [[graphs]].
+The `clear` command deletes all [[graphs]].
 
 ##### Usage at the [console](ui-elements#the-console):
 `cl[ear]`
