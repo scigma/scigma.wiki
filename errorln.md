@@ -1,5 +1,4 @@
-##### Summary:
-Outputs a line of text to the [console](ui-elements#the-console), using the default color for error messages (red).
+The `errorln` command outputs a line of text to the [console](ui-elements#the-console), using the default color for error messages (red).
 
 ##### Usage at the console:
 `errorln <text>`
