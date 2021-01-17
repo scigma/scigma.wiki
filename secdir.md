@@ -6,7 +6,7 @@ The `secdir` setting is the direction in which intersections of a [Poincaré map
 `+`
 
 ##### Usage at the [console](ui-elements#the-console):
-`secdir`     _print current value_ <br>
+`secdir` _print current value_ <br>
 `secdir -` _set new value (`+` or `-` only)_
 
 ##### Affects these commands:
