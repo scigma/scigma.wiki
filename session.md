@@ -1,5 +1,4 @@
-##### Summary:
-Saves everything printed to the [console](ui-elements#the-console) to a text file.
+The `session` command saves everything printed to the [console](ui-elements#the-console) to a text file.
 
 ##### Usage at the console:
 `session <filepath> [lines]`        _(`filepath` argument is optional with [tkinter](https://wiki.python.org/moin/TkInter)_ installed)
