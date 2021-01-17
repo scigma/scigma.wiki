@@ -1,5 +1,4 @@
-##### Summary:
-Outputs a line of text to the [console](ui-elements#the-console), using the default color for numerical data (dark green).
+The `dataln` command outputs a line of text to the [console](ui-elements#the-console), using the default color for numerical data (dark green).
 
 ##### Usage at the console:
 `dataln <text>`
