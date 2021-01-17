@@ -3,8 +3,6 @@ Deletes a single [graph](graphs).
 
 ##### Usage at the [console](ui-elements#the-console):
 `del[ete] [graph]`
-
-##### Arguments:
 * `graph` is the name of the graph. If the graph does not exist, an error is reported. If no argument is given, the currently selected graph is deleted.
 
 ##### Preconditions:
