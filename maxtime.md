@@ -3,8 +3,8 @@ The `maxtime` setting is the longest expected time interval between two successi
 ##### Default value: 
 `100.0`
 ##### Usage at the [console](ui-elements#the-console):
-`maxtime`     _prints the current value_ <br>
-`maxtime 50.` _sets the value (positive floating-point values only)_
+`maxtime`     _print current value_ <br>
+`maxtime 50.` _set new value (positive floating-point values only)_
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
 The `maxtime` setting is implemented in [equations.py](../tree/master/scigma/equations.py) and can be accessed as follows:
