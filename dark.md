@@ -1,5 +1,4 @@
-##### Summary:
-Switches the user interface to a dark theme (with white text on black background).
+The `dark` command switches the user interface to a dark theme (with white text on black background).
 
 ##### Usage at the [console](ui-elements#the-console):
 `dark`
