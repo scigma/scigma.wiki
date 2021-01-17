@@ -1,4 +1,4 @@
-The [`plot`] command iterates the current set of [[initial conditions]] and plots the resulting orbit or trajectory, creating a [[graph]].
+The `plot` command iterates the current set of [[initial conditions]] and plots the resulting orbit or trajectory, creating a [[graph]].
 
 ##### Usage at the [console](ui-elements#the-console):
 `p[lot] [n] [name]`
