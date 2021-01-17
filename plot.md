@@ -1,4 +1,3 @@
-##### Summary:
 Iterates the current set of [[initial conditions]] and plots the resulting orbit or trajectory, creating a [[graph]].
 
 ##### Usage at the [console](ui-elements#the-console):
