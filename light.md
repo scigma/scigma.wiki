@@ -1,4 +1,4 @@
-The `light` command witches the user interface to a light theme (with black text on white background).
+The `light` command switches the user interface to a light theme (with black text on white background).
 
 ##### Usage at the [console](ui-elements#the-console):
 `light`
