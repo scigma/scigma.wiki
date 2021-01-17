@@ -1,5 +1,4 @@
-##### Summary:
-Makes the specified [graph](graphs) visible if it was previously hidden.
+The `show` command makes the specified [graph](graphs) visible if it was previously hidden.
 
 ##### Usage at the [console](ui-elements#the-console):
 `show [graph]`
