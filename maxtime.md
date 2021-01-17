@@ -21,3 +21,6 @@ scigma.equations.maxtime(123);
 ```
 ##### Related Settings:
 [`secdir`](secdir), [`secval`](secval), [`secvar`](secvar)
+
+
+
