@@ -1,5 +1,4 @@
-##### Summary:
-Outputs a line of text to the [console](ui-elements#the-console), using the default color (white for [[dark]] background, black for [[light]] background).
+The `writeln` command outputs a line of text to the [console](ui-elements#the-console), using the default color (white for [[dark]] background, black for [[light]] background).
 
 ##### Usage at the console:
 `writeln <text>`
