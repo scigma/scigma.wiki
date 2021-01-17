@@ -1,5 +1,4 @@
-##### Summary:
-Outputs some text to the [console](ui-elements#the-console), using the default color for warning messages (orange).
+The `warn` command outputs some text to the [console](ui-elements#the-console), using the default color for warning messages (orange).
 
 ##### Usage at the console:
 `warn <text>`
