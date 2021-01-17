@@ -1,6 +1,6 @@
 <img align="right" src="images/EquationsSettingsPoincare.png">
 
-The `secdir` setting is the direction in which intersections of a [Poincaré map](equation-systems#Poincaré-maps) with the plane [`secvar`](secvar) = [`secval`](secval) are detected (`+` means increasing values, `-` means decreasing values).
+The `secdir` setting is the direction in which intersections of a [Poincaré map](equation-systems#Poincaré-maps) with the plane [`secvar`](secvar) = [`secval`](secval) are detected (`+` for increasing values, `-` for decreasing values).
 
 ##### Default value: 
 `+`
