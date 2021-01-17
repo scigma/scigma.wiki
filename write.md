@@ -1,5 +1,4 @@
-##### Summary:
-Outputs some text to the [console](ui-elements#the-console), using the default color (white for [[dark]] background, black for [[light]] background).
+The `write` command outputs some text to the [console](ui-elements#the-console), using the default color (white for [[dark]] background, black for [[light]] background).
 
 ##### Usage at the console:
 `write <text>`
