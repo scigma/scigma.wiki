@@ -1,5 +1,4 @@
-##### Summary:
-Outputs a line of text to the [console](ui-elements#the-console), using the default color for notes (bright cyan).
+The `note` command outputs a line of text to the [console](ui-elements#the-console), using the default color for notes (bright cyan).
 
 ##### Usage at the console:
 `note <text>`
