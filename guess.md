@@ -1,5 +1,4 @@
-##### Summary:
-Starts at the current set of [[initial conditions]] as initial guess and looks for a [[fixed point]] using [[Newton's method]]. On success, a [[graph]] (or a number of graphs if there were several initial conditions) visualizing the detected fixed point(s) is created. Also, some information regarding location and stability of the detected point(s) is written to the [console](ui-elements#the-console).
+The `guess` command looks for a [[fixed point]] using [[Newton's method]], starting at the current set of [[initial conditions]] as initial guess. On success, a [[graph]] (or a number of graphs if there were several initial conditions) visualizing the detected fixed point(s) is created. Also, some information regarding location and stability of the detected point(s) is written to the [console](ui-elements#the-console).
 
 ##### Usage at the console:
 `g[uess] [name]`
