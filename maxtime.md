@@ -4,7 +4,7 @@ The `maxtime` setting is the longest expected time interval between two successi
 `100.0`
 
 ##### Usage at the [console](ui-elements#the-console):
-`maxtime 50.` _sets the value (positive floating-point value only)_<br>
+`maxtime 50.` _sets the value (positive floating-point values only)_<br>
 `maxtime`     _prints the current value_
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
