@@ -1,4 +1,4 @@
-The **`data`** command outputs some text to the [console](ui-elements#the-console), using the default color for numerical data (dark green).
+The `data` command outputs some text to the [console](ui-elements#the-console), using the default color for numerical data (dark green).
 
 ##### Usage at the console:
 `data <text>`
