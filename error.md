@@ -1,5 +1,4 @@
-##### Summary:
-Outputs some text to the [console](ui-elements#the-console), using the default color for error messages (red).
+The `error` command outputs some text to the [console](ui-elements#the-console), using the default color for error messages (red).
 
 ##### Usage at the console:
 `error <text>`
