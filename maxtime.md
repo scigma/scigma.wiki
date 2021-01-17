@@ -6,6 +6,9 @@ The `maxtime` setting is the longest expected time interval between two successi
 `maxtime`     _print current value_ <br>
 `maxtime 50.` _set new value (positive floating-point values only)_
 
+##### Affects these commands:
+[`guess`](guess), [`guess*`](guess*), [`plot`](plot), [`plot*`](plot*), 
+
 ##### Usage at the [Python console](ui-elements#the-python-console):
 The `maxtime` setting is implemented in [equations.py](../tree/master/scigma/equations.py) and can be accessed as follows:
 ```python
@@ -14,3 +17,4 @@ maxtime = scigma.equations.maxtime()
 # set new value
 scigma.equations.maxtime(123);
 ```
+
