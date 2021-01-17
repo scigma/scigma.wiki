@@ -7,7 +7,7 @@ The `secvar` setting is the [dynamical variable](equation-systems#variables) whi
 
 ##### Usage at the [console](ui-elements#the-console):
 `secvar` _print current value_ <br>
-`secval y` _set new value (only names of dynamical variables are allowed)_
+`secvar y` _set new value (only names of dynamical variables are allowed)_
 
 ##### Affects these commands:
 [`guess`](guess), [`guess*`](guess*), [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*) [`plot`](plot), [`plot*`](plot*) 
