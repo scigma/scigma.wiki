@@ -1,5 +1,4 @@
-##### Summary:
-Saves the command history of the [console](ui-elements#the-console) to a text file.
+The `history` command saves the command history of the [console](ui-elements#the-console) to a text file.
 
 ##### Usage at the console:
 `history <filepath> [lines]`        _(`filepath` argument is optional with [tkinter](https://wiki.python.org/moin/TkInter)_ installed)
