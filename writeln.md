@@ -8,7 +8,7 @@ Outputs a line of text to the [console](ui-elements#the-console), using the defa
 ##### At the [Python console](ui-elements#the-python-console):
 The `writeln` command is implemented in [\_\_init\_\_.py](../tree/master/scigma/__init__.py) and can be called as follows:
 ```python
-scigma.writeln("Don't do it!")
+scigma.writeln("Hello World!")
 ```
 
 ##### Related Commands
