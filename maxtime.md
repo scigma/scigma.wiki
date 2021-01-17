@@ -3,4 +3,4 @@ The `maxtime` setting is the time between two successive intersections of a [Poi
 ##### Usage at the [console](ui-elements#the-console):
 
 
-##### Usage at the [Python console)(ui-elements#the-python-console):
+##### Usage at the [Python console](ui-elements#the-python-console):
