@@ -1,4 +1,6 @@
-##### Purpose:
-Maximum time between two successive intersections of a [Poincaré map](equation-systems#Poincaré-maps). If this time is exceeded during any command that iterates the Poincaré map (e.g. [`plot`](plot) or [`guess`](guess)), the command will stop with an error.
+The `maxtime` setting is the time between two successive intersections of a [Poincaré map](equation-systems#Poincaré-maps). If this time is exceeded during any command that iterates the Poincaré map (e.g. [`plot`](plot) or [`guess`](guess)), the command will stop with an error.
 
-##### Usage at the [console](
+##### Usage at the [console](ui-elements#the-console):
+
+
+##### Usage at the [Python console)(ui-elements#the-python-console):
