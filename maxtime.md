@@ -4,7 +4,13 @@ The `maxtime` setting is the longest expected time interval between two successi
 `100.0`
 
 ##### Usage at the [console](ui-elements#the-console):
-`maxtime 50.` _sets the value (positive floating-point values only)_<br>
 `maxtime`     _prints the current value_
+`maxtime 50.` _sets the value (positive floating-point values only)_<br>
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
+```python
+# get current value
+maxtime = scigma.equations.maxtime()
+# set new value
+scigma.equations.maxtime(123);
+```
