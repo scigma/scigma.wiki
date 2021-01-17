@@ -17,4 +17,5 @@ maxtime = scigma.equations.maxtime()
 # set new value
 scigma.equations.maxtime(123);
 ```
-
+##### Related Settings:
+[`secdir`](secdir), [`secval`](secval), [`secvar`](secvar)
