@@ -4,7 +4,7 @@ The `maxtime` setting is the longest expected time interval between two successi
 `100.0`
 
 ##### Usage at the [console](ui-elements#the-console):
-`maxtime 50.` _sets the value (positive floating-point value only)
+`maxtime 50.` _sets the value (positive floating-point value only)<br>
 `maxtime`     _prints the current value
 ````
 
