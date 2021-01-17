@@ -4,6 +4,9 @@ The `maxtime` setting is the longest expected time interval between two successi
 `100.0`
 
 ##### Usage at the [console](ui-elements#the-console):
-
+````
+maxtime 50.
+maxtime
+````
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
