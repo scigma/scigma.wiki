@@ -1,5 +1,4 @@
-##### Summary:
-Makes the specified [graph](graphs) invisible.
+The `hide` command makes the specified [graph](graphs) invisible.
 
 ##### Usage at the [console](ui-elements#the-console):
 `hide [graph]`
