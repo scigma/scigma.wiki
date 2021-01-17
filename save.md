@@ -1,5 +1,4 @@
-##### Summary:
-Saves the data of the specified [graph](graphs) to a text file (see also the description of the [file format](graphs#saving-graphs-to-disk)).
+The `save` command saves the data of the specified [graph](graphs) to a text file (see also the description of the [file format](graphs#saving-graphs-to-disk)).
 
 ##### Usage at the [console](ui-elements#the-console):
 `sav[e] [graph] [filepath]`
