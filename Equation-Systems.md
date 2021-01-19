@@ -2,7 +2,7 @@
 <img align="left" src="images/latex/Omega.png" width=10>
 <img align="left" src="images/latex/gamma.png" width=6>
 <img src="https://render.githubusercontent.com/render/math?math=\omega">
-<img src="https://render.githubusercontent.com/render/math?math=\Omega">
+<img src="https://render.githubusercontent.com/render/math?math=\Omega,\gamma">
 <img src="https://render.githubusercontent.com/render/math?math=\gamma">
 <img align="right" src="images/latex/fharmosc.png" width=200>
 
