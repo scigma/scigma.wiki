@@ -1,4 +1,4 @@
-SCIGMA supports two basic types of equation systems, namely [iterated maps](https://en.wikipedia.org/wiki/Iterated_function) and [ODEs](equation-systems#ordinary-differential-equations-odes)
+SCIGMA supports two basic types of equation systems, namely [iterated maps](https://en.wikipedia.org/wiki/Iterated_function) and first-order [ODEs](https://en.wikipedia.org/wiki/Ordinary_differential_equation)
 
 <img align="left" src="images/latex/omega.png" width=10>
 <img align="left" src="images/latex/Omega.png" width=10>
