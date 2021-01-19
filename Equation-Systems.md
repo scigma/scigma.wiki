@@ -1,10 +1,8 @@
-SCIGMA supports two basic types of dynamical systems, namely [iterated maps](https://en.wikipedia.org/wiki/Iterated_function) and first-order [ODEs](https://en.wikipedia.org/wiki/Ordinary_differential_equation). An example for each of those are the [Hénon Map](https://en.wikipedia.org/wiki/H%C3%A9non_map)
+SCIGMA supports two basic types of dynamical systems, namely [iterated maps](https://en.wikipedia.org/wiki/Iterated_function) and first-order [ODEs](https://en.wikipedia.org/wiki/Ordinary_differential_equation). An example for each of those are the
 
-<img align="center" src="images/latex/fharmosc.png" width=200>
-
-and the [forced harmonic oscillator](https://en.wikipedia.org/wiki/Harmonic_oscillator#Driven_harmonic_oscillators)
-
-<img align="center" src="images/latex/fharmosc.png" width=200>
+|[Hénon Map](https://en.wikipedia.org/wiki/H%C3%A9non_map)|[forced harmonic oscillator](https://en.wikipedia.org/wiki/Harmonic_oscillator#Driven_harmonic_oscillators)|
+|-|-|
+|<img align="center" src="images/latex/fharmosc.png" width=200>|<img align="center" src="images/latex/fharmosc.png" width=200>|
 
 
 <img align="left" src="images/latex/omega.png" width=10>
