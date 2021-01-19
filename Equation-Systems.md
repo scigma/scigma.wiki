@@ -7,8 +7,8 @@ SCIGMA supports two basic types of dynamical systems, namely [iterated maps](htt
 (note that for the Hénon map, which is a 2-dimensional system, the inverse equations, for stepping backwards, are also given). 
 
 There are two ways to define dynamical systems: 
-  * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console) or by loading a [[SCIGMA script file]]
-  * As a set of [Python functions](equation-systems#python-equations) 
+  * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console) or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
+  * As a set of [Python functions](equation-systems#python-equations). If specifying the equations with the internal parser is not feasible. 
 
 This wiki uses the following nomenclature for the building blocks of dynamical systems:
 
