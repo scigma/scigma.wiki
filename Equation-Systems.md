@@ -11,9 +11,9 @@ There are two ways to define dynamical systems:
   * As a set of [Python functions](equation-systems#python-equations). If specifying the equations with the internal parser is not feasible. 
 
 Regardless of the type of dynamical system and of the way equations are defined, SCIGMA distinguishes these types of user defined symbols:
-  * **variables**: The dynamical variables, i.e. (_x_, _y_) and (_x_, _v_) in the two examples above.
-  * **parameters**: The independent parameters, which may be changed by the user, but will not change their value during iteration/integration. (_a_, _b_) and , _A_, <img src="https://render.githubusercontent.com/render/math?math=\gamma">, _k_, _m_, ) in the two examples above.
-  * **(constant) functions**:
+  * **variables**: Dynamical variables, i.e. (_x_, _y_) and (_x_, _v_) in the two examples above.
+  * **parameters**: Independent parameters, which may be changed by the user, but will not change their value during iteration/integration. (_a_, _b_) and (_A_, <img src="https://render.githubusercontent.com/render/math?math=\gamma">, _k_, _m_, <img src="https://render.githubusercontent.com/render/math?math=\Omega">) in the two examples above.
+  * **(constant) functions**: Functions depending on variables or parameters, _F_ and src="https://render.githubusercontent.com/render/math?math=\omega"> in the forced harmonic oscillator example.
   * **step/time**: _t_ is a reserved symbol for the iteration step / current time that may be used for the definition of non-autonomous systems.
 
 <img align="left" src="images/latex/omega.png" width=10>
