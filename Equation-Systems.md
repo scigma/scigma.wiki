@@ -10,8 +10,11 @@ There are two ways to define dynamical systems:
   * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console) or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
   * As a set of [Python functions](equation-systems#python-equations). If specifying the equations with the internal parser is not feasible. 
 
-This wiki uses the following nomenclature for the building blocks of dynamical systems:
-
+Regardless of the type of dynamical system and of the way equations are defined, SCIGMA distinguishes these types of user defined symbols:
+  * **variables**: The dynamical variables, i.e. (_x_, _y_) and (_x_, _v_) in the two examples above.
+  * **parameters**: The independent parameters, which may be changed by the user, but will not change their value during iteration/integration. (_a_, _b_) and (<img align="left" src="images/latex/gamma.png" width=6>, _A_, _k_, _m_, <img align="left" src="images/latex/Omega.png" width=10>) in the two examples above.
+  * **(constant) functions**:
+  * **step/time**: _t_ is a reserved symbol for the iteration step / current time that may be used for the definition of non-autonomous systems.
 
 <img align="left" src="images/latex/omega.png" width=10>
 <img align="left" src="images/latex/Omega.png" width=10>
