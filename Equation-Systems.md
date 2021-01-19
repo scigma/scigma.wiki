@@ -2,7 +2,7 @@ SCIGMA supports two basic types of dynamical systems, namely [iterated maps](htt
 
 |[Hénon Map](https://en.wikipedia.org/wiki/H%C3%A9non_map)|[Forced Harmonic Oscillator](https://en.wikipedia.org/wiki/Harmonic_oscillator#Driven_harmonic_oscillators)|
 |-|-|
-|<img align="center" src="images/latex/henon.png" width=200>|<img align="center" src="images/latex/fharmosc.png" width=200>|
+|<img align="center" src="images/latex/henon.png" width=210>|<img align="center" src="images/latex/fharmosc.png" width=200>|
 
 (note that for the Hénon map, which is a 2-dimensional system, the inverse equations (for stepping backwards) are also given). 
 
