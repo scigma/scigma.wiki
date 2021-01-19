@@ -8,7 +8,7 @@ SCIGMA supports two basic types of dynamical systems, namely [iterated maps](htt
 
 There are two ways to define dynamical systems: 
   * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console) or by loading a [[SCIGMA script file]]
-  * As a set of [Python functions](equation-systems#python-equation-scripts) 
+  * As a set of [Python functions](equation-systems#python-equations) 
 
 This wiki uses the following nomenclature for the building blocks of dynamical systems:
 
@@ -42,7 +42,7 @@ adfadklgjdsgadskf dkfdksjfdskfjdsalkfjdsalökfjdkls lsdfj lkösdafj lkdsöfj sdl
 
 ### Deletion Operator
 
-## Python Equations Scripts
+## Python Equations
 
 ## Examples: 
 ### The Henon Map
