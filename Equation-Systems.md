@@ -17,13 +17,19 @@ Regardless of the type of dynamical system and of the way equations are defined,
   * **step/time**: _t_ is a reserved symbol for the iteration step / current time that may be used for the definition of non-autonomous systems.
 
 ## The Internal Equation Parser
-Consider using the internal parser if
-  * you would like to analyze a manageable set of equations 
-  * that fit onto one screen or less and
+Using the internal parser to define a dynamical system is a good choice if
+  * there is a manageable number of equations 
+  * that fit onto one screen or less (including width) and
   * that do not benefit from any control structures or language constructs like loops and arrays.
-One big advantage you will get in return is the automatic symbolical calculation of the Jacobian, which is both accurate and convenient.
+
+One big advantage of the internal parser is the automatic symbolical calculation of the Jacobian, which is both accurate and convenient.
 
 ### Variables
+A variable is defined by appending the `'` post-fix to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
+````
+x' = x-1
+````
+Whether this is interpreted as a time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
 
 ### Parameters
 
