@@ -27,6 +27,7 @@ One big advantage of the internal parser is the automatic symbolical calculation
 ### Variables
 <img align="right" src="images/InternalParserVariables1.png">
 A variable is defined by appending the `'` operator to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
+<img align="right" src="images/InternalParserVariables1.png">
 ````
 x' = x-1
 ````
@@ -55,6 +56,10 @@ The first line creates the two parameters `b` and `y`, the second line turns the
 
 ### Functions 
 
+<img align="right" src="images/InternalParserVariables2.png">
+<img align="right" src="images/InternalParserVariables3.png">
+<img align="right" src="images/InternalParserParameters1.png">
+<img align="right" src="images/InternalParserParameters2.png">
 ### Constant Functions
 
 ### Evaluation Operator
