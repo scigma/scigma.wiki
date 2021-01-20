@@ -25,17 +25,18 @@ Using the internal parser to define a dynamical system is a good choice if
 One big advantage of the internal parser is the automatic symbolical calculation of the Jacobian, which is both accurate and convenient.
 
 ### Variables
+<img align="right" src="images/InternalParserVariables1.png">
 A variable is defined by appending the `'` operator to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
-<img align="right" src="images/latex/henon.png" width=210><img align="right" src="images/latex/henon.png" width=210>
 ````
 x' = x-1
 ````
 If the symbol `x` was already defined before, the old numerical value of `x` is kept, otherwise `x` is initialized with zero. Whether the equation above is interpreted as the time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
-<br>
+<img align="right" src="images/InternalParserVariables2.png">
 The current value of the variable can be set with:
 ````
 x = 0.5
 ````
+<img align="right" src="images/InternalParserVariables3.png">
 If an iterated map is defined, it can be useful to define the inverse map as well (otherwise, [[backward stepping]] as well as looking for [[stable manifolds]] will not work). This is done by appending the `,` operator to the variable name and providing the right hand side:
 ````
 x, = x+1
@@ -43,10 +44,12 @@ x, = x+1
 Note that all inverse equations are ignored whenever [`mode`](mode) is not equal to `map`.
 
 ### Parameters
+<img align="right" src="images/InternalParserParameters1.png">
 Assigning a value to an unused symbol creates a parameter:
 ````
 a = 2
 ````
+<img align="right" src="images/InternalParserParameters2.png">
 Parameters are also created implicitly (initialized to zero) when symbols appear for the first time in any expression:
 ````
 x' = b*x + y
