@@ -20,7 +20,7 @@ Regardless of the type of dynamical system and of the way equations are defined,
 Consider using the internal parser if
   * you would like to analyze a manageable set of equations 
   * that fit onto one screen or less and
-  * and do not benefit from any control structures or language constructs like loops and arrays.
+  * that do not benefit from any control structures or language constructs like loops and arrays.
 One big advantage you will get in return is the automatic symbolical calculation of the Jacobian, which is both accurate and convenient.
 
 ### Variables
