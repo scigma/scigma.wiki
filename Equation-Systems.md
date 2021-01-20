@@ -32,6 +32,7 @@ x' = x-1
 ````
 If the symbol `x` was already defined before, the old numerical value of `x` is kept, otherwise `x` is initialized with zero. Whether the equation above is interpreted as the time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
 The current value of the variable can be set with:
+<img align="right" src="images/InternalParserVariables2.png">
 ````
 x = 0.5
 ````
@@ -55,7 +56,7 @@ The first line creates the two parameters `b` and `y`, the second line turns the
 
 ### Functions 
 
-<img align="right" src="images/InternalParserVariables2.png">
+
 <img align="right" src="images/InternalParserVariables3.png">
 <img align="right" src="images/InternalParserParameters1.png">
 <img align="right" src="images/InternalParserParameters2.png">
