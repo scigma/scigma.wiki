@@ -7,7 +7,7 @@ SCIGMA supports two basic types of dynamical systems, namely [iterated maps](htt
 (note that for the Hénon map, which is a 2-dimensional system, the inverse equations, for stepping backwards, are also given). 
 
 There are two ways to define dynamical systems: 
-  * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console) or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
+  * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console), at the [equation](ui-elements/equation-panel)/[value](ui-elements/value-panel) panels, or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
   * As a set of [Python functions](equation-systems#python-equations). If specifying the equations with the internal parser is not feasible. 
 
 Regardless of the type of dynamical system and of the way equations are defined, SCIGMA distinguishes these types of user defined symbols:
@@ -26,10 +26,11 @@ One big advantage of the internal parser is the automatic symbolical calculation
 
 ### Variables
 A variable is defined by appending the `'` operator to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
+<img align="right" src="images/latex/henon.png" width=210><img align="right" src="images/latex/henon.png" width=210>
 ````
 x' = x-1
 ````
-If the symbol `x` was already defined, the old numerical value of `x` is kept, otherwise `x` is initialized with zero. Whether the equation above is interpreted as the time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
+If the symbol `x` was already defined before, the old numerical value of `x` is kept, otherwise `x` is initialized with zero. Whether the equation above is interpreted as the time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
 <br>
 The current value of the variable can be set with:
 ````
@@ -42,6 +43,16 @@ x, = x+1
 Note that all inverse equations are ignored whenever [`mode`](mode) is not equal to `map`.
 
 ### Parameters
+Assigning a value to an unused symbol creates a parameter:
+````
+a = 2
+````
+Parameters are also created implicitly (initialized to zero) when symbols appear for the first time in any expression:
+````
+x' = b*x + y
+y' = -x
+````
+The first line creates the two parameters `b` and `y`, the second line turns the parameter `y` into a variable.
 
 ### Functions 
 
