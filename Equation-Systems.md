@@ -29,7 +29,7 @@ A variable is defined by appending the `'` operator to the variable name and pro
 ````
 x' = x-1
 ````
-If the symbol `x` was already defined, the old numerical value of `x` is kept, otherwise `x` is initialized with zero. Whether the equation above is interpreted as the time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
+If the symbol `x` was already defined before, the old numerical value of `x` is kept, otherwise `x` is initialized with zero. Whether the equation above is interpreted as the time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
 <br>
 The current value of the variable can be set with:
 ````
@@ -42,6 +42,16 @@ x, = x+1
 Note that all inverse equations are ignored whenever [`mode`](mode) is not equal to `map`.
 
 ### Parameters
+Assigning a value to an unused symbol creates a parameter:
+````
+a = 2
+````
+Parameters are also created implicitly when symbols appear for the first time in any expression:
+````
+x' = b*x + y
+y' = -x
+````
+The first line creates the two parameters `b` and `y`, the second line turns the parameter `y` into a variable.
 
 ### Functions 
 
