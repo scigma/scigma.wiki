@@ -37,6 +37,7 @@ The current value of the variable can be set with:
 x = 0.5
 ````
 If an iterated map is defined, it can be useful to define the inverse map as well (otherwise, [[backward stepping]] as well as looking for [[stable manifolds]] will not work). This is done by appending the `,` operator to the variable name and providing the right hand side:
+<img align="right" src="images/InternalParserVariables3.png">
 ````
 x, = x+1
 ````
@@ -44,10 +45,12 @@ Note that all inverse equations are ignored whenever [`mode`](mode) is not equal
 
 ### Parameters
 Assigning a value to an unused symbol creates a parameter:
+<img align="right" src="images/InternalParserParameters1.png">
 ````
 a = 2
 ````
 Parameters are also created implicitly (initialized to zero) when symbols appear for the first time in any expression:
+<img align="right" src="images/InternalParserParameters2.png">
 ````
 x' = b*x + y
 y' = -x
@@ -57,9 +60,9 @@ The first line creates the two parameters `b` and `y`, the second line turns the
 ### Functions 
 
 
-<img align="right" src="images/InternalParserVariables3.png">
-<img align="right" src="images/InternalParserParameters1.png">
-<img align="right" src="images/InternalParserParameters2.png">
+
+
+
 ### Constant Functions
 
 ### Evaluation Operator
