@@ -49,6 +49,7 @@ Assigning a value to an unused symbol creates a parameter:
 ````
 a = 2
 ````
+
 <img align="right" src="images/InternalParserParameters2.png">
 Parameters are also created implicitly (initialized to zero) when symbols appear for the first time in any expression:
 ````
