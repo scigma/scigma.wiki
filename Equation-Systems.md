@@ -25,11 +25,21 @@ Using the internal parser to define a dynamical system is a good choice if
 One big advantage of the internal parser is the automatic symbolical calculation of the Jacobian, which is both accurate and convenient.
 
 ### Variables
-A variable is defined by appending the `'` post-fix to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
+A variable is defined by appending the `'` operator to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
 ````
 x' = x-1
 ````
-Whether this is interpreted as a time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
+If the symbol `x` was already defined, the old numerical value of `x` is kept, otherwise `x` is initialized with zero. Whether the equation above is interpreted as the time-derivative of an ODE or the step of an iterated map, depends on the [`mode`](mode) setting (see also [Analysis Modes](equation-systems#analysis-modes)).
+<br>
+The current value of the variable can be set with:
+````
+x = 0.5
+````
+If an iterated map is defined, it can be useful to define the inverse map as well (otherwise, [[backward stepping]] as well as looking for [[stable manifolds]] will not work). This is done by appending the `,` operator to the variable name and providing the right hand side:
+````
+x, = x+1
+````
+Note that all inverse equations are ignored whenever [`mode`](mode) is not equal to `map`.
 
 ### Parameters
 
