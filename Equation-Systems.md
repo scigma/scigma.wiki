@@ -25,7 +25,6 @@ Using the internal parser to define a dynamical system is a good choice if
 One big advantage of the internal parser is the automatic symbolical calculation of the Jacobian, which is both accurate and convenient.
 
 ### Variables
-<img align="right" src="images/InternalParserVariables1.png">
 A variable is defined by appending the `'` operator to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
 <img align="right" src="images/InternalParserVariables1.png">
 ````
