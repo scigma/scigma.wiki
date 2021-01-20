@@ -26,6 +26,7 @@ One big advantage of the internal parser is the automatic symbolical calculation
 
 ### Variables
 A variable is defined by appending the `'` operator to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
+<img align="right" src="images/latex/henon.png" width=210><img align="right" src="images/latex/henon.png" width=210>
 ````
 x' = x-1
 ````
