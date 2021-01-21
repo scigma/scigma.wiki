@@ -60,7 +60,7 @@ y' = -x
 The first line creates the two parameters `b` and `y`, the second line turns the parameter `y` into a variable.
 
 ### Functions 
-The assignment creates a function rather than a parameter if the right hand side contains at least one user defined symbol: 
+An assignment creates a function rather than a parameter if the right hand side contains at least one user defined symbol: 
 ```
 zSquare = z**2
 ```
