@@ -80,7 +80,7 @@ will change the effective equation to <img src="https://render.githubusercontent
 ### Builtin mathematical functions
 Aside from the operators `+`, `-`, `*`, `/` and `**`, there are a number of mathematical functions that can be used for the definition of equations:
 ```
-x' = (sin(x) * sqrt(y)) / pow(x, 0.1)
+x' = (sin(x) - sqrt(y)) / pow(x, 0.1)
 ```
 The [list of builtin functions](reference#built-in-functions) has a short description of all available mathematical functions.
 
