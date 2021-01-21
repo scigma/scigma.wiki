@@ -91,7 +91,7 @@ cos(0)            # prints out 1
 2^(3+1)           # prints out 16
 ...
 ``` 
-Whenever an expression contains user defined symbols, the `$`-operator can be used to replace any symbol by it's current numerical value:
+Whenever an expression contains user defined symbols, the `$`-operator can be used to replace any symbol by its current numerical value:
 ```
 x = 1.2
 $x/2              # prints out 0.6
@@ -101,7 +101,7 @@ z = $(x/2 + y*3)  # assigns the value 3.6 to the parameter z
 Please do not use the evaluation operator `$` inside a function definition, because it will yield unexpected results:
 ```
 y = 1
-z = x+$y          # equivalent to z = x + y, NOT z = x+1
+z = x+$y          # equivalent to z = x+y, NOT z = x+1
 ```
 
 ### The Deletion Operator
