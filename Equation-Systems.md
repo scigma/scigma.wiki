@@ -64,15 +64,15 @@ The assignment creates a function rather than a parameter if the right hand side
 ```
 xSquare = x**2
 ```
-The newly defined function `xSquare` keeps track of `x` and updates itself accordingly when `x` changes or is completely redefined. The same goes for all expressions depending on user defined symbols. Consider the following example:
+The newly defined function `xSquare` keeps track of `x` and updates itself accordingly when `x` changes or is completely redefined. The same goes for all expressions depending on user defined symbols. Entering the following line illustrates this point:
 ```
 x' = xSquare + a**b
 ```
-This will result in the effective dynamical equation <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2} %2B a^{b}">. Redefining `b` as 
+This will promote `x` from parameter to dynamical variable. As a result, `xSquare` is not listed as constant function anymore (i.e. not independent of `t` and all dynamical variables) in the [equation panel](ui-elements#equation-panel). The resulting effective dynamical equation for `x` is <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2} %2B a^{b}">. Redefining `b` as 
 ```
 b=x+y
 ``` 
-will change the effective equation to <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2} %2B a^{x %2B y}">. Because of the implicit update of previous definitions, the order in which you enter a set of equations does not matter.   
+will change the effective equation to <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2} %2B a^{x %2B y}">. Due to the implicit update of previous definitions, the order in which you enter a set of equations does not matter.   
 
 ### Evaluation Operator
 
