@@ -112,6 +112,15 @@ The `!` operator removes the immediately following variable, parameter or functi
 Note that this may fail if there are other symbols depending on the symbol to be removed.
 
 ## Python Equations
+Using an external python file parser to define a dynamical system is a good choice if
+  * there is a large number of equations which are difficult to set up (i.e. a lot of debugging), 
+  * language constructs that the internal parser does not offer are much more convenient than
+    the internal parse (e.g. next-neighbor relations in a chain-like system: `y'[i] = x[i-1]+x[i+1])/2`) or
+  * computing the right-hand-side of the dynamical system requires special operations (disc access,
+    numpy operations, ...).
+While Python is much more expressive than SCIGMA's internal parser, using Python equations also has some drawbacks:
+  * The Jacobian must be specified explicitly.
+  * The internal parser is not available, meaning no on-the fly calculations and no ad-hoc extensions of the dynamical system are possible. 
 
 ## Analysis Modes
 ### Iterated Maps
