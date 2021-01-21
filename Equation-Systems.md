@@ -64,7 +64,11 @@ The assignment creates a function rather than a parameter if the right hand side
 ```
 xSquare = x**2
 ```
-The newly defined function `xSquare` keeps track of the changes in x and updates itself accordingly
+The newly defined function `xSquare` keeps track of `x` and updates itself accordingly when `x` changes or is completely redefined. The same goes for all expressions depending on user defined symbols. Consider the following example:
+```
+x' = xSquare + a**b
+```
+This will result in the effective dynamical equation <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^2+a^b">). 
 
 
 
