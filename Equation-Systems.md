@@ -77,9 +77,34 @@ b = x+y
 ``` 
 will change the effective equation to <img src="https://render.githubusercontent.com/render/math?math=\dot{z}=z^{2} %2B a^{x %2B y}">. Due to the implicit update of previous definitions, the order in which you enter a set of equations does not matter.   
 
-### Evaluation Operator
+### Builtin mathematical functions
+Aside from the operators `+`, `-`, `*`, `/` and `**`, there are a number of mathematical functions that can be used for the definition of equations:
+```
+x' = (sin(x) * sqrt(y)) / pow(x, 0.1)
+```
+The [list of builtin functions](reference#built-in-functions) has a short description of all available mathematical functions.
 
-### Deletion Operator
+### Numerical Expressions
+In the absence of any user defined symbols, the internal parser acts as a simple calculator, printing the evaluation of any entered expression on the [console](ui-elements#the-console):
+```
+cos(0)            # prints out 1
+2^(3+1)           # prints out 16
+...
+``` 
+Whenever an expression contains user defined symbols, the `$`-operator can be used to replace any symbol by it's current numerical value:
+```
+x = 1.2
+$x/2              # prints out 0.6
+y = 3
+z = $(x/2 + y*3)  # assigns the value 3.6 to the parameter z
+```
+Please do not use the evaluation operator `$` inside a function definition, because it will yield unexpected results:
+```
+y = 1
+z = x+$y          # equivalent to z = x + y, NOT z = x+1
+```
+
+### The Deletion Operator
 
 ## Python Equations
 
