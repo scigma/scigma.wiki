@@ -122,7 +122,12 @@ While Python is much more expressive than SCIGMA's internal parser, using Python
   * The Jacobian must be specified explicitly.
   * The internal parser is not available, meaning no on-the fly calculations and no ad-hoc extensions of the dynamical system are possible. 
 
-The [`equations`](equations) command loads, a Python script and 
+The [`equations`](equations) command loads a Python script with the following structure:
+```python
+v_names = [`x`, `y`, `z`]    # list of variable names, mandatory
+
+v_values = [...] 
+```  
 
 ## Analysis Modes
 ### Iterated Maps
