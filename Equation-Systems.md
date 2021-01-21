@@ -68,7 +68,7 @@ The newly defined function `xSquare` keeps track of `x` and updates itself accor
 ```
 x' = xSquare + a**b
 ```
-This will result in the effective dynamical equation <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^2+a^b">). 
+This will result in the effective dynamical equation <img src="https://render.githubusercontent.com/render/math?math='\dot{x}=x^2+a^b'">). 
 
 
 
