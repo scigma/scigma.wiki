@@ -72,9 +72,7 @@ This will result in the effective dynamical equation <img src="https://render.gi
 ```
 b=x+y
 ``` 
-will change the effective equation to <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2} %2B a^{x %2B y}">  
-
-
+will change the effective equation to <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2} %2B a^{x %2B y}">. Because of the implicit update of previous definitions, the order in which you enter a set of equations does not matter.   
 
 ### Evaluation Operator
 
