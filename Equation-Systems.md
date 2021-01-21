@@ -68,11 +68,11 @@ The newly defined function `xSquare` keeps track of `x` and updates itself accor
 ```
 x' = xSquare + a**b
 ```
-This will result in the effective dynamical equation <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2}+a^{b}">. Redefining `b` as 
+This will result in the effective dynamical equation <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2} %2B a^{b}">. Redefining `b` as 
 ```
 b=x+y
 ``` 
-will change the effective equation to <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2}+a^{x+y}">  
+will change the effective equation to <img src="https://render.githubusercontent.com/render/math?math=\dot{x}=x^{2} %2B a^{x+y}">  
 
 
 
