@@ -106,7 +106,8 @@ z = x+$y          # equivalent to z = x+y, NOT z = x+1
 
 ### The Deletion Operator
 The `!` operator removes the immediately following variable, parameter or function from the equation system if possible:
-`!x`
+```!x```
+Note that this may fail if there are other symbols depending on the symbol to be removed.
 
 ## Python Equations
 
