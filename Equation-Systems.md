@@ -119,7 +119,7 @@ Using an external Python file to define a dynamical system is a good choice if
   * computing the right-hand-side of the dynamical system requires special operations (disc access,
     numpy operations, ...).
 While Python is much more expressive than SCIGMA's internal parser, using Python equations also has some drawbacks:
-  * The Jacobian must be specified explicitly for most operations to work.
+  * The Jacobian must be specified explicitly for most [[algorithms]] to work.
   * The internal parser is not available, meaning no on-the fly calculations and no ad-hoc extensions of the dynamical system are possible. 
 
 The [`equations`](equations) command loads a Python script with the following structure:
