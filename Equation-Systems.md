@@ -16,7 +16,7 @@ Regardless of the type of dynamical system and of the way equations are defined,
   * **(constant) functions**: Functions depending on variables or parameters, _F_ and <img src="https://render.githubusercontent.com/render/math?math=\omega"> in the forced harmonic oscillator example.
   * **step/time**: _t_ is a reserved symbol for the iteration step / current time that may be used for the definition of non-autonomous systems.
 
-All symbol names used in an equation system must begin with a letter. Also, symbol names may only contain letters, numbers and the `_` character. `x_1`, `temp__`, `p24_A`, `aBcD` are valid names for dynamical variables, parameters or functions. Some invalid examples are `_x1`, `20xy`, `a&b`. Symbol names are case insensitive, so it is possible to have dynamical system with a variable `x`and another variable `X`. 
+All symbol names used in an equation system must begin with a letter. Starting with the second character, symbol names may contain letters, numbers and the `_` character. Therefore, `x_1`, `temp__`, `p24_A`, `aBcD` are valid names while `_x1`, `20xy`, `a&b` are not. Symbol names are case insensitive, so it is possible to have dynamical system with a variable `x`and another variable `X`. 
 
 ## The Internal Equation Parser
 Using the internal parser to define a dynamical system is a good choice if
