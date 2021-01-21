@@ -60,15 +60,18 @@ y' = -x
 The first line creates the two parameters `b` and `y`, the second line turns the parameter `y` into a variable.
 
 ### Functions 
-An assignment creates a function rather than a parameter if the right hand side contains at least one user defined symbol: 
+An assignment creates a function rather than a parameter if the right hand side contains at least one user defined symbol:
+<img align="right" src="images/InternalParserFunctions1.png">
 ```
 zSquare = z**2
 ```
 The newly defined function `zSquare` keeps track of `z` and updates itself accordingly when `z` changes or is completely redefined. The same goes for all expressions depending on user defined symbols. Entering the following line illustrates this point:
+<img align="right" src="images/InternalParserFunctions2.png">
 ```
 z' = zSquare + a**b
 ```
 This will promote `z` from parameter to dynamical variable. As a result, `zSquare` is not listed as constant function anymore (i.e. it is not independent of `t` and all dynamical variables) in the [equation panel](ui-elements#equation-panel). The resulting effective dynamical equation for `z` is <img src="https://render.githubusercontent.com/render/math?math=\dot{z}=z^{2} %2B z^{b}">. Redefining `b` as 
+<img align="right" src="images/InternalParserFunctions3.png">
 ```
 b = x+y
 ``` 
