@@ -82,7 +82,7 @@ Aside from the operators `+`, `-`, `*`, `/` and `**`, there are a number of math
 ```
 x' = (sin(x) - sqrt(y)) / pow(x, 0.1)
 ```
-The [list of builtin functions](reference#built-in-functions) has a short description of all available mathematical functions.
+The [list of built-in functions](reference#built-in-functions) has a short description of all available mathematical functions.
 
 ### Numerical Expressions
 In the absence of any user defined symbols, the internal parser acts as a simple calculator, printing the evaluation of any entered expression on the [console](ui-elements#the-console):
