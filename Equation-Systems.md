@@ -122,12 +122,25 @@ While Python is much more expressive than SCIGMA's internal parser, using Python
   * The Jacobian must be specified explicitly for most [[algorithms]] to work.
   * The internal parser is not available, meaning no on-the fly calculations and no ad-hoc extensions of the dynamical system are possible. 
 
-The [`equations`](equations) command loads a Python script with the following structure:
-```python
-v_names = [`x`, `y`, `z`]    # list of variable names, mandatory
+The [`equations`](equations) command loads a set of equations from a Python script. SCIGMA scans the script for the following variables / functions:
+  * `v_names` is a list of variable names:
+     ```python
+     v_names = ['x', 'y', 'z']
+     ```
+  * `v_values` is a list of initial variable values
+     ```python
+     v_values = [0, 0, 0] 
+     ```
+     If `v_values` is defined, it must have the same length as `v_names`, otherwise the variables remain uninitialized.
 
-v_values = [...] 
-```  
+p_names = [...]              # parameter names (e.g. ['p'], optional)
+p_values = [1.2, 3.4, 5.6]   # initial parameters (e.g. [1.23]), same length as p_names
+
+def f(x, xdot):              # rhs function for an autonomous system without para
+    xdot[0] = ...
+    xdot[1] = ...
+    ...
+    xdot[n] = ...  
 
 ## Analysis Modes
 ### Iterated Maps
