@@ -164,7 +164,7 @@ The [`equations`](equations) command loads a set of equations from a Python scri
     def fi(x, xPrev)
         ...                # for autonomous systems without parameters
     ```
-  * `dfdx` is a function defining the Jacobian of the dynamical system. If the Jacobian is not defined, most [[algoritms]] will not work, with the exception of [[integration of ODEs]] and [[iteration of maps]]. If `dfdx` is defined, it must have the same signature as `f`, for example 
+  * `dfdx` is a function defining the Jacobian of the dynamical system. If the Jacobian is not defined, most [[algorithms]] will not work, with the exception of [[integration of ODEs]] and [[iteration of maps]]. If `dfdx` is defined, it must have the same signature as `f`, for example 
     ```python
     def dfdx(x, jac)
         ...                # for autonomous systems without parameters
