@@ -7,7 +7,7 @@ SCIGMA supports two basic types of dynamical systems, namely [iterated maps](htt
 (note that for the Hénon map, which is a 2-dimensional system, the inverse equations, for stepping backwards, are also given). 
 
 There are two ways to define dynamical systems: 
- * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console), at the [equation](ui-elements/equation-panel)/[value](ui-elements/value-panel) panels, or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
+  * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console), at the [equation](ui-elements/equation-panel)/[value](ui-elements/value-panel) panels, or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
   * As a set of [Python functions](equation-systems#python-equations). If specifying the equations with the internal parser is not feasible. 
 
 Regardless of the type of dynamical system and of the way equations are defined, SCIGMA distinguishes between these types of user defined symbols:
@@ -157,7 +157,7 @@ The [`equations`](equations) command loads a set of equations from a Python scri
     * pass the variables in the first argument (autonomous systems) or second argument (non-autonomous systems),
     * pass the parameters in the second or third argument and
     * expect the right hand side to be written to the third or fourth argument of `f`.
-   
+    Note that `x`, `p` and `xdot` are raw pointers to memory, so you are responsible to not access them beyond there limits, which are given by the length of the `v_names` and `p_names` lists, respectively. 
 
 ## Analysis Modes
 ### Iterated Maps
