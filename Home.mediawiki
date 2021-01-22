@@ -1,36 +1,13 @@
 Welcome to the scigma wiki!
 The distinction between _commands_ and _options_ is somewhat arbitrary: Usually, a command triggers some kind of computation or visible change in the user interface, while setting an option only adjusts an internal state variable (which affects future commands). Setting some options (like `mode`) will have some immediate visible side effects (like making new options available), though.  
 
-== Begriffe und erste Eigenschaften ==
-=== Notation ===
-Als Notation hat sich die Anordnung der Elemente in Zeilen und Spalten zwischen zwei großen öffnenden und schließenden Klammern durchgesetzt. In der Regel verwendet man runde Klammern, es werden aber auch eckige verwendet. Zum Beispiel bezeichnen
-:<math>
-  \begin{pmatrix}
-    a_{11} & a_{12} & a_{13} \\
-    a_{21} & a_{22} & a_{23}
-  \end{pmatrix}
-</math> und <math>
-  \begin{bmatrix}
-    a_{11} & a_{12} & a_{13} \\
-    a_{21} & a_{22} & a_{23}
-  \end{bmatrix}
-</math>
-Matrizen mit zwei Zeilen und drei Spalten. Matrizen werden üblicherweise mit Großbuchstaben (manchmal fett gedruckt oder, handschriftlich, einfach oder doppelt unterstrichen), vorzugsweise <math>A</math>, bezeichnet. Eine Matrix mit <math>m</math> Zeilen und <math>n</math> Spalten:
-:<math>A=\boldsymbol A=\underline{A}=\begin{pmatrix}
-a_{11} & a_{12} & \cdots & a_{1n} \\
-a_{21} & a_{22} & \cdots & a_{2n} \\
-\vdots & \vdots &        & \vdots \\
-a_{m1} & a_{m2} & \cdots & a_{mn} \\
-\end{pmatrix} = (a_{ij})</math>.
 
-=== Elemente der Matrix ===
-Die ''Elemente'' der Matrix nennt man auch ''Einträge'' oder ''Komponenten'' der Matrix. Sie entstammen einer Menge <math>K,</math> in der Regel einem [[Körper (Algebra)|Körper]] oder einem [[Ring (Algebra)|Ring]]. Man spricht von einer ''Matrix über <math>K</math>.'' Wählt man für <math>K</math> die Menge der [[Reelle Zahlen|reellen Zahlen]], so spricht man von einer ''reellen Matrix,'' bei [[Komplexe Zahlen|komplexen Zahlen]] von einer ''komplexen Matrix.''
+##haha
 
-Ein bestimmtes Element beschreibt man durch zwei [[Index (Mathematik)|Indizes]], meist ist das Element in der ersten Zeile und der ersten Spalte durch <math>a_{11}</math> beschrieben. Allgemein bezeichnet <math>a_{ij}</math> das Element in der <math>i</math>-ten Zeile und der <math>j</math>-ten Spalte. Bei der Indizierung wird dabei stets als erstes der Zeilenindex und als zweites der Spaltenindex des Elements genannt. Merkregel: ''Zeile zuerst, Spalte später.''
-Wenn Verwechslungsgefahr besteht, werden die beiden Indizes mit einem Komma abgetrennt. So wird zum Beispiel das Matrixelement in der ersten Zeile und der elften Spalte mit <math>a_{1,11}</math> bezeichnet.
+##hoho
 
-Einzelne Zeilen und Spalten werden oft als ''Spalten-'' oder ''Zeilenvektoren'' bezeichnet. Ein Beispiel:
+__TOC__
 
-:<math>A = \begin{pmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \end{pmatrix},</math> hier sind <math>\begin{pmatrix} a_{11} \\ a_{21} \end{pmatrix}</math> und <math>\begin{pmatrix} a_{12} \\ a_{22} \end{pmatrix}</math> die Spalten oder Spaltenvektoren sowie <math>\begin{pmatrix} a_{11} & a_{12} \end{pmatrix}</math> und <math>\begin{pmatrix} a_{21} & a_{22} \end{pmatrix}</math> die Zeilen oder Zeilenvektoren.
+##hihi
 
-Bei einzeln stehenden Zeilen- und Spaltenvektoren einer Matrix wird gelegentlich der unveränderliche Index weggelassen. Manchmal werden Spaltenvektoren zur kompakteren Darstellung als transponierte Zeilenvektoren geschrieben, also:
+##huhu
