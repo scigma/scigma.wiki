@@ -7,7 +7,7 @@ SCIGMA supports two basic types of dynamical systems, namely [iterated maps](htt
 (note that for the Hénon map, which is a 2-dimensional system, the inverse equations, for stepping backwards, are also given). 
 
 There are two ways to define dynamical systems: 
-  * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console), at the [equation](ui-elements/equation-panel)/[value](ui-elements/value-panel) panels, or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
+ * By using the [internal parser](equation-systems#internal-parser) (interactively at the [console](ui-elements#the-console), at the [equation](ui-elements/equation-panel)/[value](ui-elements/value-panel) panels, or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
   * As a set of [Python functions](equation-systems#python-equations). If specifying the equations with the internal parser is not feasible. 
 
 Regardless of the type of dynamical system and of the way equations are defined, SCIGMA distinguishes between these types of user defined symbols:
@@ -131,16 +131,33 @@ The [`equations`](equations) command loads a set of equations from a Python scri
      ```python
      v_values = [0, 0, 0] 
      ```
-     If `v_values` is defined, it must have the same length as `v_names`, otherwise the variables remain uninitialized.
-
-p_names = [...]              # parameter names (e.g. ['p'], optional)
-p_values = [1.2, 3.4, 5.6]   # initial parameters (e.g. [1.23]), same length as p_names
-
-def f(x, xdot):              # rhs function for an autonomous system without para
-    xdot[0] = ...
-    xdot[1] = ...
-    ...
-    xdot[n] = ...  
+     If `v_values` is defined, it must have the same length as `v_names`. If `v_values` is not defined, the variables remain uninitialized.
+  * `p_names` is a list of parameter names:
+     ```python
+     p_names = ['a', 'b', 'c']
+     ```
+     If `p_names` is not defined, SCIGMA assumes there are no parameters.
+  * `p_values` is a list of initial parameter values
+     ```python
+     p_values = [0, 0, 0] 
+     ```
+     If `p_values` is defined, it must have the same length as `p_names`, if `p_values` is not defined, the parameters remain uninitialized.
+  * `f` is a function defining the right hand side of the dynamical system. `f` can have one of these signatures:
+    ```python
+    def f(x, xdot):
+        ...                # for autonomous systems without parameters
+    def f(x, p, xdot):
+        ...                # for autonomous systems with parameters
+    def f(t, x, xdot):
+        ...                # for non-autonomous systems without parameters
+    def f(t, x, p, xdot):
+        ...                # for non-autonomous systems with parameters
+    ```
+    SCIGMA decides on the type of system vy looking at the number of arguments and the name of the first argument. Therefore, the first argument must always be `t` for non-autonomous systems. SCIGMA will 
+    * pass the variables in the first argument (autonomous systems) or second argument (non-autonomous systems),
+    * pass the parameters in the second or third argument and
+    * expect the right hand side to be written to the third or fourth argument of `f`.
+   
 
 ## Analysis Modes
 ### Iterated Maps
