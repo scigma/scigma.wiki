@@ -96,7 +96,7 @@ Whenever an expression contains user defined symbols, the `$`-operator can be us
 x = 1.2
 $x/2              # prints out 0.6
 y = 3
-z = $(x/2 + y*3)  # assigns the value 3.6 to the parameter z
+z = $(x/2 + y*3)  # assigns the value 9.6 to the parameter z
 ```
 Please do not use the evaluation operator `$` inside a function definition, because it will yield unexpected results:
 ```
