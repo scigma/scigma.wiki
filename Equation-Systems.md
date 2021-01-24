@@ -12,7 +12,7 @@ There are two ways to define dynamical systems:
   * By using the [internal parser](the-internal-equation-parser) (interactively at the [console](ui-elements#the-console), at the [equation](ui-elements/equation-panel)/[value](ui-elements/value-panel) panels, or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
   * As a set of [Python functions](python-equations). If specifying the equations with the internal parser is not feasible. 
 
-In both cases, the user must inform SCIGMA whether the entered equations should be interpreted as an [iterated map](analysis-modes#iterated-maps) or as an [[ODE]]. If the dynamical system represents an ODE there are two additional [analyis modes](analysis-modes), namely [stroboscopic maps](analysis-modes#stroboscopic-maps) and [Poincaré maps](analysis-mode#Poincaré-maps). Switching between different analysis modes is done by adjusting the [`mode`](mode) setting.
+In both cases, the user must inform SCIGMA whether the entered equations should be interpreted as an [iterated map](analysis-modes#iterated-maps) or as an [[ODE]]. If the dynamical system represents an ODE there are two additional [analyis modes](analysis-modes), namely [stroboscopic maps](analysis-modes#stroboscopic-maps) and [Poincaré maps](analysis-modes#Poincaré-maps). Switching between different analysis modes is done by adjusting the [`mode`](mode) setting.
 
 Regardless of the type of dynamical system and of the way equations are defined, SCIGMA distinguishes between these types of user defined symbols:
   * **variables**: Dynamical variables, i.e. (_x_, _y_) and (_x_, _v_) in the two examples above.
