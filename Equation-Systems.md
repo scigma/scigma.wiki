@@ -1,4 +1,4 @@
-_This is the top-level page [Equation Systems](equation-systems). It has these subpages: [The Internal Parser](the-internal-parser), [Python equations](python-equations), [Analysis Modes](analysis-modes)
+_This is the top-level page [Equation Systems](equation-systems). It has these subpages: [The Internal Parser](the-internal-parser), [Python equations](python-equations), [Analysis Modes](analysis-modes)._
 
 SCIGMA supports two basic types of dynamical systems, namely [iterated maps](https://en.wikipedia.org/wiki/Iterated_function) and first-order [ODEs](https://en.wikipedia.org/wiki/Ordinary_differential_equation). The table below shows an example for each of those:
 
