@@ -12,7 +12,7 @@ The `plot*` command iterates the current set of [[initial conditions]] and plots
 [`atol`](atol), [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
 * If [`mode`](mode) is `map`, the command iterates the map and plots every point.
 * If [`mode`](mode) is `ode`, the command integrates the differential equations for `n` time steps [`dt`](dt) and plots the trajectory.
-* If [`mode`](mode) is `strobe`, the command plots every point of the [stroboscopic](analysis-modess#stroboscopic-maps) map of
+* If [`mode`](mode) is `strobe`, the command plots every point of the [stroboscopic](analysis-modes#stroboscopic-maps) map of
 the differential equations with a time interval [`period`](period) (this is effectively the same behavior
 as for `ode`, with [`period`](period) as time step instead of [`dt`](dt)).
 * If [`mode`](mode) is `Poincare`, the command constructs the [Poincaré map](analysis-modes#Poincaré-maps) for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every point. [`maxtime`](maxtime) determines how far
