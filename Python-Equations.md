@@ -85,7 +85,7 @@ SCIGMA scans the script for the following variables / functions:
 <img align="right" src="images/latex/henon.png" width=210>
 
 ```python
-v_names = ['x', 'y']; v_values=[0, 0]
+v_names = ['x', 'y']; v_values = [0, 0]
 p_names = ['a', 'b']; p_values = [1.4, 0.3]
 
 def f(x, p, xnext):
