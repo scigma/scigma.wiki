@@ -113,6 +113,8 @@ def dfdxi(x, p, jaci):
 ```python
 import math
 
+import math
+
 v_names = ['x', 'v']; v_values = [0, 0]
 p_names = ['gamma', 'k', 'm', 'Omega', 'A']; p_values = [0.1, 1, 1, 2, 0.1]
 
