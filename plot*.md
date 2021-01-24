@@ -6,7 +6,7 @@ The `plot*` command iterates the current set of [[initial conditions]] and plots
 * `name` is an identifier that will be assigned to the resulting graph (default is `trXX`, where XX is a two-digit number that is increased for each new `plot` command).
 
 ##### Preconditions: 
-* An [ODE](equation-systems#odes) or [iterated map](equation-systems#iterated-maps) must already have been defined.
+* An [ODE or iterated map](equation-systems) must already have been defined.
 
 ##### Affected by these settings:
 [`atol`](atol), [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
