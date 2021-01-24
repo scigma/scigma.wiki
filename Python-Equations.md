@@ -1,8 +1,6 @@
 _This is a subpage of [Equation Systems](equation-systems)._
 
-The [`equations`](equations) command loads a set of equations from a Python script.
-
-Using an external Python file to define a dynamical system is a good choice if
+The [`equations`](equations) command loads a set of equations from a Python script. The format of the script is [described below](python-equations#format), followed by [some examples](python-equations#examples). Using an external Python file to define a dynamical system is a good choice if
   * there is a large number of equations which are difficult to set up (i.e. a lot of debugging), 
   * language constructs that the internal parser does not offer are much more convenient than
     the internal parse (e.g. next-neighbor relations in a chain-like system: `y'[i] = x[i-1]+x[i+1])/2`) or
