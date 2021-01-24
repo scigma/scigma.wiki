@@ -96,7 +96,7 @@ Note that this may fail if there are other symbols depending on the symbol to be
 
 ## Examples: 
 ### The Hénon Map
-<div style="text-align:center"><img src="images/latex/henon.png" width=210></div>
+<img src="images/latex/henon.png" width=210>
 ```
 x' = 1 - a*x^2 + y
 y' = b*x
@@ -104,7 +104,8 @@ x, = y/b
 y, = -1 + x + a*(y/b)^2
 ```
 ### The Forced Harmonic Oscillator
-<div style="text-align:center"><img src="images/latex/fharmosc.png" width=200></div>
+<img src="images/latex/fharmosc.png" width=200>
+
 ```
 x' = v
 v' = -omega^2*x - 2*gamma*v + F
