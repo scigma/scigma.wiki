@@ -111,8 +111,23 @@ def dfdxi(x, p, jaci):
 <img align="right" src="images/latex/fharmosc.png" width=200>
 
 ```python
-x' = v
-v' = -omega^2*x - 2*gamma*v + F
-omega = sqrt(k/m)
-F = A*sin(Omega*t)
+import math
+
+v_names = ['x', 'v']; v_values = [0, 0]
+p_names = ['gamma', 'k', 'm', 'Omega', 'A']; p_values = [0.1, 1, 1, 2, 0.1]
+
+def omega(k,m):
+    return math.sqrt(k/m)
+
+def F(Omega, A, t):
+    return A*math.sin(Omega*t)
+
+def f(t, x, p, xdot):
+    xdot[0] = x[1]
+    xdot[1] = -omega(p[1],p[2])**2*x[0] - 2*p[0]*x[1] + F(p[3], p[4], t)
+
+def dfdx(t, x, p, jac):
+    jac[1] = -omega(p[1], p[2])**2
+    jac[2] = 1
+    jac[3] = -2*p[0]
 ```
