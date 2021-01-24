@@ -94,4 +94,6 @@ The `!` operator removes the immediately following variable, parameter or functi
 ```
 Note that this may fail if there are other symbols depending on the symbol to be removed.
 
-# Examples
+## Examples: 
+### The Hénon Map
+### The Forced Harmonic Oscillator
