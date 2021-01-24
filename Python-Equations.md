@@ -66,7 +66,7 @@ SCIGMA scans the script for the following variables / functions:
     def dfdxi(x, jaci)
         ...                # for autonomous systems without parameters
     ```
-    Note that `dfdxi` will be ignored if [`mode`](mode) is not `map`. Analog to the regular Jacobian `dfdx`, the ordering of should be column major and zero elements need not be provided.
+    Note that `dfdxi` will be ignored if [`mode`](mode) is not `map`. Analog to the regular Jacobian `dfdx`, the ordering of the matrix should be column major and zero elements need not be provided.
   * `f_names` is a list of additional function names
     ```python
     f_names = [`f`, `g`, `h`]
@@ -90,18 +90,24 @@ p_names = ['a', 'b']
 p_values = [1.4, 0.3]
 
 def f(x, p, xnext):
-    xnext[0] = -2*p[0]*x[0] + x[1]
+    xnext[0] = 1 - p[0]*x[0]**2 + x[1]
     xnext[1] = p[1]*x[0] 
 
 def fi(x, p, xprev):
     xprev[0] = x[1]/[p1]
     xprev[1] = -1 + x[0] + p[0]*(x[1]/p[1])**2
-```
 
-x' = 1 - a*x^2 + y
-y' = b*x
-x, = y/b
-y, = -1 + x + a*(y/b)^2
+def dfdx(x, p, jac):
+    jac[0] = -2*p[0]*x[0]
+    jac[1] = p[1]
+    jac[2] = 1
+
+def dfdxi(x, p, jaci):
+    jaci[1] = 1
+    jaci[2] = -1/p[1]
+    jaci[3] = 2*p[0]/p[1]*x[1]
+
+```
 
 ### The Forced Harmonic Oscillator
 <img align="right" src="images/latex/fharmosc.png" width=200>
