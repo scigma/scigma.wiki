@@ -96,4 +96,6 @@ Note that this may fail if there are other symbols depending on the symbol to be
 
 ## Examples: 
 ### The Hénon Map
+<img align="center" src="images/latex/henon.png" width=210>
 ### The Forced Harmonic Oscillator
+<img align="center" src="images/latex/fharmosc.png" width=200>
