@@ -72,3 +72,10 @@ SCIGMA scans the script for the following variables / functions:
         ...                # for autonomous systems without parameters
     ```
     `func` must be defined if `f_names` is defined and has at least one entry. 
+
+## Examples: 
+### The Hénon Map
+<div style="text-align:center"><img src="images/latex/henon.png" width=210></div>
+
+### The Forced Harmonic Oscillator
+<div style="text-align:center"><img src="images/latex/fharmosc.png" width=200></div>
