@@ -6,6 +6,7 @@ The [`equations`](equations) command loads a set of equations from a Python scri
     the internal parse (e.g. next-neighbor relations in a chain-like system: `y'[i] = x[i-1]+x[i+1])/2`) or
   * computing the right-hand-side of the dynamical system requires special operations (disc access,
     numpy operations, ...).
+
 While Python is much more expressive than SCIGMA's internal parser, using Python equations also has some drawbacks:
   * The Jacobian must be specified explicitly for most [[algorithms]] to work.
   * The internal parser is not available, meaning no on-the fly calculations and no ad-hoc extensions of the dynamical system are possible. 
