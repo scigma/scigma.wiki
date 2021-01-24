@@ -130,4 +130,13 @@ def dfdx(t, x, p, jac):
     jac[1] = -omega(p[1], p[2])**2
     jac[2] = 1
     jac[3] = -2*p[0]
+
+# the definitions below are only necessary if you would like to plot
+# or display the values of F and omega in the SCIGMA user interface
+
+f_names = ['omega', 'F'] 
+
+def func(t, x, p, values):
+    values[0] = omega(p[1], p[2])
+    values[1] = F(p[3], p[4], t)
 ```
