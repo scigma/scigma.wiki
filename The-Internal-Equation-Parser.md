@@ -115,4 +115,9 @@ x' = v
 v' = -omega^2*x - 2*gamma*v + F
 omega = sqrt(k/m)
 F = A*sin(Omega*t)
+gamma = 0.1
+k = 1
+m = 1
+Omega = 2
+A = 0.1
 ```
