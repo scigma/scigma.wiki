@@ -1,4 +1,4 @@
-The `plot*` command iterates the current set of [[initial conditions]] and plots the resulting orbit of any type of map ([iterated](equation-systems#iterated-maps), [stroboscopic](equation-systems#stroboscopic-maps) or [Poincaré](equation-systems#Poincaré-maps)), _including intermediate steps if_ [`nperiod`](nperiod) _is greater than 1_, creating a [[graph]]. This command is equivalent to the [`plot`](plot) command, if [`mode`](mode) is `ode` or [`nperiod`](nperiod) is 1.
+The `plot*` command iterates the current set of [[initial conditions]] and plots the resulting orbit of any type of map ([iterated](analysis-modes#iterated-maps), [stroboscopic](analysis-modes#stroboscopic-maps) or [Poincaré](analysis-modes#Poincaré-maps)), _including intermediate steps if_ [`nperiod`](nperiod) _is greater than 1_, creating a [[graph]]. This command is equivalent to the [`plot`](plot) command, if [`mode`](mode) is `ode` or [`nperiod`](nperiod) is 1.
 
 ##### Usage at the [console](ui-elements#the-console):
 `p[lot]* [n] [name]`
@@ -12,10 +12,10 @@ The `plot*` command iterates the current set of [[initial conditions]] and plots
 [`atol`](atol), [`color`](color), [`delay`](delay), [`dt`](dt), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
 * If [`mode`](mode) is `map`, the command iterates the map and plots every point.
 * If [`mode`](mode) is `ode`, the command integrates the differential equations for `n` time steps [`dt`](dt) and plots the trajectory.
-* If [`mode`](mode) is `strobe`, the command plots every point of the [stroboscopic](equation-systems#stroboscopic-maps) map of
+* If [`mode`](mode) is `strobe`, the command plots every point of the [stroboscopic](analysis-modess#stroboscopic-maps) map of
 the differential equations with a time interval [`period`](period) (this is effectively the same behavior
 as for `ode`, with [`period`](period) as time step instead of [`dt`](dt)).
-* If [`mode`](mode) is `Poincare`, the command constructs the [Poincaré map](equation-systems#Poincaré-maps) for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every point. [`maxtime`](maxtime) determines how far
+* If [`mode`](mode) is `Poincare`, the command constructs the [Poincaré map](analysis-modes#Poincaré-maps) for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every point. [`maxtime`](maxtime) determines how far
 the program will integrate before giving up on finding an intersection. [`secdir`](secdir) determines
 whether the value of [`secdir`](secdir) should be increasing or decreasing at the intersection.
 * [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [[odessa]] library, which is the numerical integration backend. 
