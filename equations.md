@@ -1,4 +1,4 @@
-The `equations` command loads a Python file containing a predefined set of equations. This turns off the [internal parser](equations-systems#the-internal-equation-parser) until the next [`reset`](reset) command. 
+The `equations` command loads a Python file containing a predefined set of equations. This turns off the [internal parser](the-internal-equation-parser) until the next [`reset`](reset) command. 
 
 ##### Usage at the console:
 `eq[uations] <filepath>`        _(`filepath` argument is optional with [tkinter](https://wiki.python.org/moin/TkInter) installed)_
