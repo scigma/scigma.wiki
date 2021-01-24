@@ -97,6 +97,7 @@ Note that this may fail if there are other symbols depending on the symbol to be
 ## Examples: 
 ### The Hénon Map
 <img align="right" src="images/latex/henon.png" width=210>
+
 ```
 x' = 1 - a*x^2 + y
 y' = b*x
