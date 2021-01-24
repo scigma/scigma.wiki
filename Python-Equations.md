@@ -29,7 +29,7 @@ SCIGMA scans the script for the following variables / functions:
      If `p_names` is not defined, SCIGMA assumes there are no parameters.
   * `p_values` is a list of initial parameter values
      ```python
-     p_values = [0, 0, 0] 
+     p_values = [0.1, 2.3, 4.5] 
      ```
      `p_values` must have the same length as `p_names`.
   * `f` is a function defining the right hand side of the dynamical system. `f` can have one of these signatures:
