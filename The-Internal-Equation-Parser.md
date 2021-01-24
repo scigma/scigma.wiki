@@ -103,6 +103,7 @@ y' = b*x
 x, = y/b
 y, = -1 + x + a*(y/b)^2
 ```
+
 ### The Forced Harmonic Oscillator
 <img src="images/latex/fharmosc.png" width=200>
 
