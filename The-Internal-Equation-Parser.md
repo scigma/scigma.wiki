@@ -103,6 +103,8 @@ x' = 1 - a*x^2 + y
 y' = b*x
 x, = y/b
 y, = -1 + x + a*(y/b)^2
+a = 1.4
+b = 0.3
 ```
 
 ### The Forced Harmonic Oscillator
