@@ -5,7 +5,7 @@ The [`equations`](equations) command loads a set of equations from a Python scri
   * language constructs that the internal parser does not offer are much more convenient than
     the internal parse (e.g. next-neighbor relations in a chain-like system: `y'[i] = x[i-1]+x[i+1])/2`) or
   * computing the right-hand-side of the dynamical system requires special operations (disc access,
-    numpy operations, ...).
+    [numpy](https://numpy.org) operations, etc.).
 
 While Python is much more expressive than SCIGMA's internal parser, using Python equations also has some drawbacks:
   * The Jacobian must be specified explicitly for most [[algorithms]] to work.
@@ -21,7 +21,7 @@ SCIGMA scans the script for the following variables / functions:
      ```python
      v_values = [0, 0, 0] 
      ```
-     If `v_values` is defined, it must have the same length as `v_names`. If `v_values` is not defined, the variables remain uninitialized.
+     `v_values` must have the same length as `v_names`.
   * `p_names` is a list of parameter names:
      ```python
      p_names = ['a', 'b', 'c']
@@ -31,7 +31,7 @@ SCIGMA scans the script for the following variables / functions:
      ```python
      p_values = [0, 0, 0] 
      ```
-     If `p_values` is defined, it must have the same length as `p_names`, if `p_values` is not defined, the parameters remain uninitialized.
+     `p_values` must have the same length as `p_names`.
   * `f` is a function defining the right hand side of the dynamical system. `f` can have one of these signatures:
     ```python
     def f(x, xdot):
