@@ -106,7 +106,7 @@ y, = -1 + x + a*(y/b)^2
 ```
 
 ### The Forced Harmonic Oscillator
-<img src="images/latex/fharmosc.png" width=200>
+<img align="right" src="images/latex/fharmosc.png" width=200>
 
 ```
 x' = v
