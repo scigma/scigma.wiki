@@ -91,7 +91,7 @@ p_values = [1.4, 0.3]
 
 def f(x, p, xnext):
     xnext[0] = 1 - p[0]*x[0]**2 + x[1]
-    xnext[1] = p[1]*x[0] 
+    xnext[1] = p[1]*x[0]
 
 def fi(x, p, xprev):
     xprev[0] = x[1]/[p1]
@@ -106,7 +106,6 @@ def dfdxi(x, p, jaci):
     jaci[1] = 1
     jaci[2] = -1/p[1]
     jaci[3] = 2*p[0]/p[1]*x[1]
-
 ```
 
 ### The Forced Harmonic Oscillator
