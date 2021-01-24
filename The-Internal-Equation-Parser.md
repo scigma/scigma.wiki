@@ -1,6 +1,6 @@
 _This is a subpage of [Equation Systems](equation-systems)._
 
-By default, a system of dynamical equations is specified on the [console](ui-elements#the-console) or in a [[script file]], which uses SCIGMA's internal parser for equations. The internal parser is a good choice if
+By default, systems of dynamical equations are specified on the [console](ui-elements#the-console) or in [[script files]] in SCIGMA's own internal equation format, which is [described below](the-internal-equation-parser#format), followed by [some examples](the-internal-equation-parser#examples). Using the internal parser is a good choice if
   * there is a manageable number of equations 
   * that fit onto one screen or less (including width) and
   * that do not benefit from any control structures or language constructs like loops and arrays.
@@ -8,6 +8,7 @@ By default, a system of dynamical equations is specified on the [console](ui-ele
 One big advantage of the internal parser is the automatic symbolical calculation of the Jacobian, which is both accurate and convenient.
 If using the internal parser is not feasible for one reason or another, equations may also be specified in a [Python script](python-equations). 
 
+## Format
 ### Variables
 A variable is defined by appending the `'` operator to the variable name and providing the right-hand side of the dynamical equation (white space characters are ignored):
 <img align="right" src="images/InternalParserVariables1.png">
@@ -92,3 +93,5 @@ The `!` operator removes the immediately following variable, parameter or functi
 !x
 ```
 Note that this may fail if there are other symbols depending on the symbol to be removed.
+
+# Examples
