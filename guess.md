@@ -5,7 +5,7 @@ The `guess` command looks for a [[fixed point]] using [[Newton's method]], start
 * `name` is an identifier that will be assigned to the resulting graph if a fixed point is successfully detected (defaults are `fpXX` (for ODEs) and `ppXX` (_periodic point_, for maps), where XX is a two-digit number that is increased for each new `guess` command).
 
 ##### Preconditions: 
-* An [ODE](equation-systems#odes) or [iterated map](equation-systems#iterated-maps) must already have been defined.
+* An [ODE or iterated map](equation-systems) must already have been defined.
 
 ##### Output (on success only):
 * A list of all variable values at the fixed point(s).
