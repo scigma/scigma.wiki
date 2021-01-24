@@ -19,11 +19,3 @@ Regardless of the type of dynamical system and of the way equations are defined,
   * **step/time**: _t_ is a reserved symbol for the iteration step / current time that may be used for the definition of non-autonomous systems.
 
 All symbol names used in an equation system must begin with a letter. Starting with the second character, symbol names may contain letters, numbers and the `_` character. Therefore, `x_1`, `temp__`, `p24_A`, `aBcD` are valid names for dynamical variables, parameters or functions,  while `_x1`, `20xy`, `a&b` are not. Symbol names are case insensitive, so it is possible to have dynamical system with a variable `x`and another variable `X`. 
-
-### Analysis Modes
-### Iterated Maps
-### Ordinary Differential Equations (ODEs)
-#### Stroboscopic maps
-#### Poincare maps
-
-
