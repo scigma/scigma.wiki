@@ -99,10 +99,3 @@ The [`equations`](equations) command loads a set of equations from a Python scri
 #### Poincare maps
 
 
-## Examples: 
-### The Henon Map
-#### Internal Parser
-#### Python Script
-### The Forced Harmonic Oscillator
-#### Internal Parser
-#### Python Script
