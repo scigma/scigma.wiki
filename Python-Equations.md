@@ -1,4 +1,7 @@
-## Python Equations
+_This is a subpage of [Equation Systems](equation-systems)._
+
+The [`equations`](equations) command loads a set of equations from a Python script.
+
 Using an external Python file to define a dynamical system is a good choice if
   * there is a large number of equations which are difficult to set up (i.e. a lot of debugging), 
   * language constructs that the internal parser does not offer are much more convenient than
@@ -9,7 +12,8 @@ While Python is much more expressive than SCIGMA's internal parser, using Python
   * The Jacobian must be specified explicitly for most [[algorithms]] to work.
   * The internal parser is not available, meaning no on-the fly calculations and no ad-hoc extensions of the dynamical system are possible. 
 
-The [`equations`](equations) command loads a set of equations from a Python script. SCIGMA scans the script for the following variables / functions:
+## Format
+SCIGMA scans the script for the following variables / functions:
   * `v_names` is a list of variable names:
      ```python
      v_names = ['x', 'y', 'z']
