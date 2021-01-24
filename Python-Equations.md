@@ -54,12 +54,19 @@ SCIGMA scans the script for the following variables / functions:
     def fi(x, xPrev)
         ...                # for autonomous systems without parameters
     ```
+    Note that `fi` will be ignored if [`mode`](mode) is not `map`. 
   * `dfdx` is a function defining the Jacobian of the dynamical system. If the Jacobian is not defined, most [[algorithms]] will not work, with the exception of [[integration of ODEs]] and [[iteration of maps]]. If `dfdx` is defined, it must have the same signature as `f`, for example 
     ```python
     def dfdx(x, jac)
         ...                # for autonomous systems without parameters
     ```
     SCIGMA expects the Jacobian in column major ordering, i.e. if there are N variables, the first N entries of `jac` contain the partial derivatives of the right hand side with respect to the first variable and so on. You do not need to provide zero elements of the Jacobian.
+  * `dfdxi` is a function defining the Jacobian of the inverse map. If `dfdxi` is defined, it must have the same signature as `f`, for example 
+    ```python
+    def dfdxi(x, jaci)
+        ...                # for autonomous systems without parameters
+    ```
+    Note that `dfdxi` will be ignored if [`mode`](mode) is not `map`. Analog to the regular Jacobian `dfdx`, the ordering of should be column major and zero elements need not be provided.
   * `f_names` is a list of additional function names
     ```python
     f_names = [`f`, `g`, `h`]
