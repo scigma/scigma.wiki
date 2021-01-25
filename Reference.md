@@ -24,11 +24,11 @@ This is a complete list of
 | Symbol | Description | Example |
 | - | - | - |
 | [!](the-internal-equation-parser#the-deletion-operator) | deletes an already defined dynamical variable or parameter | `!x` |
-| [#](Hash-Sign-Comment) | indicates a comment (everything after `#` is ignored) | `x = 10 # assigns a value of 10 to x` |
+| [[#(Hash-Sign-Comment)]] | indicates a comment (everything after `#` is ignored) | `x = 10 # assigns a value of 10 to x` |
 | [$](the-internal-equation-parser#numerical-expressions) | evaluates an expression | `$(x*y) # prints the current value of x*y` |
 | ['](the-internal-equation-parser#variables) | defines an equation for the time derivative (ODE) / next map iteration | `x' = x-1` |
 | [,](the-internal-equation-parser#variables) | defines an equation for the inverse map iteration | `x, = x+1` |
-| [^ or **](https://en.cppreference.com/w/cpp/numeric/math/fmod) | indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` |
+| [^ or **](https://en.cppreference.com/w/cpp/numeric/math/pow) | indicates exponentiation | `(1/2^0.5 + 1/2^0.5)**2 # prints 2` |
 
 Basic arithmetic operators, floating-point notation and parentheses work as expected: `a = (.4+1e-2)*(3.012-3.5E2)/2.2` 
 
