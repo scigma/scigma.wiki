@@ -12,7 +12,7 @@ This is a complete list of
 | [[Equation Systems]] |  [[equations]] | [[maxtime]], [[mode]], [[nperiod]], [[period]], [[secval]], [[secvar]], [[secdir]] |
 | [[Graphs]] | [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] | |
 | [[Fixed Points]] | [[evals]], [[evecs]], [[guess]], [[guess*]] | [[tol]] |
-| [[Iteration and Integration]] | [[plot]], [[plot*]] | [[atol]], [[mxiter]], [[rtol]], [[type]] |
+| [[Iteration and Integration]] | [[plot]], [[plot*]], [[rtime]] | [[atol]], [[mxiter]], [[rtol]], [[type]] |
 | [[Invariant Manifolds]] | [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] | [[alpha]], [[arc]], [[fudge]], [[eps]], [[ninit]] |
 | [[Picking Initial Conditions]] | [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] | |
 | [[Style]] | [[dark]], [[light]] | [[color]], [[delay]], [[marker.size]], [[marker.style]], [[point.size]], [[point.style]], [[style]] |
