@@ -33,7 +33,7 @@ mode strobe
 ```
 x' = sin(x)
 ```
-with the [`plot`](plot) command will compute the time evolution of `x` for a number of time steps of length [`period`]. This is setting is particularly interesting in conjunction with periodically forced systems. Looking for [[fixed points]] with [`guess`](guess) command will find an unstable fixed point at 0.0 and an unstable fixed point at <img src="https://render.githubusercontent.com/render/math?math=\pi"> if [`period`](period) is set to <img src="https://render.githubusercontent.com/render/math?math=2\pi">. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
+with the [`plot`](plot) command will compute the time evolution of `x` for a number of time steps of length [`period`]. This is setting is particularly interesting in conjunction with periodically forced systems. Looking for [[fixed points]] with [`guess`](guess) command will find an unstable fixed point at 0.0 and a stable fixed point at <img src="https://render.githubusercontent.com/render/math?math=\pi"> if [`period`](period) is set to <img src="https://render.githubusercontent.com/render/math?math=2\pi">. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
 
 ### Poincaré Maps
 This is selected by setting [`mode`](mode) to `Poincare` :<img align="right" src="images/AnalysisModesPoincare.png">
