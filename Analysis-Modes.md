@@ -11,7 +11,7 @@ mode map
 ```
 x' = 1-x
 ```
-with the [`plot`] command will oscillate between `x` by 1 with each step, while looking for [[fixed points]] with the [`guess`] command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is availabe, which allows looking for higher period solutions.
+with the [`plot`](plot) command will oscillate between `x` and `1-x` with each step, while looking for [[fixed points]] with the [`guess`] command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
 
 ## Ordinary Differential Equations (ODEs)
 This is selected by setting [`mode`](mode) to `ode` :<img align="right" src="images/AnalysisModesOde.png">
