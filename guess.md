@@ -14,7 +14,7 @@ The `guess` command looks for a [[fixed point]] using [[Newton's method]], start
     - `1RN / 1RU / 2CS`: one real neutral eigenvalue / Floquet multiplier , one real unstable eigenvalue / Floquet multiplier, two complex-conjugate stable eigenvalues / Floquet multipliers.
 
 ##### Affected by these settings:
-[`atol`](atol), [`color`](color), [`dt`](dt), [`marker.size`](marker.size), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
+[`atol`](atol), [`color`](color), [`marker.size`](marker.size), [`maxtime`](maxtime), [`mxiter`](mxiter), [`mode`](mode), [`nperiod`](nperiod), [`period`](period), [`rtol`](rtol), [`secdir`](secdir), [`secval`](secval), [`secdir`](secdir), [`style`](style), [`threads`](threads), [`type`](type)
 * If [`mode`](mode) is not `ode`, the command looks for a fixed point of the [`nperiod`](nperiod)-th iterate of the map. Unstable fixed points are marked with an empty square, stable fixed points are marked with a square with a dot in the center.
 * If [`mode`](mode) is `ode`, the command looks for a steady state solution of the dynamical system. Unstable equilibria are marked with an empty circle, stable equilibria are marked with a circle with a dot in the center.
 * [`tol`](tol) is the tolerance of [[Newton's method]]
