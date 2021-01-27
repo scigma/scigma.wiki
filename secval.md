@@ -1,6 +1,6 @@
 <img align="right" src="images/EquationsSettingsPoincare.png">
 
-The `secval` setting is the value of the [dynamical variable](equation-systems#variables) defined in [`secvar`](secvar), which is used for the definition of the [Poincaré map](analysis-modes#Poincaré-maps): Intersections with the plane [`secvar`](secvar) = [`secval`](secval) are detected.
+The `secval` setting is the value of the [dynamical variable](equation-systems) defined in [`secvar`](secvar), which is used for the definition of the [Poincaré map](analysis-modes#Poincaré-maps): Intersections with the plane [`secvar`](secvar) = [`secval`](secval) are detected.
 
 ##### Default value: 
 `0`
