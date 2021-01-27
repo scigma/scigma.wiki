@@ -7,27 +7,33 @@ This is selected by setting [`mode`](mode) to `map` :<img align="right" src="ima
 ````
 mode map
 ````
-[[Iterating] the equation
+[[Iterating]] the equation
 ```
 x' = 1-x
 ```
-with the [`plot`](plot) command will oscillate between `x` and `1-x` with each step, while looking for [[fixed points]] with the [`guess`](guess) command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
+with the [`plot`](plot) command will oscillate between `x` and `1-x` with each step. Looking for [[fixed points]] with the [`guess`](guess) command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
 
 ## Ordinary Differential Equations (ODEs)
 This is selected by setting [`mode`](mode) to `ode` :<img align="right" src="images/AnalysisModesOde.png">
 ````
 mode ode
 ````
-[[Integrating] the equation
+[[Integrating]] the equation
 ```
 x' = 1-x
 ```
-with the [`plot`](plot) command will compute the time evolution of `x` for a number of time steps [`dt`](dt) , while looking for [[fixed points]] with the [`guess`](guess) command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
+with the [`plot`](plot) command will compute the time evolution of `x` for a number of time steps of length [`dt`](dt). Looking for [[fixed points]] with the [`guess`](guess) command will find a stable fixed point at 1.0. 
+
 ### Stroboscopic Maps
 This is selected by setting [`mode`](mode) to `strobe` :<img align="right" src="images/AnalysisModesStrobe.png">
 ````
 mode strobe
 ````
+[[Iterating]] the equation
+```
+x' = sin(
+```
+with the [`plot`](plot) command will compute the time evolution of `x` for a number of time steps of length [`period`]. This is setting is particularly interesting in conjunction with periodically forced systems. Looking for [[fixed points]] with [`guess`](guess) command will find an unstable fixed point at 0.0 and an unstable fixed point at <img src="https://render.githubusercontent.com/render/math?math=\pi"> if [`period`] is set to <img src="https://render.githubusercontent.com/render/math?math=2\pi">. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
 ### Poincaré Maps
 This is selected by setting [`mode`](mode) to `Poincare` :<img align="right" src="images/AnalysisModesPoincare.png">
 ````
