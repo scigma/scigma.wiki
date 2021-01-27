@@ -1,6 +1,6 @@
 <img align="right" src="images/EquationsSettingsPoincare.png">
 
-The `maxtime` setting is the longest expected time interval between two successive intersections of a [Poincaré map](equation-systems#Poincaré-maps). If this time is exceeded during any command that iterates the Poincaré map (e.g. [`plot`](plot) or [`guess`](guess)), the command will stop with an error.
+The `maxtime` setting is the longest expected time interval between two successive intersections of a [Poincaré map](analysis-modes#Poincaré-maps). If this time is exceeded during any command that iterates the Poincaré map (e.g. [`plot`](plot) or [`guess`](guess)), the command will stop with an error.
 
 ##### Default value: 
 `100.0`
