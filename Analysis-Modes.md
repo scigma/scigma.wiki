@@ -5,9 +5,11 @@ Most of the [[algorithms]] implemented in SCIGMA take into account the [`mode`](
 ## Iterated Maps
 <img align="right" src="images/AnalysisModesMap.png">
 For this mode, switch the mode setting to `map`:
+
 ````
 mode map
 ````
+
 This will treat the dynamical system as a discrete map. After entering
 ```
 x' = x+1
