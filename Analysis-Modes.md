@@ -4,7 +4,7 @@ Most of the [[algorithms]] implemented in SCIGMA take into account the [`mode`](
 
 ## Iterated Maps
 <img align="right" src="images/AnalysisModesMap.png">
-For this mode, switch the mode setting to `map` :
+For this mode, switch the [`mode`](mode) setting to `map` :
 
 ````
 mode map
