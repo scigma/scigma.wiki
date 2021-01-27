@@ -18,7 +18,7 @@ as for `ode`, with [`period`](period) as time step instead of [`dt`](dt)).
 * If [`mode`](mode) is `Poincare`, the command constructs the [Poincaré map](analysis-modes#Poincaré-maps) for the intersection of the [`secvar`](secvar)=[`secval`](secval) plane, then iterates and plots every point. [`maxtime`](maxtime) determines how far
 the program will integrate before giving up on finding an intersection. [`secdir`](secdir) determines
 whether the value of [`secdir`](secdir) should be increasing or decreasing at the intersection.
-* [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [[odessa]] library, which is the numerical integration backend. 
+* [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [odessa](https://dl.acm.org/doi/10.1145/42288.214371) library, which is the numerical integration backend. 
 * [`color`](color), [`delay`](delay), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style) and [`style`](style) influence the appearance of the resulting orbit/trajectory (see the description of the [[Style]] submodule).
 * If [`threads`](threads) is `off`, the command only returns after all calculations have finished. If [`threads`](threads) is `on`, the command returns immediately and the trajectory/orbit is calculated in the background.
 
