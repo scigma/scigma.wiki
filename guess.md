@@ -18,7 +18,7 @@ The `guess` command looks for a [[fixed point]] using [[Newton's method]], start
 * If [`mode`](mode) is not `ode`, the command looks for a fixed point of the [`nperiod`](nperiod)-th iterate of the map. Unstable fixed points are marked with an empty square, stable fixed points are marked with a square with a dot in the center.
 * If [`mode`](mode) is `ode`, the command looks for a steady state solution of the dynamical system. Unstable equilibria are marked with an empty circle, stable equilibria are marked with a circle with a dot in the center.
 * [`tol`](tol) is the tolerance of [[Newton's method]]
-* [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [[odessa]] library, which is the numerical integration backend (used if [`mode`](mode) is `strobe` or `Poincare`).  
+* [`atol`](atol), [`mxiter`](mxiter), [`rtol`](rtol) and [`type`](type) (`stiff`/`non-stiff`) are parameters that are passed on to the [ODESSA](https://dl.acm.org/doi/10.1145/42288.214371) library, which is the numerical integration backend (used if [`mode`](mode) is `strobe` or `Poincare`).  
 * [`period`](period) is used to construct the [stroboscopic map](analysis-modes#stroboscopic-maps) if [`mode`](mode) is `strobe`
 * [`maxtime`](maxtime), [`secdir`](secdir), [`secval`](secval) and [`secdir`](secdir) are used to construct the [Poincaré map](analysis-modes#Poincaré-maps) if [`mode`](mode) is `Poincare`
 * [`color`](color) and [`marker.size`](marker.size) affect the size and color of the markers mentioned above (see also the description of the [[Style]] submodule).
