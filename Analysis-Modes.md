@@ -11,13 +11,18 @@ mode map
 ```
 x' = 1-x
 ```
-with the [`plot`](plot) command will oscillate between `x` and `1-x` with each step, while looking for [[fixed points]] with the [`guess`] command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
+with the [`plot`](plot) command will oscillate between `x` and `1-x` with each step, while looking for [[fixed points]] with the [`guess`](guess) command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
 
 ## Ordinary Differential Equations (ODEs)
 This is selected by setting [`mode`](mode) to `ode` :<img align="right" src="images/AnalysisModesOde.png">
 ````
 mode ode
 ````
+[[Integrating] the equation
+```
+x' = 1-x
+```
+with the [`plot`](plot) command will compute the time evolution of `x` for a number of time steps [`dt`](dt) , while looking for [[fixed points]] with the [`guess`](guess) command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is available, which allows investigating higher period solutions.
 ### Stroboscopic Maps
 This is selected by setting [`mode`](mode) to `strobe` :<img align="right" src="images/AnalysisModesStrobe.png">
 ````
