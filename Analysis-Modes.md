@@ -7,12 +7,11 @@ This is selected by setting [`mode`](mode) to `map` :<img align="right" src="ima
 ````
 mode map
 ````
-Now, entering 
+[[Iterating] the equation
 ```
-x' = x-1
-x = 1
+x' = 1-x
 ```
-  
+with the [`plot`] command will oscillate between `x` by 1 with each step, while looking for [[fixed points]] with the [`guess`] command will find a neutrally stable fixed point at 0.5. The additional setting [`nperiod`](nperiod) is availabe, which allows looking for higher period solutions.
 
 ## Ordinary Differential Equations (ODEs)
 This is selected by setting [`mode`](mode) to `ode` :<img align="right" src="images/AnalysisModesOde.png">
