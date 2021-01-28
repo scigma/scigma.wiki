@@ -35,7 +35,7 @@ x = -1
 note "plotting second trajectory"
 plot 100
 ````
-Will prompt the user for pressing ESC between the first and second plotting command. ... [[examples]]. 
+Will prompt the user for pressing ESC between the first and second plotting commands. ... [[examples]]. 
 
 ## Running Python Scripts
 
