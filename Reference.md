@@ -15,7 +15,7 @@ This is a complete list of
 | [[Iteration and Integration]] | [[plot]], [[plot*]], [[rtime]] | [[atol]], [[dt]], [[mxiter]], [[rtol]], [[type]] |
 | [[Invariant Manifolds]] | [[mstable]], [[mstable*]], [[munstable]], [[munstable*]] | [[alpha]], [[arc]], [[fudge]], [[eps]], [[ninit]] |
 | [[Picking Initial Conditions]] | [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] | |
-| [[Style]] | [[dark]], [[light]] | [[color]], [[delay]], [[marker.size]], [[marker.style]], [[point.size]], [[point.style]], [[style]] |
+| [[Drawing]] | [[dark]], [[light]] | [[color]], [[delay]], [[marker.size]], [[marker.style]], [[point.size]], [[point.style]], [[style]] |
 | [[Sweeping]] | [[sweep]] | |
 | [[Viewing Transformations]] | [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] |  [[cexpr]], [[xexpr]], [[yexpr]], [[zexpr]] |
 
