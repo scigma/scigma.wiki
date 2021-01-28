@@ -1,4 +1,4 @@
-This is an overview of all [commands](reference#commands-and-settings) that are associated with the general IO and program flow of SCIGMA. Many of them, especially the text output commands, are intended for use in [script](global-commands#running-scigma-command-scripts) files rather than in interactive sessions.
+This is an overview of all [commands](reference#commands-and-settings) that are associated with the general IO and program flow of SCIGMA. Many of them, especially the text output commands, are intended for use in [script](global-commands#running-command-scripts) files rather than in interactive sessions.
 
 ## Creating, Resetting and Destroying Graphics Windows
 The [`new`](new) command will open a new, empty [graphics window](ui-elements#graphics-window-s), with default settings:
