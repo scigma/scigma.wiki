@@ -60,7 +60,7 @@ b = x+y
 ``` 
 will change the effective equation to <img src="https://render.githubusercontent.com/render/math?math=\dot{z}=z^{2} %2B a^{x %2B y}">. Due to the implicit update of previous definitions, the order in which you enter a set of equations does not matter.   
 
-### Builtin mathematical functions
+### Builtin Mathematical Functions
 Aside from the operators `+`, `-`, `*`, `/` and `**`, there are a number of mathematical functions that can be used for the definition of equations:
 ```
 x' = (sin(x) - sqrt(y)) / pow(x, 0.1)
