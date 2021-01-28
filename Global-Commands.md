@@ -20,6 +20,11 @@ quit
 The Python interpreter will still be running after the command has been issued. Entering another [`new`](new) command from the Python console will therefore create another window. 
 
 ## Running SCIGMA Command Scripts 
+A sequence of [commands](reference#commands-and-settings) and (equation definitions)(the-internal-equation-parser) may be combined into a text file, which may then be loaded into SCIGMA with the [`load`](load) command:
+````
+load script.dat
+````
+This will execute all commands in `script.dat` and then return control to the user ... [[examples]].
 
 ## Running Python Scripts
 
