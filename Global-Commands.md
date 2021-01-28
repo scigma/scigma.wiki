@@ -1,11 +1,11 @@
 This is an overview of all [commands](reference#commands-and-settings) that are associated with the general IO and program flow of SCIGMA. Many of them, especially the text output commands, are intended for use in [script](global-commands#running-scigma-command-scripts) files rather than in interactive sessions.
 
-## Creating, Resetting and Destroying SCIGMA Windows
-The [`new`](new) command will open an new, empty SCIGMA window, with default settings:
+## Creating, Resetting and Destroying Graphics Windows
+The [`new`](new) command will open a new, empty [graphics window](ui-elements#graphics-window-s), with default settings:
 ````
 new
 ````
-The new window duplicates all internal data structures and is therefore completely independent of the original window. Exchanging data between different SCIGMA windows must be done at the [Python console](ui-elements-the-python-console)... [[example]]. Unfortunately, for now, there is a noticable drop in responsiveness when more than one SCIGMA window is opened.
+The new window duplicates all internal data structures and is therefore completely independent of the original window. Exchanging data between different graphics windows must be done at the [Python console](ui-elements-the-python-console)... [[example]]. Unfortunately, for now, there is a noticable drop in responsiveness when more than one window is opened.
 
 The [`reset`](reset) command will delete all specified [dynamical equations](equation-systems) and delete all [[graphs]]. All settings will remain unchanged, though:
 ````
@@ -13,13 +13,13 @@ reset
 ````
 If the equations should be kept and only all graphs should be deleted, the [`clear`](clear) command can be used instead.
 
-The [`quit`](quit) command will destroy the SCIGMA window:
+The [`quit`](quit) command will destroy the graphics window:
 ````
 quit
 ````
-The Python interpreter will still be running after the command has been issued. Entering another [`new`](new) command from the Python console will therefore create another window. 
+Much like the [`reset`](reset) command, this will erase all equations and data belonging to that particular window. The Python interpreter will still be running after the command has been issued. Entering another [`new`](new) command from the Python console will therefore create another window. 
 
-## Running SCIGMA Command Scripts 
+## Running Command Scripts 
 A sequence of [commands](reference#commands-and-settings) and [equation definitions](the-internal-equation-parser) may be combined into a text file, which may then be loaded into SCIGMA with the [`load`](load) command:
 ````
 load script.dat
