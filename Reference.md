@@ -7,7 +7,7 @@ This is a complete list of
 
 |Submodule | Associated Commands | Associated Settings |
 |-|-|-|
-| [Global Scripting Commands](creating-and-using-scripts) | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] | [[echo]], [[threads]] |
+| [Global Commands](creating-and-using-scripts) | [[data]], [[dataln]], [[error]], [[errorln]], [[history]], [[load]], [[new]], [[note]], [[pause]], [[quit]], [[reset]], [[session]], [[warn]], [[warnln]], [[write]], [[writeln]] | [[echo]], [[threads]] |
 | [[Continuation]] | [[cont]] | [[a0]], [[a1]], [[ds]], [[dsmin]], [[dsmax]], [[epsl]], [[epsu]], [[epss]], [[rl0]], [[rl1]] |
 | [[Equation Systems]] |  [[equations]] | [[maxtime]], [[mode]], [[nperiod]], [[period]], [[secval]], [[secvar]], [[secdir]] |
 | [[Graphs]] | [[clear]], [[hide]], [[delete]], [[replay]], [[save]], [[show]] | |
