@@ -6,7 +6,7 @@ The `mode` setting determines whether the user-specified [dynamical system](equa
 `ode`
 ##### Usage at the [console](ui-elements#the-console):
 `mode` _print current value_ <br>
-`mode <new mode>` _set new value (positive floating-point values only)_
+`mode <new mode>` _set new value_`
 Here, `<new mode> may take one of the values
   * `m[ap]`
   * `o[de]`
