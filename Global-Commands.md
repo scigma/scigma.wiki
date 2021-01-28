@@ -37,7 +37,7 @@ will create the file `dump.txt` in the current working directory, containing the
 ## Dumping the Current Session Output
 Sometimes, you might not only be interested in the command history of a session, but also in the text output to the [`console`](ui-elements#the-console), which includes, e.g. positions and eigenvalues of [[fixed points]]. This is achieved with the [`session`](session) command:
 ````
-x'=1-x
+x' = 1-x
 guess
 session dump.txt
 ````
