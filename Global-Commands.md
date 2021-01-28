@@ -24,7 +24,18 @@ A sequence of [commands](reference#commands-and-settings) and [equation definiti
 ````
 load script.dat
 ````
-This will execute all commands in `script.dat` and then return control to the user ... [[examples]].
+This will execute all commands in `script.dat` and then return control to the user. There are some commands that allow for rudimentary user interaction when running scripts. Namely, these are [`data`](data), [`dataln`](dataln), [`error`](error), [`errorln`](errorln), [`note`](note), [`warn`](warn), [`warnln`](warnln), which all write things to the console in different colors, and [`pause`](pause), which waits until the user presses ESC. Therefore, loading a script file with this content:
+````
+x' = -x
+x = 1
+note "plotting first trajectory"
+plot 100
+pause
+x = -1
+note "plotting second trajectory"
+plot 100
+````
+Will prompt the user for pressing ESC between the first and second plotting command. ... [[examples]]. 
 
 ## Running Python Scripts
 
