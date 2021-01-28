@@ -8,7 +8,7 @@ The `mode` setting determines whether the user-specified [dynamical system](equa
 `mode` _print current value_ <br>
 `mode <new mode>` _set new value_
 
-Here, `<new mode>` may take one of the values
+Here, `<new mode>` must be one of
   * `m[ap]`
   * `o[de]`
   * `s[trobe]`
