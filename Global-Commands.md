@@ -1,17 +1,43 @@
 This is an overview of all [commands](reference#commands-and-settings) that are associated with the general IO and program flow of SCIGMA. Many of them, especially the text output commands, are intended for use in [script](global-commands#running-scigma-command-scripts) files rather than in interactive sessions.
 
 ## Creating, Resetting and Destroying SCIGMA Windows
-The [`new`](new) command will open an new, empty SCIGMA window, with default settings. This window duplicates all internal data structures and is therefore completely independent of the original window. Exchanging data between different SCIGMA windows must be done at the [Python console](ui-elements-the-python-console)... [[example]]
+The [`new`](new) command will open an new, empty SCIGMA window, with default settings:
+````
+new
+````
+The new window duplicates all internal data structures and is therefore completely independent of the original window. Exchanging data between different SCIGMA windows must be done at the [Python console](ui-elements-the-python-console)... [[example]]. Unfortunately, for now, there is a noticable drop in responsiveness when more than one SCIGMA window is opened.
 
-The [`reset`](reset) command will delete all specified [dynamical equations](equation-systems) and delete all [[graphs]]. All settings will remain unchanged, though.
+The [`reset`](reset) command will delete all specified [dynamical equations](equation-systems) and delete all [[graphs]]. All settings will remain unchanged, though:
+````
+reset
+````
+If the equations should be kept and only all graphs should be deleted, the [`clear`](clear) command can be used instead.
 
-The [`quit`](quit) command will destroy the SCIGMA window, but keep the Python interpreter running and issuing another [`new`](new) command from the Python console will create another window.
-
-## Dumping the Current Command History
-
-## Dumping the Current Session Output
+The [`quit`](quit) command will destroy the SCIGMA window:
+````
+quit
+````
+The Python interpreter will still be running after the command has been issued. Entering another [`new`](new) command from the Python console will therefore create another window. 
 
 ## Running SCIGMA Command Scripts 
 
 ## Running Python Scripts
+
+## Dumping the Current Command History
+When preparing script files, it might be helpful to experiment in an interactive SCIGMA session and, once you are content with the result, dump the commands to a text file. This is achieved with the [`history`](history) command. This example:
+````
+x' = -x
+y' = y
+x = 1
+plot -100
+history dump.txt 
+````
+will create the file `dump.txt` in the current working directory, containing the first four lines above (if these were the first commands of the session). The file may then be used as input for the [`load`](load) command. 
+
+## Dumping the Current Session Output
+Sometimes, you might not only be interested in the command history of a session, but also in the text output to the [`console`](ui-elements#the-console), which includes, e.g. positions and eigenvalues of [[fixed points]]. This is achieved with the [`session`](session) command:
+````
+session dump.txt
+````
+This will create the file `dump.txt` in the current working directory, containing everything that was displayed on the console (including the entered commands).  
 
