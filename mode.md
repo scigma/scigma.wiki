@@ -1,6 +1,6 @@
 <img align="right" src="images/ModeSettings.png">
 
-The `mode` setting determines whether the user-specified [dynamical system](equation-systems) will be treated as an [iterated map](analysis-modes#iterated-maps) or an ODE. In the latter case, the equations may be analyzed as [plain ODE](analysis-modes#ordinary-differential-equations-odes), as a [stroboscopic map](analysis-modes#stroboscopic-maps) or as a [Poincaré map](analysis-modes#Poincaré-maps).
+The `mode` setting determines whether the user-specified [dynamical system](equation-systems) will be treated as an [iterated map](analysis-modes#iterated-maps) or a system of ODEs. In the latter case, the equations may be analyzed as a set of [plain ODEs](analysis-modes#ordinary-differential-equations-odes), as a [stroboscopic map](analysis-modes#stroboscopic-maps) or as a [Poincaré map](analysis-modes#Poincaré-maps).
 
 ##### Default value: 
 `ode`
