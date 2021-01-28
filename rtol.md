@@ -20,4 +20,4 @@ atol = scigma.options.get("rtol")
 scigma.options.set("rtol", 1e-7);
 ```
 ##### Related Settings:
-[`mxiter`](mxiter), [`rtol`](rtol), [`type`](type)
+[`atol`](atol), [`mxiter`](mxiter), [`type`](type)
