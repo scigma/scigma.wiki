@@ -42,7 +42,7 @@ Script files may also be prepared in Python, as almost every command (with the n
 ````
 load script.py
 ````
-will fail, if `script.py` does not contain valid Python. For example:   
+will fail if `script.py` does not contain valid Python. For example:   
 ```python
 equations.parse("x' = -x")
 equations.parse("x = 1")
