@@ -48,7 +48,7 @@ equations.parse("x' = -1")
 note("plotting second trajectory")
 iteration.plot(100)
 ```
-Note that all functions provided by the `scigma` module are available in the execution context of the [`load`](load) command. Entering or importing Python scripts at the Python console directly might only work if you prefix everything with `scigma`, depending on how you imported the `scigma` module in the first place (see [[Importing the Scigma module into python]]).
+Note that all functions provided by the `scigma` module are available in the execution context of the [`load`](load) command, so the `scigma` prefix is not needed. Entering or importing Python scripts at the Python console directly might need the prefix, depending on how you imported the `scigma` module (see [[Importing the Scigma module into python]]).
 
 ## Dumping the Current Command History
 When preparing script files, it might be helpful to experiment in an interactive SCIGMA session and, once you are content with the result, dump the commands to a text file. This is achieved with the [`history`](history) command. This example:
