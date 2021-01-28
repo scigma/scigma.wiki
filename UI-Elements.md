@@ -2,8 +2,8 @@
 ### The Cursor
 ### The Console
 ### The Panels
-#### Equation Panel
-#### Value Panel
+#### The Equation Panel
+#### The Value Panel
 ### The Coordinate System
 ### The Picker
 ## The Python Console
