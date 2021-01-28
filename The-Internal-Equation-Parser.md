@@ -1,6 +1,6 @@
 _This is a subpage of [Equation Systems](equation-systems)._
 
-By default, systems of dynamical equations are specified on the [console](ui-elements#the-console) or in [[script files]] in SCIGMA's own internal equation format, which is [described below](the-internal-equation-parser#format), followed by [some examples](the-internal-equation-parser#examples). Using the internal parser is a good choice if
+By default, systems of dynamical equations are specified on the [console](ui-elements#the-console) or in [script files](global-commands#running-command-scripts) in SCIGMA's own internal equation format, which is [described below](the-internal-equation-parser#format), followed by [some examples](the-internal-equation-parser#examples). Using the internal parser is a good choice if
   * there is a manageable number of equations 
   * that fit onto one screen or less (including width) and
   * that do not benefit from any control structures or language constructs like loops and arrays.
