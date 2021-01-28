@@ -1,4 +1,4 @@
-<img align="right" src="images/EquationsSettingsPoincare.png">
+<img align="right" src="images/OdessaSettings.png">
 
 The `atol` setting is the absolute tolerance passed to the external [ODESSA](https://dl.acm.org/doi/10.1145/42288.214371) integration algorithm. The setting is documented in [odessa.f](../tree/master/source/external/odessa/odessa.f#L163).
  
