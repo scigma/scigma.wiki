@@ -1,1 +1,3 @@
-stub
+## Running SCIGMA command scripts
+
+##
