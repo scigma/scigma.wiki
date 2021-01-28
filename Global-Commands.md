@@ -38,7 +38,7 @@ plot 100
 Will prompt the user for pressing ESC between the first and second plotting commands. ... [[examples]]. 
 
 ## Running Python Scripts
-Script files may also be prepared in Python, as almost every command (with the notable exception of [`pause`](pause)) has corresponding python command (see the [reference page](reference#commands-and-settings) of each command for the Python syntax). When the [`load`](load) command is called, SCIGMA expects all files with the `*.py` extension to be Python source code:   
+Script files may also be prepared in Python, as almost every command (with the notable exception of [`pause`](pause)) has a corresponding Python command (see the [reference page](reference#commands-and-settings) of each command for the Python syntax). When the [`load`](load) command is called, SCIGMA expects all files with the `*.py` extension to be Python source code:   
 ```python
 equations.parse("x' = -x")
 equations.parse("x = 1")
@@ -48,6 +48,7 @@ equations.parse("x' = -1")
 note("plotting second trajectory")
 iteration.plot(100)
 ```
+Note that all functions provided by the `scigma` module are available in the execution context of the [`load`](load) command. Entering or importing Python scripts at the Python console directly might only work if you prefix everything with `scigma`, depending on how you imported the `scigma` module in the first place (see [[Importing the Scigma module into python]]).
 
 ## Dumping the Current Command History
 When preparing script files, it might be helpful to experiment in an interactive SCIGMA session and, once you are content with the result, dump the commands to a text file. This is achieved with the [`history`](history) command. This example:
