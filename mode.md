@@ -1,23 +1,26 @@
-<img align="right" src="images/EquationsModeSettings.png">
+<img align="right" src="images/ModeSettings.png">
 
-The `maxtime` setting is the longest expected time interval between two successive intersections of a [Poincaré map](analysis-modes#Poincaré-maps). If this time is exceeded during any command that iterates the Poincaré map (e.g. [`plot`](plot) or [`guess`](guess)), the command will stop with an error.
+The `mode` setting determines whether the user-specified [dynamical system](equation-systems) will be treated as an [iterated map](analysis-modes#iterated-maps) or an ODE. In the latter case, the equations may be analyzed as [plain ODE](analysis-modes#ordinary-differential-equations-odes), as a [stroboscopic map](analysis-modes#stroboscopic-maps) or as a [Poincaré map](analysis-modes#Poincaré-maps).
 
 ##### Default value: 
-`100.0`
+`ode`
 ##### Usage at the [console](ui-elements#the-console):
-`maxtime` _print current value_ <br>
-`maxtime 50.` _set new value (positive floating-point values only)_
+`mode` _print current value_ <br>
+`mode <new mode>` _set new value (positive floating-point values only)_
+Here, `<new mode> may take one of the values
+  * `m[ap]`
+  * `o[de]`
+  * `s[trobe]`
+  * `P[oincare]`
 
 ##### Affects these commands:
 [`guess`](guess), [`guess*`](guess*), [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*) [`plot`](plot), [`plot*`](plot*) 
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
-The `maxtime` setting is implemented in [equations.py](../tree/master/scigma/equations.py) and can be accessed as follows:
+The `mode` setting is implemented in [equations.py](../tree/master/scigma/equations.py) and can be accessed as follows:
 ```python
 # get current value
-maxtime = scigma.equations.maxtime()
+mode = scigma.equations.mode()
 # set new value
-scigma.equations.maxtime(123);
+scigma.equations.mode("p");    # lower case abbreviation 'p' for Poincare is allowed
 ```
-##### Related Settings:
-[`secdir`](secdir), [`secval`](secval), [`secvar`](secvar)
