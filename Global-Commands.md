@@ -38,7 +38,7 @@ plot 100
 Will prompt the user for pressing ESC between the first and second plotting commands. ... [[examples]]. 
 
 ## Running Python Scripts
-Script files may also be prepared in Python, as almost every command (with the notable exception of [`pause`](pause)) has a corresponding Python command (see the [reference page](reference#commands-and-settings) of each command for the Python syntax). When the [`load`](load) command is called, SCIGMA expects all files with the `*.py` extension to be Python source code:   
+Script files may also be prepared in Python, as almost every command (with the notable exception of [`pause`](pause)) has a corresponding Python command (see the [reference page](reference#commands-and-settings) of each command for the Python syntax). When the [`load`](load) command is called, SCIGMA expects all files with the `*.py` extension to be Python source code, for example:   
 ```python
 equations.parse("x' = -x")
 equations.parse("x = 1")
