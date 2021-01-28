@@ -9,7 +9,7 @@ SCIGMA supports two basic types of dynamical systems, namely [iterated maps](htt
 (note that for the Hénon map, which is a 2-dimensional system, the inverse equations, for stepping backwards, are also given). 
 
 There are two ways to define dynamical systems: 
-  * By using the [internal parser](the-internal-equation-parser) (interactively at the [console](ui-elements#the-console), at the [equation](ui-elements/equation-panel)/[value](ui-elements/value-panel) panels, or by loading a [[SCIGMA script file]]. This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
+  * By using the [internal parser](the-internal-equation-parser) (interactively at the [console](ui-elements#the-console), at the [equation](ui-elements/equation-panel)/[value](ui-elements/value-panel) panels, or by loading a [script file](global-commands#running-command-scripts). This is the preferred way if the equation systems are small and/or do not need a complete programming language (with arrays, loops, etc.) for their definition.
   * As a set of [Python functions](python-equations). If specifying the equations with the internal parser is not feasible. 
 
 In both cases, the user must inform SCIGMA whether the entered equations should be interpreted as an [iterated map](analysis-modes#iterated-maps) or as a system of [ODEs](analysis-modes#ordinary-differential-equations-odes). This is done by adjusting the [`mode`](mode) setting. If the dynamical system represents an ODE, there are two additional [analyis modes](analysis-modes), namely [stroboscopic maps](analysis-modes#stroboscopic-maps) and [Poincaré maps](analysis-modes#Poincaré-maps). 
