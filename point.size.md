@@ -3,10 +3,10 @@
 The `point.size` setting determines the point size (in pixels) of newly created [[graphs]] with multiple points (with the exception of [[continuation branches]] - for these, the point size is handled by the [`cont`](cont) command). This setting only takes effect if [`style`](style) is set to `points`. 
  
 ##### Default value: 
-`8`
+`8.9`
 ##### Usage at the [console](ui-elements#the-console):
 `point.size` _print current value_ <br>
-`point.size <new value> ` _set new value_
+`point.size 3.5 ` _set new value (positive floating-point values only)_
 
 ##### Affects these commands:
 [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*), [`plot`](plot), [`plot*`](plot*), [`sweep`](sweep) 
