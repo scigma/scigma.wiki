@@ -10,8 +10,8 @@ The `style` setting determines how newly created [[graphs]] with multiple points
 
 Here, `<new style>` must be one of
   * `points`: Graphs are displayed as sequence of disconnected points (with [`point.size`](point.size) and [`point.style`](point.style))
-  * `lines`: Graphs are displayed as sequence of connected line segments.
-  * `isolines`: When a calculation was started from [[multiple initial conditions]], this option will connect all points of the same iteration step with a line (instead of all points reached from the same initial condition).
+  * `lines`: Graphs are displayed as sequence of continuous line segments.
+  * `isolines`: When a calculation is started from [[multiple initial conditions]], this option connects all points of the same iteration step with line segments (instead of connecting all points reached from the same initial condition).
   * `wireframe`: Only available for [[2D-surfaces]] ([`sweep`](sweep)), will display the surface as a wireframe model.
   * `solid`: Only available for [[2D-surfaces]] ([`sweep`](sweep)), will display the surface as a Phong shaded solid model.
   * _~~`polygon`~~: intended for future extensions, currently unavailable_ 
