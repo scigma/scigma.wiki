@@ -1,6 +1,6 @@
 <img align="right" src="images/ColorSettings.png">
 
-The `color` setting determines the color in which newly created [[graphs]] with multiple points are displayed on screen. This setting is not applied if a [[color scheme]] is active (i.e. if [`axes`](axes) is set to `xyc` or `xyzc`).
+The `color` setting determines the color in which newly created [[graphs]] are displayed on screen. This setting is not applied if a [[color scheme]] is active (i.e. if [`axes`](axes) is set to `xyc` or `xyzc`).
  
 ##### Default value: 
 `red` _(r 208, g 0, b 0, a 255)_
