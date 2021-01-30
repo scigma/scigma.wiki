@@ -1,23 +1,31 @@
-<img align="right" src="images/DrawingSettings.png">
+<img align="right" src="images/ColorSettings.png">
 
-The `atol` setting is the absolute tolerance passed to the external [ODESSA](https://dl.acm.org/doi/10.1145/42288.214371) integration algorithm. The setting is documented in [odessa.f](../tree/master/source/external/odessa/odessa.f#L163).
+The `color` setting determines the color in which newly created [[graphs]] with multiple points are displayed on screen. This setting is not applied if a [[color scheme]] is active (i.e. if [`axes`](axes) is set to `xyc` or `xyzc`).
  
 ##### Default value: 
-`1e-9`
+`points`
 ##### Usage at the [console](ui-elements#the-console):
-`atol` _print current value_ <br>
-`atol 1e-7` _set new value (positive floating-point values only)_
+`color` _print current value_ <br>
+`color <new color> ` _set new value_
+
+Here, `<new color>` may be specified
+  * `points`: Graphs are displayed as sequence of disconnected points (with [`point.size`](point.size) and [`point.style`](point.style))
+  * `lines`: Graphs are displayed as sequence of continuous line segments.
+  * `isolines`: When a calculation is started from [[multiple initial conditions]], this option connects all points of the same iteration step with line segments (instead of connecting all points reached from the same initial condition).
+  * `wireframe`: Only available for [[2D-surfaces]] ([`sweep`](sweep)), will display the surface as a wireframe model.
+  * `solid`: Only available for [[2D-surfaces]] ([`sweep`](sweep)), will display the surface as a Phong shaded solid model.
+  * _~~`polygon`~~: intended for future extensions, currently unavailable_ 
 
 ##### Affects these commands:
-[`guess`](guess), [`guess*`](guess*), [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*) [`plot`](plot), [`plot*`](plot*) 
+[`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*), [`plot`](plot), [`plot*`](plot*), [`sweep`](sweep) 
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
-The `atol` setting is introduced in [iteration.py](../tree/master/scigma/iteration.py), but it is accessed via the generic get/set mechanism in [options.py](../tree/master/scigma/options.py)
+The `style` setting is introduced in [style.py](../tree/master/scigma/style.py), but it is accessed via the generic get/set mechanism in [options.py](../tree/master/scigma/options.py)
 ```python
 # get current value
-atol = scigma.options.get("atol")
+style = scigma.options.get("style")
 # set new value
-scigma.options.set("atol", 1e-7);
+scigma.options.set("style", "isolines");
 ```
 ##### Related Settings:
-[`mxiter`](mxiter), [`rtol`](rtol), [`type`](type)
+[`color`](color), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`point.style`](point.style)
