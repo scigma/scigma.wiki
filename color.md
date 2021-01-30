@@ -3,7 +3,7 @@
 The `color` setting determines the color in which newly created [[graphs]] with multiple points are displayed on screen. This setting is not applied if a [[color scheme]] is active (i.e. if [`axes`](axes) is set to `xyc` or `xyzc`).
  
 ##### Default value: 
-`points`
+`red` _(RGB 208, 0, 0, Alpha 255)_
 ##### Usage at the [console](ui-elements#the-console):
 `color` _print current value_ <br>
 `color <new color> ` _set new value_
