@@ -48,7 +48,7 @@ equations.parse("x' = -x")
 equations.parse("x = 1")
 note("plotting first trajectory")
 iteration.plot(100)
-equations.parse("x' = -1")
+equations.parse("x = -1")
 note("plotting second trajectory")
 iteration.plot(100)
 ```
