@@ -31,8 +31,8 @@ The `color` setting is introduced in [style.py](../tree/master/scigma/style.py),
 # get current value
 color = scigma.options.get("color")    # returns [r, g, b, a] each in [0.0 - 1.0]
 # set new value (to green in this example)
-scigma.options.set("color", [1, 0, 0]);
-scigma.options.set("color", [1, 0, 0, 1]);
+scigma.options.set("color", [0, 1, 0]);
+scigma.options.set("color", [0, 1, 0, 1]);
 scigma.options.set("color", "green");
 scigma.options.set("color", 1);
 ```
