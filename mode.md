@@ -15,7 +15,7 @@ Here, `<new mode>` must be one of
   * `P[oincare]`
 
 ##### Affects these commands:
-[`guess`](guess), [`guess*`](guess*), [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*) [`plot`](plot), [`plot*`](plot*) 
+[`guess`](guess), [`guess*`](guess*), [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*), [`plot`](plot), [`plot*`](plot*), [`sweep`](sweep) 
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
 The `mode` setting is implemented in [equations.py](../tree/master/scigma/equations.py) and can be accessed as follows:
