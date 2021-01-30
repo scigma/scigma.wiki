@@ -9,7 +9,7 @@ The `mxiter` setting sets the maximum number of internal steps to be taken by th
 `mxiter 20000` _set new value (positive integer values only)_
 
 ##### Affects these commands:
-[`guess`](guess), [`guess*`](guess*), [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*) [`plot`](plot), [`plot*`](plot*) 
+[`guess`](guess), [`guess*`](guess*), [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*), [`plot`](plot), [`plot*`](plot*), [`sweep`](sweep) 
 
 ##### Usage at the [Python console](ui-elements#the-python-console):
 The `mxiter` setting is introduced in [iteration.py](../tree/master/scigma/iteration.py), but it is accessed via the generic get/set mechanism in [options.py](../tree/master/scigma/options.py)
