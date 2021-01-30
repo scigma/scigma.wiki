@@ -1,6 +1,6 @@
 <img align="right" src="images/StyleSettings.png">
 
-The `style` setting determines how newly created [[graphs]] with multiple points are displayed on screen.
+The `style` setting determines how newly created [[graphs]] with multiple points are displayed on screen (with the exception of [[continuation branches]] - for these, the style is handled by the [`cont`](cont) command). 
  
 ##### Default value: 
 `points`
