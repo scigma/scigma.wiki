@@ -19,7 +19,7 @@ The `point.style` setting is introduced in [style.py](../tree/master/scigma/styl
 # get current value
 style = scigma.options.get("point.style")
 # set new value
-scigma.options.set("point.size", "qdot");
+scigma.options.set("point.style", "qdot");
 ```
 ##### Related Settings:
 [`color`](color), [`marker.size`](marker.size), [`marker.style`](marker.style), [`point.size`](point.size), [`style`](style)
