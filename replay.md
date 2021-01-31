@@ -1,4 +1,4 @@
-The `replay` command replays the specified [graph](graphs) on the screen, starting with the first point and adding another point every [`delay`](delay) seconds. If the graph has only one point or if the set delay is zero, this command has no effect.
+The `replay` command replays the specified [graph](graphs) on the screen, starting with the first point and adding another point every [`delay`](delay) seconds. Also, the last drawn point will be drawn with a [[special, bigger symbol]]. If the graph has only one point or if the set delay is zero, this command has no effect.
 
 ##### Usage at the [console](ui-elements#the-console):
 `rep[lay] [graph]`
