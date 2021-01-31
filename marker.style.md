@@ -22,7 +22,7 @@ Here, `marker.style` must be one of:<br>
 <img src="images/qcross.png"> `qcross` <br>
 <img src="images/hash.png"> `hash` <br>
 <img src="images/star.png"> `star` <br>
-<img src="images/crosshair.png"> `crosshair` <br>
+<img src="images/crosshair.png"> `crosshair`, also used to display the [cursor](ui-elements#the-cursor) <br>
 `none`
 
 ##### Affects these commands:
