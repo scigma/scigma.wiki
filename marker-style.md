@@ -9,7 +9,7 @@ The `marker.style` setting determines the point sprite that is used to display t
 `marker.style <new marker.style>` _set new value_
 
 Here, `marker.style` must be one of:
-  * dot (<img src="images/dot.png">)
+  * dot (<img align="bottom" src="images/dot.png">)
   * plus (<img src="images/plus.png">)
   * cross (<img src="images/cross.png">)
   * ring (<img src="images/ring.png">)
