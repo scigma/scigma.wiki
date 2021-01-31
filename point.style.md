@@ -8,6 +8,8 @@ The `point.style` setting determines the point sprite that is used to display ne
 `point.style` _print current value_ <br>
 `point.style plus ` _set new value (positive floating-point values only)_
 
+Usually, `dot` is the most suitable setting. This draws a filled circle with a diameter of [`point.size`](point.size) pixels for each point. See [`marker.style`](marker-style) for a description of the other options. 
+
 ##### Affects these commands:
 [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*), [`plot`](plot), [`plot*`](plot*), [`sweep`](sweep) 
 
