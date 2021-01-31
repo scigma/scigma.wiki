@@ -9,21 +9,21 @@ The `marker.style` setting determines the point sprite that is used to display t
 `marker.style <new marker.style>` _set new value_
 
 Here, `marker.style` must be one of:
-  * <img align="bottom" src="images/dot.png">
-  * <img src="images/plus.png">
-  * <img src="images/cross.png">
-  * <img src="images/ring.png">
-  * <img src="images/rdot.png">
-  * <img src="images/rplus.png">
-  * <img src="images/rcross.png">
-  * <img src="images/quad.png">
-  * <img src="images/qdot.png">
-  * <img src="images/qplus.png">
-  * <img src="images/qcross.png">
-  * <img src="images/hash.png">
-  * <img src="images/star.png">
-  * <img src="images/crosshair.png">
-  * none
+<img align="bottom" src="images/dot.png"> `dot` <br>
+<img src="images/plus.png"> `plus` <br>
+<img src="images/cross.png"> `cross` <br>
+<img src="images/ring.png"> `ring` <br>
+<img src="images/rdot.png"> `rdot` <br>
+<img src="images/rplus.png"> `rplus` <br>
+<img src="images/rcross.png"> `rcross` <br>
+<img src="images/quad.png"> `quad` <br>
+<img src="images/qdot.png"> `qdot` <br>
+<img src="images/qplus.png"> `qplus` <br>
+<img src="images/qcross.png"> `qcross` <br>
+<img src="images/hash.png"> `hash` <br>
+<img src="images/star.png"> `star` <br>
+<img src="images/crosshair.png"> `crosshair` <br>
+`none`
 
 ##### Affects these commands:
 [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*), [`plot`](plot), [`plot*`](plot*), [`sweep`](sweep) 
