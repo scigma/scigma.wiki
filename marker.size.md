@@ -1,6 +1,6 @@
 <img align="right" src="images/StyleSettings.png">
 
-The `marker.size` setting determines the size of the point sprite (in pixels) that is used to display the current state in phase space if [`point.style`](point.style) is set to `none` for a computation, or if the [`replay`](replay) command is used, (with the value that was active when the original [[graph]] was created).  
+The `marker.size` setting determines the size of the point sprite (in pixels) that is used to display the current state in phase space if [`point.style`](point.style) is set to `none` for a computation, or if the [`replay`](replay) command is used (with the value that was active when the original [[graph]] was created).  
  
 ##### Default value: 
 `16.0`
