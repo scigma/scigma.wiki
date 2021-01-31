@@ -5,8 +5,8 @@ The `point.style` setting determines the point sprite that is used to display ne
 ##### Default value: 
 `dot`
 ##### Usage at the [console](ui-elements#the-console):
-`point.size` _print current value_ <br>
-`point.size 3.5 ` _set new value (positive floating-point values only)_
+`point.style` _print current value_ <br>
+`point.style plus ` _set new value (positive floating-point values only)_
 
 ##### Affects these commands:
 [`mstable`](mstable), [`mstable*`](mstable*), [`munstable`](munstable), [`munstable*`](munstable*), [`plot`](plot), [`plot*`](plot*), [`sweep`](sweep) 
