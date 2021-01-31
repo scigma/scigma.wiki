@@ -1,6 +1,6 @@
 <img align="right" src="images/MarkerStyleSettings.png">
 
-The `marker.style` setting determines the point sprite that is used to display the current state in phase space if [`point.style`](point.style) is set to `none` for a computation. The same point sprite is also used for the current point during a [`replay`](replay), (but with the value that was active when the original [[graph]] was created.  
+The `marker.style` setting determines the point sprite that is used to display the current state in phase space if [`point.style`](point.style) is set to `none` for a computation. The same point sprite is also used for the current point during a [`replay`](replay), (with the value that was active when the original [[graph]] was created).  
  
 ##### Default value: 
 `star`
