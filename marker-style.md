@@ -9,20 +9,20 @@ The `marker.style` setting determines the point sprite that is used to display t
 `marker.style <new marker.style>` _set new value_
 
 Here, `marker.style` must be one of:
-  * dot
-  * plus
-  * cross
-  * ring
-  * rdot
-  * rplus
-  * rcross
-  * quad
-  * qdot
-  * qplus
-  * qcross
-  * hash
-  * star
-  * crosshair
+  * dot (<img src="images/dot.png">)
+  * plus (<img src="images/plus.png">)
+  * cross (<img src="images/cross.png">)
+  * ring (<img src="images/ring.png">)
+  * rdot (<img src="images/rdot.png">)
+  * rplus (<img src="images/rplus.png">)
+  * rcross (<img src="images/rcross.png">)
+  * quad (<img src="images/quad.png">)
+  * qdot (<img src="images/qdot.png">)
+  * qplus (<img src="images/qplus.png">)
+  * qcross (<img src="images/qcross.png">)
+  * hash (<img src="images/hash.png">)
+  * star (<img src="images/star.png">)
+  * crosshair (<img src="images/crosshair.png">)
   * none
 
 ##### Affects these commands:
