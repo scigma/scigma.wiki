@@ -16,4 +16,8 @@ Double clicking a second time selects the values for the three currently active 
 ### Multiple Point Selection
 Holding the ´ctrl´-key while double clicking to select an initial point will keep the current point and add another point to the set of initial conditions. This can be done repeatedly. Subsequent commands like [`plot`](plot) will then act on all selected points simultaneously:
 
+<img align="left" width=350 src="images/PickingMulti1.png"><img align="right" width=350 src="images/PickingMulti2.png">
+
+
+
 
