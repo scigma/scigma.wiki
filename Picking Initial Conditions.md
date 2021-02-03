@@ -6,6 +6,8 @@ If [`mode`](mode) is set to `2d`, double clicking anywhere in the graphics windo
 
 <img align="center" src="images/PickingSingle2d.png">
 ### Single Point Selection 3D
-If [`mode`](mode) is set to `3d`, picking a new initial point requires two double clicks. The first double click selects the user's current line of sight into the screen. Now, the user can [[rotate]] the coordinate system and, by moving the mouse without pressing any button, slide the point along the previously established line of sight.  
+If [`mode`](mode) is set to `3d`, picking a new initial point requires two double clicks. The first double click selects the user's current line of sight into the screen. Now, the user can [[rotate]] the coordinate system and, by moving the mouse without pressing any button, slide the point along the previously established line of sight:
+
+<img align="center" src="images/PickingSingle3d.png">
 
 Double clicking a second time selects the values for the three currently active axis variables/parameters based on the location of the sliding point. A right click cancels the whole operation [[really?]].
