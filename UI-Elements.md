@@ -1,5 +1,4 @@
 ## The Graphics Window(s)
-Once you ```python import scigma```
 ### The Cursor
 ### The Console
 ### The Panels
