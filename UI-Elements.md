@@ -9,9 +9,10 @@ Closing a graphics window (equivalent to the [`quit`](quit) command) will not di
 
 ### The Coordinate System
 In [`2d`](2d) mode, SCIGMA shows a two dimensional coordinate system. At the bottom, there is a linear scale with the [current range](xrange) of the [expression assigned to the x-axis](xexpr). At the left, there is a linear scale showing the [current range](yrange) of the [expression assigned to the y-axis](yexpr). These scales are interactive and may be used for [shifting and scaling the viewing volume](viewing-transformations).
-Note that SCIGMA puts the current middle of the x and y ranges in the center of the window, rather than the origin.
 
 In [`3d`](3d) mode, SCIGMA shows a three dimensional coordinate system. Compared to [`2d`](2d) mode, there is an additional perpendicular linear scale showing the [current range](zrange) of the [expression assigned to the z-axis](zexpr). Like the x and y scale, this scale is interactive and may be used for [shifting and scaling the viewing volume](viewing-transformations).  
+
+Note that SCIGMA puts the current middle of the x and y (and z) ranges in the center of the window, rather than the origin. In [`3d`](3d) mode, this leads to occasional "jumps" when [[rotating]] the coordinate system. 
 
 ### The Cursor
 ### The Panels
