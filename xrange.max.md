@@ -14,7 +14,7 @@ The `xrange.max` setting is introduced in [view.py](../tree/master/scigma/view.p
 # get current value
 xmax = scigma.options.get("xrange.max")
 # set new value
-xmax = scigma.options.set("xrange.max", 1e3);
+scigma.options.set("xrange.max", 1e3);
 ```
 
 ##### Related Settings:
