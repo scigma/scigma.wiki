@@ -3,12 +3,12 @@ The SCIGMA user interface usually has two windows, as shown in the image below. 
 <img src="images/UiElements.png">
 
 ## The Graphics Window(s)
-The central part of the graphics window is taken up by a diagram of the phase space and/or parameter space. There is a [coordinate system](ui-elements#the-coordinate-system) in [`2d`](2d) or [`3d`](3d). If no [graph](graphs) is currently selected, there is also a visible [cursor](ui-elements#the-cursor). In the top right corner, there is a number of icons representing minimized [information panels](ui-elements#the-panels) that give you information about the current equation system, as well as all kinds of numerical and graphic settings. In the bottom left corner, there is a [console](ui-elements#the-console) at which you can enter equations and [commands](reference#commands-and-settings), as well as adjust and query the [settings](reference#commands-and-settings)
+The central part of the graphics window is taken up by a diagram of the phase space and/or parameter space. There is a [coordinate system](ui-elements#the-coordinate-system) in [`2d`](2d) or [`3d`](3d). If no [graph](graphs) is currently selected, there is also a visible [cursor](ui-elements#the-cursor). In the top right corner, there is a number of icons representing minimized [information panels](ui-elements#the-panels) that give you information about the current equation system, as well as all kinds of numerical and graphic settings. In the bottom left corner, there is a [console](ui-elements#the-console) at which you can enter equations and [commands](reference#commands-and-settings), as well as adjust and query the [settings](reference#commands-and-settings).
 
 ### The Coordinate System
 ### The Cursor
-### The Console
 ### The Panels
 #### The Equation Panel
 #### The Value Panel
+### The Console
 ## The Python Console
