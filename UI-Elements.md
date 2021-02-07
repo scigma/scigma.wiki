@@ -1,3 +1,4 @@
+<img src="images/UiElements.png">
 ## The Graphics Window(s)
 ### The Cursor
 ### The Console
