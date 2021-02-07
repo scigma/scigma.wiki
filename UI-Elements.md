@@ -17,6 +17,8 @@ In [`3d`](3d) projection mode, SCIGMA shows a coordinate system with three axes.
 Note that SCIGMA puts the current middle of the x and y (and z) ranges in the center of the window, rather than the origin. In [`3d`](3d) projection mode, this leads to occasional "jumps" of the coordinate system's display location when it is [rotated](viewing-transformations#rotating). 
 
 ### The Cursor
+The cursor is visualized by a crosshair or a collection of crosshairs. It indicates the current set of [initial conditions](picking-initial-conditions) SCIGMA will start from when running any algorithm. It's current location can be retrieved with the [`where`](where) command. If a graph is selected, the cursor is not shown (the [`where`](where) command will still work, though). In this case, the [`which`](which) command prints the name of the selected graph.
+ 
 ### The Panels
 #### The Equation Panel
 #### The Value Panel
