@@ -5,7 +5,7 @@ The SCIGMA user interface usually has two windows, as shown in the image below. 
 ## The Graphics Window(s)
 The central part of the graphics window is taken up by a diagram of the phase space and/or parameter space of the [dynamical system](equation-systems). There is a [coordinate system](ui-elements#the-coordinate-system) in [`2d`](2d) or [`3d`](3d). If no [graph](graphs) is currently selected, there is also a visible [cursor](ui-elements#the-cursor). In the top right corner, there is a number of icons representing minimized [information panels](ui-elements#the-panels) that give you information about the current equation system, as well as all kinds of numerical and graphic settings. In the bottom left corner, there is a [console](ui-elements#the-console) at which you can enter equations and [commands](reference#commands-and-settings), as well as adjust and query the [settings](reference#commands-and-settings). 
 
-Moving/dragging/scrolling the mouse in the graphics window will influence the current [viewing transformation](viewing-transformations).
+Mouse moving/dragging/scrolling in the graphics window will influence the current [viewing transformation](viewing-transformations).
 
 Closing a graphics window (equivalent to the [`quit`](quit) command) will not directly end the Python session. New / additional graphics windows can be opened with the [`new`](new) command.  
 
