@@ -7,7 +7,10 @@ If the current projection is three-dimensional (see axes option and the 2d/3d co
 
 ## Mouse Navigation
 ### Rotating
-[graphics window](ui-elements#the-graphics-window)
+Rotating the coordinate system is only available when the [`3d`](3d) projection is active.
+* Dragging the mouse (left button down) rotates the coordinate system around the center of the currently visible region of phase/parameter space. The rotation axis is chosen perpendicular to the movement of the mouse pointer.
+* Dragging the mouse (left _and_ right button down) also rotates the coordinate system around the center of the currently visible region of phase/parameter space. However, the rotation axis is the line of sight.
+
 ### Shifting
 * Dragging the mouse (left button down) while holding the `shift` key moves the currently visible region of phase/parameter space along the horizontal and vertical screen axes. 
 * Dragging the mouse (left _and_ right button down) while holding the `shift` key moves the currently visible region of phase/parameter space along the line of sight of the user (only with [`3d`](3d) projection).  
