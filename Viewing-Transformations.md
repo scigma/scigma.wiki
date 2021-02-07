@@ -8,3 +8,4 @@ If the current projection is three-dimensional (see axes option and the 2d/3d co
 ### Rotating
 ### Shifting
 ### Zooming
+Scrolling with the mouse wheel while the mouse pointer is over an empty region of the graphics window zooms in and out equally for all axes. Scrolling with the mouse wheel while hovering over an axis of [ui-elements#the-coordinate-system], such that it is highlighted, scales along this axis.
