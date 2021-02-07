@@ -22,3 +22,12 @@ Note that SCIGMA puts the current middle of the x and y (and z) ranges in the ce
 #### The Value Panel
 ### The Console
 ## The Python Console
+Whenever a SCIGMA session is started from a Python session with
+```python
+import scigma
+```
+or 
+```python
+from scigma import *
+```
+the Python prompt remains responsive. Almost any [command](reference#commands-and-settings) that is available at the console in the graphics window comes with a very similar version in Python syntax. Using the regular console or the Python console has the same effect in the graphics window. Some commands (like [`evals`]) return a value in the Python version. This may be useful for [[exchanging data]] between SCIGMA and other software for further processing. Also, some [[advanced scripting]] may require features like loops and arrays, which are not available otherwise.  
