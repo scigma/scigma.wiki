@@ -3,7 +3,7 @@ The SCIGMA user interface usually has two windows, as shown in the image below. 
 <img src="images/UiElements.png">
 
 ## The Graphics Window(s)
-The central part of the graphics window is taken up by a diagram of the phase space and/or parameter space. In the top right corner, there is a number of icons representing minimized [information panels](ui-elements#the-panels) that give you information about the current equation system, as well as all kinds of numerical and graphic settings. In the bottom left corner, there is a [console](ui-elements#the-console) at which you can enter equations and [commands](reference#commands-and-option), as well as adjust and query the settings.
+The central part of the graphics window is taken up by a diagram of the phase space and/or parameter space. In the top right corner, there is a number of icons representing minimized [information panels](ui-elements#the-panels) that give you information about the current equation system, as well as all kinds of numerical and graphic settings. In the bottom left corner, there is a [console](ui-elements#the-console) at which you can enter equations and [commands](reference#commands-and-settings), as well as adjust and query the [settings](reference#commands-and-settings)
 
 ### The Cursor
 ### The Console
