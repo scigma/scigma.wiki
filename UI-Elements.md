@@ -8,6 +8,8 @@ The central part of the graphics window is taken up by a diagram of the phase sp
 Closing a graphics window (equivalent to the [`quit`](quit) command) will not directly end the Python session. New / additional graphics windows can be opened with the [`new`](new) command.  
 
 ### The Coordinate System
+In [`2d`](2d) mode, SCIGMA shows a quadratic box centred in the window. At the bottom, there is a linear scale showing the current range of the expression assigned to the [[x-axis]]. At the left, there is a linear scale showing the current range of the expression assigned to the y axis. These scales are interactive and may be used for [shifting and scaling the viewing volume](viewing-transformations).
+
 ### The Cursor
 ### The Panels
 #### The Equation Panel
