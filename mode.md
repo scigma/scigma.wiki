@@ -5,8 +5,8 @@ The `mode` setting determines whether the user-specified [dynamical system](equa
 ##### Default value: 
 `ode`
 ##### Usage at the [console](ui-elements#the-console):
-`mode` _print current value_ <br>
-`mode <new mode>` _set new value_
+`m[ode]` _print current value_ <br>
+`m[ode] <new mode>` _set new value_
 
 Here, `<new mode>` must be one of
   * `m[ap]`
