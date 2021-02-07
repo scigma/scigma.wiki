@@ -14,7 +14,7 @@ In [`2d`](2d) projection mode, SCIGMA shows a coordinate system with two axes: A
 
 In [`3d`](3d) projection mode, SCIGMA shows a coordinate system with three axes. Compared to [`2d`](2d) mode, there is an additional perpendicular linear scale showing the [current range](zrange) of the [expression assigned to the z-axis](zexpr). Like the x and y scale, this scale is interactive and may be used for [shifting and scaling the viewing volume](viewing-transformations#mouse-navigation).  
 
-Note that SCIGMA puts the current middle of the x and y (and z) ranges in the center of the window, rather than the origin. In [`3d`](3d) mode, this leads to occasional "jumps" of the coordinate system's display location when it is [rotated](viewing-transformations#rotating). 
+Note that SCIGMA puts the current middle of the x and y (and z) ranges in the center of the window, rather than the origin. In [`3d`](3d) projection mode, this leads to occasional "jumps" of the coordinate system's display location when it is [rotated](viewing-transformations#rotating). 
 
 ### The Cursor
 ### The Panels
