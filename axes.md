@@ -1,6 +1,6 @@
 <img align="right" src="images/AxesSettings.png">
 
-The `axes` setting determines the [`type of the coordinate system`](viewing-transformations#type-of-coordinate-systems).
+The `axes` setting determines the [type of the coordinate system](viewing-transformations#types-of-coordinate-systems).
  
 ##### Default value: 
 `xy`
