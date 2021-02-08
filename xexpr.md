@@ -20,4 +20,4 @@ scigma.view.xexpr("x*x");
 ```
 
 ##### Related Settings:
-[`cexpr`](cexpr), [`yexpr`](yexpr), [`zexpr`](zexpr)
+[`axes`](axes), [`cexpr`](cexpr), [`yexpr`](yexpr), [`zexpr`](zexpr)
