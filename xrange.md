@@ -10,7 +10,7 @@ The `xrange` command is implemented in [view.py](../tree/master/scigma/view.py) 
 ```python
 # note that the command is called 'x_range' rather than 'xrange'
 # due to a name collision with a Python keyword
-scigma.view.x_range(100)
+scigma.view.x_range(-10.0, 10.0)
 ```
 The command returns a [[graph pyhton dictionary]] containing the data/metadata of the plotted orbit/trajectory.
 
