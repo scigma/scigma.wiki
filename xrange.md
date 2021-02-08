@@ -1,4 +1,4 @@
-The `xrange` command sets the extension of the visible region of phase/parameter space along the x axis of the [coordinate system](ui-elements#coordinate-system).
+The `xrange` command sets the extension of the visible region of phase/parameter space along the x axis of the [coordinate system](ui-elements#the-coordinate-system).
 
 ##### Usage at the [console](ui-elements#the-console):
 `xr[ange] <min> <max>`
