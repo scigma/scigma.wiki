@@ -1,3 +1,5 @@
+This is an overview on how to change the way variables, parameters or other interesting quantities of the [equation system](equation-systems) are displayed in SCIGMA. This includes selecting suitable quantities for display, changing the region of visible values and changing the perspective.
+
 ## Types of Coordinate Systems
 SCIGMA offers four different [coordinate systems](ui-elements#the-coordinate-system) with different types of axes. Switching between these types is done with the [`axes`](axes) setting, which has the following possible values:
 * `xy` for a two dimensional coordinate system
