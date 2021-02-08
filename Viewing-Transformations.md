@@ -1,5 +1,5 @@
 ## Types of Coordinate Systems
-SCIGMA offers for different [coordinate systems](ui-elements#the-coordinate-system) with different types of axes. Switching between these types is done with the [`axes`](axes) setting, which has the following possible values:
+SCIGMA offers four different [coordinate systems](ui-elements#the-coordinate-system) with different types of axes. Switching between these types is done with the [`axes`](axes) setting, which has the following possible values:
 * `xy` for a two dimensional coordinate system
 * `xyc` for a two dimensional coordinate system with a color gradient representing a third axis
 * `xyz` for a three dimensional coordinate system
