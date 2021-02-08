@@ -7,7 +7,7 @@ SCIGMA offers four different [coordinate systems](ui-elements#the-coordinate-sys
 * `xyz` for a three dimensional coordinate system
 * `xyzc` for a three dimensional coordinate system with a color gradient representing a fourth axis.
 
-The [`3d`](3d) command switches from `xy` to `xyz` and from `xyc` to `xyzc`, respectively. The [`2d`](command) does the opposite.
+The [`3d`](3d) command switches from `xy` to `xyz` and from `xyc` to `xyzc`, respectively. The [`2d`](2d) command does the opposite.
 
 ## Axis Expressions and Ranges
 
