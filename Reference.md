@@ -17,7 +17,7 @@ This is a complete list of
 | [[Picking Initial Conditions]] | [[circle]], [[fill]], [[keep]], [[pert]], [[perts]], [[pertu]], [[pick]], [[select]], [[where]], [[which]] | |
 | [[Drawing]] | [[dark]], [[light]] | [[color]], [[delay]], [[marker.size]], [[marker.style]], [[point.size]], [[point.style]], [[style]] |
 | [[Sweeping]] | [[sweep]] | |
-| [[Viewing Transformations]] | [[2d]], [[3d]], [[axes]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] |  [[cexpr]], [[xexpr]], [[yexpr]], [[zexpr]] |
+| [[Viewing Transformations]] | [[2d]], [[3d]], [[crange]], [[fit]], [[xrange]], [[yrange]], [[zrange]] | [[axes]], [[cexpr]], [[xexpr]], [[yexpr]], [[zexpr]] |
 
 ## Special Symbols
 
