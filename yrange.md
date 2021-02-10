@@ -9,7 +9,6 @@ The `yrange` command sets the extension of the visible region of phase/parameter
 The `yrange` command is implemented in [view.py](../tree/master/scigma/view.py) and can be called as follows:
 ```python
 # note that the command is called 'y_range' rather than 'yrange'
-# due to a name collision with a Python keyword
 scigma.view.y_range(-10.0, 10.0)
 ```
 
