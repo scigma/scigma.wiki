@@ -17,7 +17,7 @@ SCIGMA offers four different [coordinate systems](ui-elements#the-coordinate-sys
 The [`3d`](3d) command switches from `xy` to `xyz` and from `xyc` to `xyzc`, respectively. The [`2d`](2d) command does the opposite.
 
 ## Axis Expressions and Ranges
-The images above where created with these commands:
+The last image above was created with these commands:
 ````
 # define dynamical equations for helix
 x' = -y
@@ -32,6 +32,7 @@ axes xyzc
 # adjust visible region of phase space and time dimension
 fit
 ````
+The two lines `z t` and `c t` signify that both the z-axis and the color gradient should display the time dimension (using the abbreviations for the [`zexpr`](zexpr) and [`cexpr`](cexpr) commands, respectively. The [`fit`](fit) command adjusts the ranges of both the spatial dimensions and the color gradient such that the displayed [[graph]] is optimally scaled.
 
 ## Mouse Navigation
 ### Rotating
