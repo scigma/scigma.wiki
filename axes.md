@@ -24,5 +24,8 @@ axes = scigma.view.axes()
 scigma.view.axes("xyz");
 ```
 
+##### Related Commands:
+[`2d`](2d), [`3d`](3d), [`crange`](crange), [`xrange`](xrange), [`yrange`](yrange), [`zrange`](zrange)
+
 ##### Related Settings:
 [`cexpr`](cexpr), [`xexpr`](xexpr), [`yexpr`](yexpr), [`zexpr`](zexpr)
