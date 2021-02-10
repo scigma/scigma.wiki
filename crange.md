@@ -12,7 +12,7 @@ The color gradient is a linear interpolation between
 * rgb(255,255,0) / yellow at `(min + 3*max)/4`
 * rgb(255,0,0) / red at `max`
 
-`min`<img src="images/gradient.png"> `max`
+<img src="images/gradient.png">
 
 ##### At the [Python console](ui-elements#the-python-console):
 The `crange` command is implemented in [view.py](../tree/master/scigma/view.py) and can be called as follows:
