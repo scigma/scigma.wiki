@@ -44,6 +44,7 @@ Note that, for such expressions, the [`fit`](fit) command will not work any more
 crange -1 1
 ````
 The resulting image after entering the last three lines will be this:
+
 <img src="images/xyzc_transformed.png" width=250>
 
 ## Mouse Navigation
