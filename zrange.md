@@ -6,10 +6,9 @@ The `zrange` command sets the extension of the visible region of phase/parameter
 * `max` is the new highest visible value on the y axis of the coordinate system (floating-point values only).
 
 ##### At the [Python console](ui-elements#the-python-console):
-The `yrange` command is implemented in [view.py](../tree/master/scigma/view.py) and can be called as follows:
+The `zrange` command is implemented in [view.py](../tree/master/scigma/view.py) and can be called as follows:
 ```python
 # note that the command is called 'z_range' rather than 'zrange'
-# due to a name collision with a Python keyword
 scigma.view.z_range(-10.0, 10.0)
 ```
 
