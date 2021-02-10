@@ -32,7 +32,19 @@ axes xyzc
 # adjust scaling of spatial dimensions and color gradient for optimal display
 fit
 ````
-The two lines `z t` and `c t` signify that both the z-axis and the color gradient should display the time dimension (using the abbreviations for the [`zexpr`](zexpr) and [`cexpr`](cexpr) commands, respectively. The [`fit`](fit) command adjusts the ranges of both the spatial dimensions and the color gradient such that the displayed [[graph]] is optimally scaled.
+In the code above, `z t` and `c t` signify that both the z-axis and the color gradient should display the time dimension (using the abbreviations for the [`zexpr`](zexpr) and [`cexpr`](cexpr) commands, respectively). The [`fit`](fit) command adjusts the ranges of both the spatial dimensions and the color gradient such that the displayed [[graph]] is optimally scaled.
+
+Instead of simply displaying a variable, parameter or time, it is possible to use more complicated expressions: 
+````
+x x*y
+c sin(10*t)
+````
+Note that, for such expressions, the [`fit`](fit) command will not work any more. Instead, the commands [`xrange`](xrange), [`yrange`](yrange), [`zrange`](zrange) and [`crange`](crange) may be used to rescale the display:
+````
+crange -1 1
+````
+The resulting image after entering the last three lines will be this:
+<img src="images/xyzc_transformed.png" width=250>
 
 ## Mouse Navigation
 ### Rotating
