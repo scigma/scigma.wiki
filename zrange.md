@@ -14,3 +14,6 @@ scigma.view.z_range(-10.0, 10.0)
 
 ##### Related Commands
 [`crange`](crange), [`xrange`](xrange), [`yrange`](yrange)
+
+##### Related Settings:
+[`axes`](axes), [`cexpr`](cexpr), [`xexpr`](xexpr), [`yexpr`](yexpr), [`zexpr`](zexpr)
