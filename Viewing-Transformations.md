@@ -48,16 +48,21 @@ The resulting image after entering the last three lines will be this:
 <img src="images/xyzc_transformed.png" width=250>
 
 ## Mouse Navigation
+Another to adjust the view is with the mouse:
+
+### Scaling
+* Scrolling with the mouse wheel zooms in and out equally for all axes.
+* Scrolling with the mouse wheel while hovering over an axis of the coordinate system, such that it is highlighted, scales along this axis.
+
+### Shifting
+* Dragging the mouse (left button down) while holding the `shift` key moves the currently visible region of phase/parameter space along the horizontal and vertical screen axes. 
+* Dragging the mouse (left _and_ right button down) while holding the `shift` key moves the currently visible region of phase/parameter space along the line of sight of the user (only with [`3d`](3d) projection).  
+* Dragging the mouse (left button down) while hovering over an axis of the coordinate system, such that it is highlighted, shifts the currently visible region of phase/parameter space along this axis.   
+
 ### Rotating
 Rotating the coordinate system is only available when the [`3d`](3d) projection is active.
 * Dragging the mouse (left button down) rotates the coordinate system around the center of the currently visible region of phase/parameter space. The rotation axis is chosen perpendicular to the movement of the mouse pointer.
 * Dragging the mouse (left _and_ right button down) rotates the coordinate system around the line of sight of the user.
 
-### Shifting
-* Dragging the mouse (left button down) while holding the `shift` key moves the currently visible region of phase/parameter space along the horizontal and vertical screen axes. 
-* Dragging the mouse (left _and_ right button down) while holding the `shift` key moves the currently visible region of phase/parameter space along the line of sight of the user (only with [`3d`](3d) projection).  
-* Dragging the mouse (left button down) while hovering over an axis of the coordinate system, such that it is highlighted, shifts the currently visible region of phase/parameter space along this axis.      
+   
 
-### Scaling
-* Scrolling with the mouse wheel zooms in and out equally for all axes.
-* Scrolling with the mouse wheel while hovering over an axis of the coordinate system, such that it is highlighted, scales along this axis.
