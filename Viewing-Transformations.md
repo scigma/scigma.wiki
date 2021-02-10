@@ -17,7 +17,21 @@ SCIGMA offers four different [coordinate systems](ui-elements#the-coordinate-sys
 The [`3d`](3d) command switches from `xy` to `xyz` and from `xyc` to `xyzc`, respectively. The [`2d`](2d) command does the opposite.
 
 ## Axis Expressions and Ranges
-
+The images above where created with these commands:
+````
+# define dynamical equations for helix
+x' = -y
+y' = x
+z' = 1
+# set initial condition and iterate
+x = 1
+p 1000
+z t
+c t
+axes xyzc
+# adjust visible region of phase space and time dimension
+fit
+````
 
 ## Mouse Navigation
 ### Rotating
