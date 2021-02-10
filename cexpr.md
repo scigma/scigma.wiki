@@ -3,7 +3,7 @@
 The `cexpr` setting determines the [expression](viewing-transformations#axis-expressions-and-ranges) associated with the color map of the [coordinate system](ui-elements#the-coordinate-system). Most of the time, this will be the name of a variable or parameter of the [dynamical system](equation-systems), like `x` or `omega`. It is possible, however, to form more complex expressions involving any variable, parameter or user defined function, like `sqrt(x*x + y*y)`. Before rendering, the input data of any [[graph]] is transformed by evaluating the expression on the GPU. 
  
 ##### Default value: 
-<empty>
+`<empty>`
 ##### Usage at the [console](ui-elements#the-console):
 `c[expr]` _print current value_ <br>
 `c[expr] <new expression> ` _set new value_
