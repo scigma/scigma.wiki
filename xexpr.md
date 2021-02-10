@@ -1,6 +1,6 @@
 <img align="right" src="images/ViewSettings.png">
 
-The `xexpr` setting determines the [expression](viewing-transformations#axis-expressions-and-ranges) associated with the x-axis of the [`coordinate system`](ui-elements#the-coordinate-system). Most of the time, this will be the name of a variable or parameter of the [dynamical system](equation-systems), like `x` or `omega`. It is possible, however, to form more complex expressions involving any variable, parameter or user defined function, like `sqrt(x*x + y*y)`. Before rendering, the input data of any [[graph]] is transformed by evaluating the expression on the GPU. 
+The `xexpr` setting determines the [expression](viewing-transformations#axis-expressions-and-ranges) associated with the x-axis of the [coordinate system](ui-elements#the-coordinate-system). Most of the time, this will be the name of a variable or parameter of the [dynamical system](equation-systems), like `x` or `omega`. It is possible, however, to form more complex expressions involving any variable, parameter or user defined function, like `sqrt(x*x + y*y)`. Before rendering, the input data of any [[graph]] is transformed by evaluating the expression on the GPU. 
  
 ##### Default value: 
 `x`
