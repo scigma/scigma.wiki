@@ -20,7 +20,7 @@ scigma.view.cexpr("x*x");
 ```
 
 ##### Related Commands:
-[`2d`](2d), [`3d`](3d), [`crange`](crange), [`xrange`](xrange), [`yrange`](yrange), [`zrange`](zrange)
+[`crange`](crange), [`xrange`](xrange), [`yrange`](yrange), [`zrange`](zrange)
 
 ##### Related Settings:
 [`axes`](axes), [`xexpr`](xexpr), [`yexpr`](yexpr), [`zexpr`](zexpr)
