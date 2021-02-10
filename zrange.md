@@ -1,4 +1,4 @@
-The `zrange` command sets the extension of the visible region of phase/parameter space along the z axis of the [coordinate system](ui-elements#the-coordinate-system).
+The `zrange` command sets the extension of the visible region of phase/parameter space along the z axis of the [coordinate system](ui-elements#the-coordinate-system). Note that `zrange` only has a visible effect if the [`axes`](axes) setting is `xyz` or `xyzc`. 
 
 ##### Usage at the [console](ui-elements#the-console):
 `zr[ange] <min> <max>`
