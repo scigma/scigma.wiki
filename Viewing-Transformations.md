@@ -29,7 +29,7 @@ p 1000
 z t
 c t
 axes xyzc
-# adjust visible region of phase space and time dimension
+# adjust scaling of spatial dimensions and color gradient for optimal display
 fit
 ````
 The two lines `z t` and `c t` signify that both the z-axis and the color gradient should display the time dimension (using the abbreviations for the [`zexpr`](zexpr) and [`cexpr`](cexpr) commands, respectively. The [`fit`](fit) command adjusts the ranges of both the spatial dimensions and the color gradient such that the displayed [[graph]] is optimally scaled.
