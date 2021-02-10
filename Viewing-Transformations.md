@@ -2,7 +2,8 @@ This is an overview on how to change the way variables, parameters or other inte
 
 ## Types of Coordinate Systems
 SCIGMA offers four different [coordinate systems](ui-elements#the-coordinate-system) with different types of axes. Switching between these types is done with the [`axes`](axes) setting, which has the following possible values:
-* `xy` for a two dimensional coordinate system <img src="images/xy.png">
+* `xy` for a two dimensional coordinate system
+<img src="images/xy.png" width=150>
 * `xyc` for a two dimensional coordinate system with a color gradient representing a third axis <img src="images/xyc.png">
 * `xyz` for a three dimensional coordinate system <img src="images/xyz.png">
 * `xyzc` for a three dimensional coordinate system with a color gradient representing a fourth axis. <img src="images/xyzc.png">
